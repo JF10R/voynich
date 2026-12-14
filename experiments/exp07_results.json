@@ -1,0 +1,1284 @@
+{
+  "Currier_A": {
+    "odd_pages": 57,
+    "models": {
+      "G7_NullScribe": {
+        "passes_in_25draw_range_of_17": 4,
+        "passes_within_20pct_of_17": 7,
+        "metrics": {
+          "1_immed_rep_ratio": {
+            "target_ZL": 1.147,
+            "target_IT": 1.205,
+            "mean": 1.6085,
+            "min": 1.186,
+            "max": 2.122,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "2_adj_edit12_excess_pp": {
+            "target_ZL": 2.47,
+            "target_IT": 2.43,
+            "mean": 1.1396,
+            "min": 0.66,
+            "max": 1.76,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "3_intra_line_seam_bits": {
+            "target_ZL": 0.1376,
+            "target_IT": 0.1145,
+            "mean": 0.0591,
+            "min": 0.0472,
+            "max": 0.0737,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "4a_post_break_q_after_y": {
+            "target_ZL": 0.0367,
+            "target_IT": 0.0354,
+            "mean": 0.008,
+            "min": 0.0,
+            "max": 0.0252,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "4b_pre_break_len_diff": {
+            "target_ZL": -0.313,
+            "target_IT": -0.533,
+            "mean": -0.5374,
+            "min": -0.811,
+            "max": -0.269,
+            "in_range": true,
+            "in_20pct": false
+          },
+          "5_line_start_dys_rate": {
+            "target_ZL": 0.4286,
+            "target_IT": 0.4233,
+            "mean": 0.4624,
+            "min": 0.4273,
+            "max": 0.4862,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "6a_full_line_last_len_diff": {
+            "target_ZL": -0.231,
+            "target_IT": -0.369,
+            "mean": -0.0814,
+            "min": -0.239,
+            "max": 0.079,
+            "in_range": true,
+            "in_20pct": false
+          },
+          "6b_line_end_m_rate": {
+            "target_ZL": 0.1116,
+            "target_IT": 0.1214,
+            "mean": 0.0987,
+            "min": 0.075,
+            "max": 0.1244,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "7_peeled_core_lag1_bits": {
+            "target_ZL": 0.0195,
+            "target_IT": 0.0165,
+            "mean": 0.0029,
+            "min": -0.0039,
+            "max": 0.0151,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "8_mean_word_len": {
+            "target_ZL": 4.79,
+            "target_IT": 4.878,
+            "mean": 4.8904,
+            "min": 4.834,
+            "max": 4.932,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "9_char_cond_entropy_bits": {
+            "target_ZL": 2.137,
+            "target_IT": 2.128,
+            "mean": 2.2219,
+            "min": 2.2046,
+            "max": 2.2343,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "10_type_token_ratio": {
+            "target_ZL": 0.3483,
+            "target_IT": 0.355,
+            "mean": 0.3398,
+            "min": 0.3309,
+            "max": 0.3473,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "11_hapax_type_share": {
+            "target_ZL": 0.7086,
+            "target_IT": 0.7087,
+            "mean": 0.5795,
+            "min": 0.552,
+            "max": 0.598,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "12a_hollow_mid_6_20_share": {
+            "target_ZL": 0.2267,
+            "target_IT": 0.2277,
+            "mean": 0.2696,
+            "min": 0.2407,
+            "max": 0.2934,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "12b_core_gt20_share": {
+            "target_ZL": 0.3331,
+            "target_IT": 0.3164,
+            "mean": 0.2371,
+            "min": 0.2064,
+            "max": 0.2676,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "13_hapax_mid_to_edge_ratio": {
+            "target_ZL": 0.578,
+            "target_IT": 0.599,
+            "mean": 0.9984,
+            "min": 0.873,
+            "max": 1.11,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "14_cross_half_type_exist": {
+            "target_ZL": 0.3929,
+            "target_IT": 0.3833,
+            "mean": 0.6605,
+            "min": 0.6413,
+            "max": 0.6756,
+            "in_range": false,
+            "in_20pct": false
+          }
+        }
+      },
+      "G7_StatefulHomophonic": {
+        "passes_in_25draw_range_of_17": 10,
+        "passes_within_20pct_of_17": 10,
+        "metrics": {
+          "1_immed_rep_ratio": {
+            "target_ZL": 1.147,
+            "target_IT": 1.205,
+            "mean": 0.9548,
+            "min": 0.538,
+            "max": 1.33,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "2_adj_edit12_excess_pp": {
+            "target_ZL": 2.47,
+            "target_IT": 2.43,
+            "mean": 0.964,
+            "min": 0.07,
+            "max": 1.65,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "3_intra_line_seam_bits": {
+            "target_ZL": 0.1376,
+            "target_IT": 0.1145,
+            "mean": 0.0871,
+            "min": 0.0713,
+            "max": 0.1091,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "4a_post_break_q_after_y": {
+            "target_ZL": 0.0367,
+            "target_IT": 0.0354,
+            "mean": 0.0116,
+            "min": 0.0,
+            "max": 0.0417,
+            "in_range": true,
+            "in_20pct": false
+          },
+          "4b_pre_break_len_diff": {
+            "target_ZL": -0.313,
+            "target_IT": -0.533,
+            "mean": -0.4499,
+            "min": -0.653,
+            "max": -0.193,
+            "in_range": true,
+            "in_20pct": false
+          },
+          "5_line_start_dys_rate": {
+            "target_ZL": 0.4286,
+            "target_IT": 0.4233,
+            "mean": 0.4188,
+            "min": 0.3827,
+            "max": 0.4377,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "6a_full_line_last_len_diff": {
+            "target_ZL": -0.231,
+            "target_IT": -0.369,
+            "mean": -0.3376,
+            "min": -0.501,
+            "max": -0.14,
+            "in_range": true,
+            "in_20pct": false
+          },
+          "6b_line_end_m_rate": {
+            "target_ZL": 0.1116,
+            "target_IT": 0.1214,
+            "mean": 0.0727,
+            "min": 0.0526,
+            "max": 0.0925,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "7_peeled_core_lag1_bits": {
+            "target_ZL": 0.0195,
+            "target_IT": 0.0165,
+            "mean": 0.0454,
+            "min": 0.0209,
+            "max": 0.0795,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "8_mean_word_len": {
+            "target_ZL": 4.79,
+            "target_IT": 4.878,
+            "mean": 4.6649,
+            "min": 4.633,
+            "max": 4.712,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "9_char_cond_entropy_bits": {
+            "target_ZL": 2.137,
+            "target_IT": 2.128,
+            "mean": 2.1535,
+            "min": 2.133,
+            "max": 2.1819,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "10_type_token_ratio": {
+            "target_ZL": 0.3483,
+            "target_IT": 0.355,
+            "mean": 0.3416,
+            "min": 0.3306,
+            "max": 0.3514,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "11_hapax_type_share": {
+            "target_ZL": 0.7086,
+            "target_IT": 0.7087,
+            "mean": 0.6927,
+            "min": 0.6742,
+            "max": 0.7091,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "12a_hollow_mid_6_20_share": {
+            "target_ZL": 0.2267,
+            "target_IT": 0.2277,
+            "mean": 0.2017,
+            "min": 0.1796,
+            "max": 0.2223,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "12b_core_gt20_share": {
+            "target_ZL": 0.3331,
+            "target_IT": 0.3164,
+            "mean": 0.3483,
+            "min": 0.3274,
+            "max": 0.3643,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "13_hapax_mid_to_edge_ratio": {
+            "target_ZL": 0.578,
+            "target_IT": 0.599,
+            "mean": 0.6188,
+            "min": 0.566,
+            "max": 0.681,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "14_cross_half_type_exist": {
+            "target_ZL": 0.3929,
+            "target_IT": 0.3833,
+            "mean": 0.426,
+            "min": 0.412,
+            "max": 0.4438,
+            "in_range": false,
+            "in_20pct": true
+          }
+        }
+      },
+      "G7b_LatinHerbal": {
+        "passes_in_25draw_range_of_17": 5,
+        "passes_within_20pct_of_17": 11,
+        "metrics": {
+          "1_immed_rep_ratio": {
+            "target_ZL": 1.147,
+            "target_IT": 1.205,
+            "mean": 1.1591,
+            "min": 0.975,
+            "max": 1.371,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "2_adj_edit12_excess_pp": {
+            "target_ZL": 2.47,
+            "target_IT": 2.43,
+            "mean": 1.2104,
+            "min": -0.06,
+            "max": 1.99,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "3_intra_line_seam_bits": {
+            "target_ZL": 0.1376,
+            "target_IT": 0.1145,
+            "mean": 0.0884,
+            "min": 0.0686,
+            "max": 0.1063,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "4a_post_break_q_after_y": {
+            "target_ZL": 0.0367,
+            "target_IT": 0.0354,
+            "mean": 0.0111,
+            "min": 0.0,
+            "max": 0.0282,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "4b_pre_break_len_diff": {
+            "target_ZL": -0.313,
+            "target_IT": -0.533,
+            "mean": -0.5934,
+            "min": -0.858,
+            "max": -0.374,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "5_line_start_dys_rate": {
+            "target_ZL": 0.4286,
+            "target_IT": 0.4233,
+            "mean": 0.4141,
+            "min": 0.3893,
+            "max": 0.443,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "6a_full_line_last_len_diff": {
+            "target_ZL": -0.231,
+            "target_IT": -0.369,
+            "mean": -0.4946,
+            "min": -0.713,
+            "max": -0.276,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "6b_line_end_m_rate": {
+            "target_ZL": 0.1116,
+            "target_IT": 0.1214,
+            "mean": 0.0681,
+            "min": 0.0526,
+            "max": 0.0797,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "7_peeled_core_lag1_bits": {
+            "target_ZL": 0.0195,
+            "target_IT": 0.0165,
+            "mean": 0.0288,
+            "min": 0.0158,
+            "max": 0.043,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "8_mean_word_len": {
+            "target_ZL": 4.79,
+            "target_IT": 4.878,
+            "mean": 4.6943,
+            "min": 4.661,
+            "max": 4.728,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "9_char_cond_entropy_bits": {
+            "target_ZL": 2.137,
+            "target_IT": 2.128,
+            "mean": 2.099,
+            "min": 2.0746,
+            "max": 2.1138,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "10_type_token_ratio": {
+            "target_ZL": 0.3483,
+            "target_IT": 0.355,
+            "mean": 0.3345,
+            "min": 0.3247,
+            "max": 0.3455,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "11_hapax_type_share": {
+            "target_ZL": 0.7086,
+            "target_IT": 0.7087,
+            "mean": 0.6986,
+            "min": 0.6857,
+            "max": 0.7111,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "12a_hollow_mid_6_20_share": {
+            "target_ZL": 0.2267,
+            "target_IT": 0.2277,
+            "mean": 0.194,
+            "min": 0.1766,
+            "max": 0.2215,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "12b_core_gt20_share": {
+            "target_ZL": 0.3331,
+            "target_IT": 0.3164,
+            "mean": 0.3663,
+            "min": 0.3392,
+            "max": 0.3842,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "13_hapax_mid_to_edge_ratio": {
+            "target_ZL": 0.578,
+            "target_IT": 0.599,
+            "mean": 0.6061,
+            "min": 0.556,
+            "max": 0.669,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "14_cross_half_type_exist": {
+            "target_ZL": 0.3929,
+            "target_IT": 0.3833,
+            "mean": 0.4277,
+            "min": 0.4107,
+            "max": 0.4427,
+            "in_range": false,
+            "in_20pct": true
+          }
+        }
+      },
+      "G_Naibbe_Deck": {
+        "passes_in_25draw_range_of_17": 4,
+        "passes_within_20pct_of_17": 6,
+        "metrics": {
+          "1_immed_rep_ratio": {
+            "target_ZL": 1.147,
+            "target_IT": 1.205,
+            "mean": 0.352,
+            "min": 0.119,
+            "max": 0.643,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "2_adj_edit12_excess_pp": {
+            "target_ZL": 2.47,
+            "target_IT": 2.43,
+            "mean": -0.2232,
+            "min": -0.71,
+            "max": 0.46,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "3_intra_line_seam_bits": {
+            "target_ZL": 0.1376,
+            "target_IT": 0.1145,
+            "mean": 0.0033,
+            "min": -0.0026,
+            "max": 0.0088,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "4a_post_break_q_after_y": {
+            "target_ZL": 0.0367,
+            "target_IT": 0.0354,
+            "mean": 0.1704,
+            "min": 0.0941,
+            "max": 0.2617,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "4b_pre_break_len_diff": {
+            "target_ZL": -0.313,
+            "target_IT": -0.533,
+            "mean": 0.0109,
+            "min": -0.218,
+            "max": 0.217,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "5_line_start_dys_rate": {
+            "target_ZL": 0.4286,
+            "target_IT": 0.4233,
+            "mean": 0.2357,
+            "min": 0.211,
+            "max": 0.2661,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "6a_full_line_last_len_diff": {
+            "target_ZL": -0.231,
+            "target_IT": -0.369,
+            "mean": -0.0138,
+            "min": -0.208,
+            "max": 0.165,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "6b_line_end_m_rate": {
+            "target_ZL": 0.1116,
+            "target_IT": 0.1214,
+            "mean": 0.044,
+            "min": 0.0255,
+            "max": 0.0574,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "7_peeled_core_lag1_bits": {
+            "target_ZL": 0.0195,
+            "target_IT": 0.0165,
+            "mean": 0.0085,
+            "min": 0.0031,
+            "max": 0.0219,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "8_mean_word_len": {
+            "target_ZL": 4.79,
+            "target_IT": 4.878,
+            "mean": 5.436,
+            "min": 5.399,
+            "max": 5.476,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "9_char_cond_entropy_bits": {
+            "target_ZL": 2.137,
+            "target_IT": 2.128,
+            "mean": 2.1272,
+            "min": 2.1091,
+            "max": 2.1481,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "10_type_token_ratio": {
+            "target_ZL": 0.3483,
+            "target_IT": 0.355,
+            "mean": 0.4075,
+            "min": 0.3947,
+            "max": 0.4147,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "11_hapax_type_share": {
+            "target_ZL": 0.7086,
+            "target_IT": 0.7087,
+            "mean": 0.7073,
+            "min": 0.6918,
+            "max": 0.7218,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "12a_hollow_mid_6_20_share": {
+            "target_ZL": 0.2267,
+            "target_IT": 0.2277,
+            "mean": 0.1283,
+            "min": 0.1006,
+            "max": 0.1527,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "12b_core_gt20_share": {
+            "target_ZL": 0.3331,
+            "target_IT": 0.3164,
+            "mean": 0.3318,
+            "min": 0.3081,
+            "max": 0.3628,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "13_hapax_mid_to_edge_ratio": {
+            "target_ZL": 0.578,
+            "target_IT": 0.599,
+            "mean": 1.0015,
+            "min": 0.932,
+            "max": 1.092,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "14_cross_half_type_exist": {
+            "target_ZL": 0.3929,
+            "target_IT": 0.3833,
+            "mean": 0.1759,
+            "min": 0.1639,
+            "max": 0.1847,
+            "in_range": false,
+            "in_20pct": false
+          }
+        }
+      }
+    }
+  },
+  "Currier_B": {
+    "odd_pages": 41,
+    "models": {
+      "G7_NullScribe": {
+        "passes_in_25draw_range_of_17": 4,
+        "passes_within_20pct_of_17": 9,
+        "metrics": {
+          "1_immed_rep_ratio": {
+            "target_ZL": 1.374,
+            "target_IT": 1.357,
+            "mean": 1.7466,
+            "min": 1.31,
+            "max": 2.529,
+            "in_range": true,
+            "in_20pct": false
+          },
+          "2_adj_edit12_excess_pp": {
+            "target_ZL": 1.5,
+            "target_IT": 1.23,
+            "mean": 0.9712,
+            "min": 0.45,
+            "max": 1.46,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "3_intra_line_seam_bits": {
+            "target_ZL": 0.2417,
+            "target_IT": 0.2266,
+            "mean": 0.1207,
+            "min": 0.1109,
+            "max": 0.1304,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "4a_post_break_q_after_y": {
+            "target_ZL": 0.0758,
+            "target_IT": 0.0896,
+            "mean": 0.0794,
+            "min": 0.0167,
+            "max": 0.1538,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "4b_pre_break_len_diff": {
+            "target_ZL": -0.937,
+            "target_IT": -1.036,
+            "mean": -0.5055,
+            "min": -0.946,
+            "max": 0.082,
+            "in_range": true,
+            "in_20pct": false
+          },
+          "5_line_start_dys_rate": {
+            "target_ZL": 0.4786,
+            "target_IT": 0.4788,
+            "mean": 0.4611,
+            "min": 0.4359,
+            "max": 0.4921,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "6a_full_line_last_len_diff": {
+            "target_ZL": -0.627,
+            "target_IT": -0.675,
+            "mean": -0.4677,
+            "min": -0.59,
+            "max": -0.386,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "6b_line_end_m_rate": {
+            "target_ZL": 0.2146,
+            "target_IT": 0.2034,
+            "mean": 0.1855,
+            "min": 0.1602,
+            "max": 0.2047,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "7_peeled_core_lag1_bits": {
+            "target_ZL": 0.0348,
+            "target_IT": 0.0398,
+            "mean": 0.0089,
+            "min": 0.0042,
+            "max": 0.0153,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "8_mean_word_len": {
+            "target_ZL": 5.089,
+            "target_IT": 5.147,
+            "mean": 5.1559,
+            "min": 5.123,
+            "max": 5.198,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "9_char_cond_entropy_bits": {
+            "target_ZL": 1.9863,
+            "target_IT": 2.0067,
+            "mean": 2.0804,
+            "min": 2.0684,
+            "max": 2.0946,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "10_type_token_ratio": {
+            "target_ZL": 0.2477,
+            "target_IT": 0.2604,
+            "mean": 0.2578,
+            "min": 0.2517,
+            "max": 0.2632,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "11_hapax_type_share": {
+            "target_ZL": 0.6716,
+            "target_IT": 0.6745,
+            "mean": 0.5795,
+            "min": 0.5726,
+            "max": 0.5917,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "12a_hollow_mid_6_20_share": {
+            "target_ZL": 0.1772,
+            "target_IT": 0.188,
+            "mean": 0.2017,
+            "min": 0.1839,
+            "max": 0.223,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "12b_core_gt20_share": {
+            "target_ZL": 0.5005,
+            "target_IT": 0.4739,
+            "mean": 0.433,
+            "min": 0.4172,
+            "max": 0.4449,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "13_hapax_mid_to_edge_ratio": {
+            "target_ZL": 0.497,
+            "target_IT": 0.498,
+            "mean": 0.8446,
+            "min": 0.781,
+            "max": 0.914,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "14_cross_half_type_exist": {
+            "target_ZL": 0.3976,
+            "target_IT": 0.383,
+            "mean": 0.5873,
+            "min": 0.5788,
+            "max": 0.5999,
+            "in_range": false,
+            "in_20pct": false
+          }
+        }
+      },
+      "G7_StatefulHomophonic": {
+        "passes_in_25draw_range_of_17": 6,
+        "passes_within_20pct_of_17": 12,
+        "metrics": {
+          "1_immed_rep_ratio": {
+            "target_ZL": 1.374,
+            "target_IT": 1.357,
+            "mean": 0.904,
+            "min": 0.64,
+            "max": 1.207,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "2_adj_edit12_excess_pp": {
+            "target_ZL": 1.5,
+            "target_IT": 1.23,
+            "mean": 1.0696,
+            "min": 0.44,
+            "max": 1.52,
+            "in_range": true,
+            "in_20pct": false
+          },
+          "3_intra_line_seam_bits": {
+            "target_ZL": 0.2417,
+            "target_IT": 0.2266,
+            "mean": 0.1432,
+            "min": 0.1319,
+            "max": 0.1506,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "4a_post_break_q_after_y": {
+            "target_ZL": 0.0758,
+            "target_IT": 0.0896,
+            "mean": 0.0841,
+            "min": 0.0,
+            "max": 0.1538,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "4b_pre_break_len_diff": {
+            "target_ZL": -0.937,
+            "target_IT": -1.036,
+            "mean": -0.7832,
+            "min": -1.114,
+            "max": -0.549,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "5_line_start_dys_rate": {
+            "target_ZL": 0.4786,
+            "target_IT": 0.4788,
+            "mean": 0.4384,
+            "min": 0.413,
+            "max": 0.4676,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "6a_full_line_last_len_diff": {
+            "target_ZL": -0.627,
+            "target_IT": -0.675,
+            "mean": -0.6921,
+            "min": -0.783,
+            "max": -0.58,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "6b_line_end_m_rate": {
+            "target_ZL": 0.2146,
+            "target_IT": 0.2034,
+            "mean": 0.1566,
+            "min": 0.1316,
+            "max": 0.1771,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "7_peeled_core_lag1_bits": {
+            "target_ZL": 0.0348,
+            "target_IT": 0.0398,
+            "mean": 0.0591,
+            "min": 0.0506,
+            "max": 0.0672,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "8_mean_word_len": {
+            "target_ZL": 5.089,
+            "target_IT": 5.147,
+            "mean": 4.9697,
+            "min": 4.93,
+            "max": 5.009,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "9_char_cond_entropy_bits": {
+            "target_ZL": 1.9863,
+            "target_IT": 2.0067,
+            "mean": 2.0643,
+            "min": 2.0417,
+            "max": 2.0771,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "10_type_token_ratio": {
+            "target_ZL": 0.2477,
+            "target_IT": 0.2604,
+            "mean": 0.2591,
+            "min": 0.2535,
+            "max": 0.2643,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "11_hapax_type_share": {
+            "target_ZL": 0.6716,
+            "target_IT": 0.6745,
+            "mean": 0.6569,
+            "min": 0.6409,
+            "max": 0.6646,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "12a_hollow_mid_6_20_share": {
+            "target_ZL": 0.1772,
+            "target_IT": 0.188,
+            "mean": 0.1834,
+            "min": 0.1712,
+            "max": 0.2059,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "12b_core_gt20_share": {
+            "target_ZL": 0.5005,
+            "target_IT": 0.4739,
+            "mean": 0.4752,
+            "min": 0.4581,
+            "max": 0.4933,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "13_hapax_mid_to_edge_ratio": {
+            "target_ZL": 0.497,
+            "target_IT": 0.498,
+            "mean": 0.4752,
+            "min": 0.439,
+            "max": 0.511,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "14_cross_half_type_exist": {
+            "target_ZL": 0.3976,
+            "target_IT": 0.383,
+            "mean": 0.4307,
+            "min": 0.413,
+            "max": 0.4438,
+            "in_range": false,
+            "in_20pct": true
+          }
+        }
+      },
+      "G7b_LatinHerbal": {
+        "passes_in_25draw_range_of_17": 7,
+        "passes_within_20pct_of_17": 13,
+        "metrics": {
+          "1_immed_rep_ratio": {
+            "target_ZL": 1.374,
+            "target_IT": 1.357,
+            "mean": 1.2775,
+            "min": 1.09,
+            "max": 1.5,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "2_adj_edit12_excess_pp": {
+            "target_ZL": 1.5,
+            "target_IT": 1.23,
+            "mean": 1.8564,
+            "min": 1.38,
+            "max": 2.48,
+            "in_range": true,
+            "in_20pct": false
+          },
+          "3_intra_line_seam_bits": {
+            "target_ZL": 0.2417,
+            "target_IT": 0.2266,
+            "mean": 0.1473,
+            "min": 0.1367,
+            "max": 0.1649,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "4a_post_break_q_after_y": {
+            "target_ZL": 0.0758,
+            "target_IT": 0.0896,
+            "mean": 0.0724,
+            "min": 0.0,
+            "max": 0.1549,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "4b_pre_break_len_diff": {
+            "target_ZL": -0.937,
+            "target_IT": -1.036,
+            "mean": -0.8426,
+            "min": -1.095,
+            "max": -0.502,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "5_line_start_dys_rate": {
+            "target_ZL": 0.4786,
+            "target_IT": 0.4788,
+            "mean": 0.4325,
+            "min": 0.3995,
+            "max": 0.4573,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "6a_full_line_last_len_diff": {
+            "target_ZL": -0.627,
+            "target_IT": -0.675,
+            "mean": -0.8259,
+            "min": -0.934,
+            "max": -0.728,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "6b_line_end_m_rate": {
+            "target_ZL": 0.2146,
+            "target_IT": 0.2034,
+            "mean": 0.1538,
+            "min": 0.1227,
+            "max": 0.1771,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "7_peeled_core_lag1_bits": {
+            "target_ZL": 0.0348,
+            "target_IT": 0.0398,
+            "mean": 0.0498,
+            "min": 0.0408,
+            "max": 0.0588,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "8_mean_word_len": {
+            "target_ZL": 5.089,
+            "target_IT": 5.147,
+            "mean": 4.9658,
+            "min": 4.938,
+            "max": 5.003,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "9_char_cond_entropy_bits": {
+            "target_ZL": 1.9863,
+            "target_IT": 2.0067,
+            "mean": 2.0292,
+            "min": 2.0167,
+            "max": 2.0402,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "10_type_token_ratio": {
+            "target_ZL": 0.2477,
+            "target_IT": 0.2604,
+            "mean": 0.2573,
+            "min": 0.254,
+            "max": 0.2626,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "11_hapax_type_share": {
+            "target_ZL": 0.6716,
+            "target_IT": 0.6745,
+            "mean": 0.6607,
+            "min": 0.6519,
+            "max": 0.6733,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "12a_hollow_mid_6_20_share": {
+            "target_ZL": 0.1772,
+            "target_IT": 0.188,
+            "mean": 0.1817,
+            "min": 0.1684,
+            "max": 0.2009,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "12b_core_gt20_share": {
+            "target_ZL": 0.5005,
+            "target_IT": 0.4739,
+            "mean": 0.4806,
+            "min": 0.4619,
+            "max": 0.4926,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "13_hapax_mid_to_edge_ratio": {
+            "target_ZL": 0.497,
+            "target_IT": 0.498,
+            "mean": 0.4883,
+            "min": 0.449,
+            "max": 0.535,
+            "in_range": true,
+            "in_20pct": true
+          },
+          "14_cross_half_type_exist": {
+            "target_ZL": 0.3976,
+            "target_IT": 0.383,
+            "mean": 0.4346,
+            "min": 0.4212,
+            "max": 0.4484,
+            "in_range": false,
+            "in_20pct": true
+          }
+        }
+      },
+      "G_Naibbe_Deck": {
+        "passes_in_25draw_range_of_17": 0,
+        "passes_within_20pct_of_17": 4,
+        "metrics": {
+          "1_immed_rep_ratio": {
+            "target_ZL": 1.374,
+            "target_IT": 1.357,
+            "mean": 0.3666,
+            "min": 0.218,
+            "max": 0.576,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "2_adj_edit12_excess_pp": {
+            "target_ZL": 1.5,
+            "target_IT": 1.23,
+            "mean": -0.2752,
+            "min": -0.66,
+            "max": 0.12,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "3_intra_line_seam_bits": {
+            "target_ZL": 0.2417,
+            "target_IT": 0.2266,
+            "mean": 0.002,
+            "min": -0.0019,
+            "max": 0.0058,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "4a_post_break_q_after_y": {
+            "target_ZL": 0.0758,
+            "target_IT": 0.0896,
+            "mean": 0.1757,
+            "min": 0.0833,
+            "max": 0.3,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "4b_pre_break_len_diff": {
+            "target_ZL": -0.937,
+            "target_IT": -1.036,
+            "mean": 0.0339,
+            "min": -0.303,
+            "max": 0.373,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "5_line_start_dys_rate": {
+            "target_ZL": 0.4786,
+            "target_IT": 0.4788,
+            "mean": 0.2397,
+            "min": 0.2152,
+            "max": 0.2658,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "6a_full_line_last_len_diff": {
+            "target_ZL": -0.627,
+            "target_IT": -0.675,
+            "mean": 0.005,
+            "min": -0.093,
+            "max": 0.116,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "6b_line_end_m_rate": {
+            "target_ZL": 0.2146,
+            "target_IT": 0.2034,
+            "mean": 0.0416,
+            "min": 0.0317,
+            "max": 0.0593,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "7_peeled_core_lag1_bits": {
+            "target_ZL": 0.0348,
+            "target_IT": 0.0398,
+            "mean": 0.0079,
+            "min": 0.0024,
+            "max": 0.0106,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "8_mean_word_len": {
+            "target_ZL": 5.089,
+            "target_IT": 5.147,
+            "mean": 5.4382,
+            "min": 5.396,
+            "max": 5.472,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "9_char_cond_entropy_bits": {
+            "target_ZL": 1.9863,
+            "target_IT": 2.0067,
+            "mean": 2.1272,
+            "min": 2.111,
+            "max": 2.1455,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "10_type_token_ratio": {
+            "target_ZL": 0.2477,
+            "target_IT": 0.2604,
+            "mean": 0.3158,
+            "min": 0.3109,
+            "max": 0.3238,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "11_hapax_type_share": {
+            "target_ZL": 0.6716,
+            "target_IT": 0.6745,
+            "mean": 0.614,
+            "min": 0.6041,
+            "max": 0.6291,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "12a_hollow_mid_6_20_share": {
+            "target_ZL": 0.1772,
+            "target_IT": 0.188,
+            "mean": 0.1057,
+            "min": 0.0938,
+            "max": 0.1187,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "12b_core_gt20_share": {
+            "target_ZL": 0.5005,
+            "target_IT": 0.4739,
+            "mean": 0.424,
+            "min": 0.4142,
+            "max": 0.4377,
+            "in_range": false,
+            "in_20pct": true
+          },
+          "13_hapax_mid_to_edge_ratio": {
+            "target_ZL": 0.497,
+            "target_IT": 0.498,
+            "mean": 0.9913,
+            "min": 0.875,
+            "max": 1.096,
+            "in_range": false,
+            "in_20pct": false
+          },
+          "14_cross_half_type_exist": {
+            "target_ZL": 0.3976,
+            "target_IT": 0.383,
+            "mean": 0.2262,
+            "min": 0.2168,
+            "max": 0.2325,
+            "in_range": false,
+            "in_20pct": false
+          }
+        }
+      }
+    }
+  }
+}

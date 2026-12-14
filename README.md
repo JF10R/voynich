@@ -1,16 +1,17 @@
 # Laboratoire de Recherche Voynich (`D:/github/voynich`)
 
-Espace reproductible pour l'étude cryptographique et structurelle du manuscrit Voynich (Beinecke MS 408), conduit sur **les deux transcriptions IVTFF (`ZL3b-n.txt` et `IT2a-n.txt`)**, la couche normalisée `tokens.tsv` et **`12` corpus historiques témoins**, après audit complet des deux dépôts de référence :
+Espace reproductible pour l'étude cryptographique et structurelle du manuscrit Voynich (Beinecke MS 408), conduit sur **les deux transcriptions IVTFF (`ZL3b-n.txt` et `IT2a-n.txt`)**, la couche normalisée `tokens.tsv`, **`12` corpus témoins** et **`40` traités historiques ciblés** (`data/period/`), après audit complet des deux dépôts de référence :
 - [`Bystroushaak/lets_crack_voynich`](https://github.com/Bystroushaak/lets_crack_voynich) (cloné en lecture seule dans `external/lets_crack_voynich/`, hors images lourdes)
 - [`alxbouchard/voynich-research`](https://github.com/alxbouchard/voynich-research) (cloné en lecture seule dans `external/voynich-research/`, hors archives compressées)
 
 ## Architecture et Documents Clés
 
-- **[docs/SYNTHESE_ENIGME.md](docs/SYNTHESE_ENIGME.md)** — **Synthèse générale (`exp01`–`exp06`)** : lois établies sur `ZL` et `IT`, réfutations, bilan du banc syllabique calibré et comparaison `G1`–`G6`.
+- **[docs/SYNTHESE_ENIGME.md](docs/SYNTHESE_ENIGME.md)** — **Synthèse générale (`exp01`–`exp10`)** : lois établies sur `ZL` et `IT`, réfutations, banc constructif `G1`–`G7` vs Naibbe 2025, crible HMM `40x4` + audit `exp08b`, ancres illustrées (`exp09`/`exp09b`) et frontière d'unicité (`exp10`).
 - [docs/prior_art_ledger.md](docs/prior_art_ledger.md) — Registre audité des invariants et du cimetière d'hypothèses des deux dépôts de référence.
 - [docs/discovery/2026-12-14-voynich-open-loop.md](docs/discovery/2026-12-14-voynich-open-loop.md) — Rapport `/open-loop-discovery` Cycle-1 (sondes brutes, sources XVe s., tournoi par paires).
 - [docs/discovery/2026-12-14-cycle2-synthesis.md](docs/discovery/2026-12-14-cycle2-synthesis.md) — Rapport `/open-loop-discovery` Cycle-2 (sur les résidus `exp01`–`exp03`).
-- [src/voynich_lib.py](src/voynich_lib.py) & [tests/test_voynich_lib.py](tests/test_voynich_lib.py) — Parseur unifié `ZL3b-n`/`IT2a-n`/`tokens.tsv`, pelage morphologique en 4 couches, distance d'édition rapide et chargeur des `12` langues témoins.
+- [src/voynich_lib.py](src/voynich_lib.py) & [tests/test_voynich_lib.py](tests/test_voynich_lib.py) — Parseur unifié `ZL3b-n`/`IT2a-n`/`tokens.tsv`, pelage morphologique en 4 couches, distance d'édition rapide, étiquettes Zodiac `299` (`&Lz`) et chargeur `12` + `40` corpus.
+- [src/voynich_hmm.py](src/voynich_hmm.py) & [tests/test_voynich_hmm.py](tests/test_voynich_hmm.py) — Moteur HMM vectorisé par lots (Forward-Backward mis à l'échelle, Baum-Welch EM, Viterbi) vérifié contre énumération exacte (`< 1e-10`).
 
 ## Expériences reproductibles (`probes/` et `experiments/`)
 
@@ -23,12 +24,17 @@ Espace reproductible pour l'étude cryptographique et structurelle du manuscrit 
 | [experiments/exp03_layer_peeling_cryptanalysis.py](experiments/exp03_layer_peeling_cryptanalysis.py) + [probes/exp03_sa_probe.py](probes/exp03_sa_probe.py) | Vague 2 : pelage 4 couches & inertie `k/t` | Inertie `k/t` intra-ligne (`+6,65/+6,84/+3,93 pp`, nulle pour `p/f`) ; mémoire ordre 2 (`z=6,2–7,8`) ; résidu cœur `0,024–0,073 bit` non alignable sur 5 langues |
 | [experiments/exp04_bimodal_scribe_benchmark.py](experiments/exp04_bimodal_scribe_benchmark.py) | Vague 3 : banc constructif (`G1–G4`, `30` tirages) | Encadre le Voynich entre `G2` (combinatoire, `core_MI=0,001–0,003`) et `G3` (latin lettres sous surface `G2`, `core_MI=0,075–0,107`), réfute `G1` (`imm_rep=4,9x`) |
 | [experiments/exp05_syllable_decipherment_gate.py](experiments/exp05_syllable_decipherment_gate.py) | Vague 4 : test syllabique calibré (`12` langues) | Témoins positifs passent sur `9/12` langues (`catalan 22/32, z=23,0`), mais le Voynich échoue sur `12/12` en double validation `ZL`+`IT` |
-| [experiments/exp06_unified_scribe_closure.py](experiments/exp06_unified_scribe_closure.py) | Vague 4 : clôture unifiée (`G5` vs `G6` syllabique vs `G1`) | `G6` (syllabes homophoniques plusieurs-vers-plusieurs sous surface `G5`) atteint **`10/17` (`7/17` plage A, `6/17` plage B)** et reproduit `core_MI` (`0,024`/`0,039`), hapax, creux `6..20x` et chevauchement `38 %` |
+| [experiments/exp06_unified_scribe_closure.py](experiments/exp06_unified_scribe_closure.py) | Vague 4 : clôture unifiée (`G5` vs `G6` syllabique vs `G1`) | `G6` (syllabes homophoniques plusieurs-vers-plusieurs sous surface `G5`) atteint `10/17` (`7/17` plage A, `6/17` plage B) |
+| [experiments/exp07_g7_stateful_cipher_closure.py](experiments/exp07_g7_stateful_cipher_closure.py) | Vague 5 : fermeture `G7` & banc `Naibbe 2025` | `G7b` Latin Herbal (`7/17` plage, `13/17` tol20, `14/17` union B) et `G7` Bologna (`10/17` plage A) écrasent `Naibbe` (`0/17` plage, `4/17` tol20 B) |
+| [experiments/exp08_homophonic_hmm_40corpora.py](experiments/exp08_homophonic_hmm_40corpora.py) + [exp08b](experiments/exp08b_survivor_key_audit.py) | Vague 6 : crible HMM `40x4` & audit fermé 32 états | `POS_CTRL_G7` passe (`lift_z=+4,58, z_fake=+7,85`) ; les `4` survivants (`armenian_heratsi`, `oldczech_herbar`, `latin_herbal`, `oldczech_hvezdarstvi`) restent strictement `<= NEG_CTRL_MARKOV_CORE` |
+| [experiments/exp09_rosetta_zodiac_and_cribs.py](experiments/exp09_rosetta_zodiac_and_cribs.py) + [exp09b](experiments/exp09b_astrolabe_audit.py) | Vague 6 : Rosette, Zodiaque `&Lz` & cribs botaniques | Rosette nulle (`p=0,46/0,68`) ; chaînes horaires `&Lz` à `lag=1` (`okalar->okal->okaly`), nulle sur `lag=7/10` ; `exp09b` réfute l'astrolabe (`p=0,62`) ; cribs plantes nuls (`POS_CTRL p=0,001`) |
+| [experiments/exp10_viterbi_readout_and_bounds.py](experiments/exp10_viterbi_readout_and_bounds.py) | Vague 7 : Viterbi vs apophénie & enveloppe `48` cellules | `REAL_VOYNICH` (`7–29 %`) indistinguable de `NEG_CTRL_G7_NULL` (`6–20 %`) ; `13/48` régimes détectables (`H >= 8–16` ou `null >= 25 %` sous seuil) |
 
 ## Reproduire
 
 ```powershell
 python D:/github/voynich/tests/test_voynich_lib.py
+python D:/github/voynich/tests/test_voynich_hmm.py
 python D:/github/voynich/experiments/exp01_copyfit_seam.py
 python D:/github/voynich/experiments/exp02_rarity_and_boundaries.py
 python D:/github/voynich/experiments/exp03_layer_peeling_cryptanalysis.py
@@ -36,6 +42,12 @@ python D:/github/voynich/probes/exp03_sa_probe.py
 python D:/github/voynich/experiments/exp04_bimodal_scribe_benchmark.py
 python D:/github/voynich/experiments/exp05_syllable_decipherment_gate.py
 python D:/github/voynich/experiments/exp06_unified_scribe_closure.py
+python D:/github/voynich/experiments/exp07_g7_stateful_cipher_closure.py
+python D:/github/voynich/experiments/exp08_homophonic_hmm_40corpora.py
+python D:/github/voynich/experiments/exp08b_survivor_key_audit.py
+python D:/github/voynich/experiments/exp09_rosetta_zodiac_and_cribs.py
+python D:/github/voynich/experiments/exp09b_astrolabe_audit.py
+python D:/github/voynich/experiments/exp10_viterbi_readout_and_bounds.py
 ```
 
 *Attribution : les transcriptions `ZL3b-n.txt` (Zandbergen/Landini), `IT2a-n.txt` (Takahashi) et les corpus témoins conservent leurs licences d'origine (`external/voynich-research/NOTICE.md`).*

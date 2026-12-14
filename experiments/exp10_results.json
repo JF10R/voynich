@@ -1,0 +1,755 @@
+{
+  "runtime_sec": 59.99,
+  "viterbi_readout_gate": {
+    "armenian_heratsi_fevers": {
+      "POS_CTRL_G7": {
+        "ge4_lex_cov_pct": 5.38,
+        "char_trigram_xent": 6.9102,
+        "samples": [
+          "եւ ե եւ եւ եւ եւ եւ եւ եւ եւ եւ",
+          "եւ եւ եւ եւ եւ եւ [լինի] իւր եւ եւ եւ",
+          "եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ",
+          "եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ"
+        ]
+      },
+      "NEG_CTRL_G7_NULL": {
+        "ge4_lex_cov_pct": 6.13,
+        "char_trigram_xent": 7.0329,
+        "samples": [
+          "եւ [լինի] եւ եւ եւ եւ եւ եւ [լինի]",
+          "եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ",
+          "եւ եւ եւ եւ եւ եւ եւ [լինի] եւ եւ",
+          "եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ"
+        ]
+      },
+      "SHUFFLED_ODD": {
+        "ge4_lex_cov_pct": 3.36,
+        "char_trigram_xent": 7.0821,
+        "samples": [
+          "եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ լի",
+          "եւ [լինի] եւ եւ եւ եւ եւ [այնէ] որ եւ",
+          "եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ",
+          "եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ"
+        ]
+      },
+      "REAL_VOYNICH_ZL": {
+        "ge4_lex_cov_pct": 7.95,
+        "char_trigram_xent": 6.8491,
+        "samples": [
+          "եւ եւ եւ եւ [լինի] եւ եւ եւ եւ եւ",
+          "եւ եւ եւ եւ եւ եւ եւ եւ լի եւ եւ եւ",
+          "եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ",
+          "եւ եւ եւ եւ եւ [լինի] եւ եւ եւ"
+        ]
+      },
+      "REAL_VOYNICH_IT": {
+        "ge4_lex_cov_pct": 7.19,
+        "char_trigram_xent": 6.8128,
+        "samples": [
+          "եւ եւ եւ [լինի] եւ ի եւ եւ",
+          "եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ",
+          "եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ",
+          "եւ եւ եւ եւ եւ եւ եւ եւ եւ ա"
+        ]
+      },
+      "odd_plaintext_ref_head": "ա ռ յունապ քսան հատ եւ սպոտան յիսուն հատ սպիտակ թուզ եօթն հատ փառիս աւուշան որ է ձարխոտ եօթն դրամ մարուխի տակ կեղեւած տասն դրամ զուփայ հինգ դրամ զայս ամէն ի յաման մի արկ եւ հինգ լիտր ջուր արկ ի",
+      "showcase_folios_zl": [
+        {
+          "folio": "f1v",
+          "line": 1,
+          "eva": "kchsy chydaiin ol o l tchey char cfhar am",
+          "decoded": "եւ եւ եւ եւ եւ եւ եւ եւ եւ"
+        },
+        {
+          "folio": "f1v",
+          "line": 2,
+          "eva": "yteey char or ochy dcho lkody okodar chody",
+          "decoded": "եւ եւ լի եւ եւ եւ եւ եւ"
+        },
+        {
+          "folio": "f1v",
+          "line": 3,
+          "eva": "da ckhy ckhockhy shy dksheey cthy kotchody dal",
+          "decoded": "եւ եւ եւ եւ եւ եւ եւ եւ"
+        },
+        {
+          "folio": "f1v",
+          "line": 4,
+          "eva": "dol chokeo dair dam sochey chokody",
+          "decoded": "եւ եւ եւ եւ եւ եւ"
+        },
+        {
+          "folio": "f1v",
+          "line": 5,
+          "eva": "potoy shol dair cphoal dar chey tody otoaiin shoshy",
+          "decoded": "եւ եւ եւ եւ եւ եւ եւ եւ եւ"
+        },
+        {
+          "folio": "f1v",
+          "line": 6,
+          "eva": "choky chol ctho l shol okal dolchey chodo lol chy cthy",
+          "decoded": "եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ եւ"
+        }
+      ]
+    },
+    "oldczech_herbar": {
+      "POS_CTRL_G7": {
+        "ge4_lex_cov_pct": 26.3,
+        "char_trigram_xent": 5.0665,
+        "samples": [
+          "[jest] [horke] [ktoz] a a a a ano a",
+          "a a a de a a a a a a a a",
+          "a a a a a a a a a a a",
+          "ti a a a a a a a [jest] a"
+        ]
+      },
+      "NEG_CTRL_G7_NULL": {
+        "ge4_lex_cov_pct": 20.07,
+        "char_trigram_xent": 5.2692,
+        "samples": [
+          "a [take] a a a a a a a a",
+          "a a a a a a a a a a a a",
+          "a a a a a a a a a a a",
+          "a a a a a a a a a a"
+        ]
+      },
+      "SHUFFLED_ODD": {
+        "ge4_lex_cov_pct": 20.95,
+        "char_trigram_xent": 5.2145,
+        "samples": [
+          "a a a a a a a a a a a",
+          "a a a [ktoz] a a a a ne [take] [ktoz]",
+          "a a a a a a a a a a a",
+          "a a a a a a a a a a"
+        ]
+      },
+      "REAL_VOYNICH_ZL": {
+        "ge4_lex_cov_pct": 28.71,
+        "char_trigram_xent": 4.9858,
+        "samples": [
+          "a a a a a a a a a a a",
+          "a a a a a a a a a a a a",
+          "a a a a a a a a a a a",
+          "a a a a a a [spomocno] a"
+        ]
+      },
+      "REAL_VOYNICH_IT": {
+        "ge4_lex_cov_pct": 25.65,
+        "char_trigram_xent": 5.0246,
+        "samples": [
+          "a a a a a a a a a",
+          "a a a a a a a a a a a a",
+          "a a a a a a a a a a a a",
+          "a a a a a a a a a ta"
+        ]
+      },
+      "odd_plaintext_ref_head": "ktoz sieme jeho pie s octem privodi tracenie a moc a obmekcuje tvrdost slezeny take ktoz ji na ctitrobu s soli hryze dava prirozenu zadost a navracuje a necistotu ven vyzene take ktoz ji zkrajie a soli potrusi a necha",
+      "showcase_folios_zl": [
+        {
+          "folio": "f1v",
+          "line": 1,
+          "eva": "kchsy chydaiin ol o l tchey char cfhar am",
+          "decoded": "a a a a a a a a a"
+        },
+        {
+          "folio": "f1v",
+          "line": 2,
+          "eva": "yteey char or ochy dcho lkody okodar chody",
+          "decoded": "a a a a a a a a"
+        },
+        {
+          "folio": "f1v",
+          "line": 3,
+          "eva": "da ckhy ckhockhy shy dksheey cthy kotchody dal",
+          "decoded": "a a a a a a a a"
+        },
+        {
+          "folio": "f1v",
+          "line": 4,
+          "eva": "dol chokeo dair dam sochey chokody",
+          "decoded": "a a a a a a"
+        },
+        {
+          "folio": "f1v",
+          "line": 5,
+          "eva": "potoy shol dair cphoal dar chey tody otoaiin shoshy",
+          "decoded": "a a a a a a a a a"
+        },
+        {
+          "folio": "f1v",
+          "line": 6,
+          "eva": "choky chol ctho l shol okal dolchey chodo lol chy cthy",
+          "decoded": "a a a a a a a a a a a"
+        }
+      ]
+    },
+    "latin_herbal_egerton747": {
+      "POS_CTRL_G7": {
+        "ge4_lex_cov_pct": 9.34,
+        "char_trigram_xent": 5.2167,
+        "samples": [
+          "et et et po na et et [contra] et et",
+          "et et et et et et et et et et et et",
+          "et et et et et et et et et et et",
+          "et et et et et et et et et et"
+        ]
+      },
+      "NEG_CTRL_G7_NULL": {
+        "ge4_lex_cov_pct": 9.79,
+        "char_trigram_xent": 5.1806,
+        "samples": [
+          "et [contra] et et et et et et et et",
+          "et et et et et et et et et et et et",
+          "et et et et et et et et et et et",
+          "et et et et et et et et et et"
+        ]
+      },
+      "SHUFFLED_ODD": {
+        "ge4_lex_cov_pct": 8.67,
+        "char_trigram_xent": 5.1745,
+        "samples": [
+          "et et et et et et et et et et et",
+          "et et et e et et et et tum [contra] et",
+          "et et ca li et et et et et et et",
+          "et et et et et et et e et et"
+        ]
+      },
+      "REAL_VOYNICH_ZL": {
+        "ge4_lex_cov_pct": 9.6,
+        "char_trigram_xent": 5.1259,
+        "samples": [
+          "et et et et et et et et ti et et",
+          "et et et et et et et et et et et et",
+          "et et et et et et et et et et et",
+          "et et et et et et [modo] lo et"
+        ]
+      },
+      "REAL_VOYNICH_IT": {
+        "ge4_lex_cov_pct": 10.63,
+        "char_trigram_xent": 5.1142,
+        "samples": [
+          "et et et et et [contra] et et",
+          "et et et et et et et et et et et et",
+          "et et et et et et et et et et et et",
+          "et et et et et et et et et con"
+        ]
+      },
+      "odd_plaintext_ref_head": "sic confice pulverem boli cum suco plantaginis et per os detur vel iniciatur per cristere facta tamen prius purgatione si fit ex superiori intestino per hos si ex inferiori per anum iniciatur vel fiat hoc emplastrum confice pulverem boli cum",
+      "showcase_folios_zl": [
+        {
+          "folio": "f1v",
+          "line": 1,
+          "eva": "kchsy chydaiin ol o l tchey char cfhar am",
+          "decoded": "et et et et et et et et et"
+        },
+        {
+          "folio": "f1v",
+          "line": 2,
+          "eva": "yteey char or ochy dcho lkody okodar chody",
+          "decoded": "[contra] et et et et et et"
+        },
+        {
+          "folio": "f1v",
+          "line": 3,
+          "eva": "da ckhy ckhockhy shy dksheey cthy kotchody dal",
+          "decoded": "et et et et et et et et"
+        },
+        {
+          "folio": "f1v",
+          "line": 4,
+          "eva": "dol chokeo dair dam sochey chokody",
+          "decoded": "et et et et et et"
+        },
+        {
+          "folio": "f1v",
+          "line": 5,
+          "eva": "potoy shol dair cphoal dar chey tody otoaiin shoshy",
+          "decoded": "et et et et et et et et et"
+        },
+        {
+          "folio": "f1v",
+          "line": 6,
+          "eva": "choky chol ctho l shol okal dolchey chodo lol chy cthy",
+          "decoded": "et et et et et et et et et et et"
+        }
+      ]
+    },
+    "northit_bologna_ricettario": {
+      "POS_CTRL_G7": {
+        "ge4_lex_cov_pct": 12.75,
+        "char_trigram_xent": 7.5782,
+        "samples": [
+          "et et et et et et [cosa] in et et",
+          "et et et et et di et et et ta [acqua]",
+          "et et et ni [cose] et et et et et",
+          "et et et et et et to che et et"
+        ]
+      },
+      "NEG_CTRL_G7_NULL": {
+        "ge4_lex_cov_pct": 13.76,
+        "char_trigram_xent": 7.6708,
+        "samples": [
+          "et una et et et et et ta [acqua]",
+          "et et et et et et et et et et et et",
+          "et et et et et et et ta et to et",
+          "[acqua] di et et et et et et et"
+        ]
+      },
+      "SHUFFLED_ODD": {
+        "ge4_lex_cov_pct": 10.18,
+        "char_trigram_xent": 7.875,
+        "samples": [
+          "et et et ni [come] di et et ta ac",
+          "et [acqua] ro et et et et ta et [metti]",
+          "et et to che et et et et et et et",
+          "et et et et et et et ta et et"
+        ]
+      },
+      "REAL_VOYNICH_ZL": {
+        "ge4_lex_cov_pct": 16.17,
+        "char_trigram_xent": 7.347,
+        "samples": [
+          "et et et et [acqua] et to che et ta",
+          "et et et et et et et et et et et et",
+          "et et et et et et et et et et et",
+          "et et et et et [acqua] [rosa] et"
+        ]
+      },
+      "REAL_VOYNICH_IT": {
+        "ge4_lex_cov_pct": 17.71,
+        "char_trigram_xent": 7.1193,
+        "samples": [
+          "et et et et ta [acqua] et et",
+          "et et et et et et et et et et et et",
+          "et et et et et et et et et [acqua] et",
+          "et et et et et et et et et ta"
+        ]
+      },
+      "odd_plaintext_ref_head": "asciutto ne farai la detta polvere qual adoperarai con le altro cose sopradette che e profumo perfettissimo et suave et buono a fare profumi reali r un bicchieri d acqua rosa et mettivi dentro belzouino a discretione et ancoi a",
+      "showcase_folios_zl": [
+        {
+          "folio": "f1v",
+          "line": 1,
+          "eva": "kchsy chydaiin ol o l tchey char cfhar am",
+          "decoded": "et et et et et et et et to"
+        },
+        {
+          "folio": "f1v",
+          "line": 2,
+          "eva": "yteey char or ochy dcho lkody okodar chody",
+          "decoded": "et ta ac et et et et et"
+        },
+        {
+          "folio": "f1v",
+          "line": 3,
+          "eva": "da ckhy ckhockhy shy dksheey cthy kotchody dal",
+          "decoded": "et et et et et et et et"
+        },
+        {
+          "folio": "f1v",
+          "line": 4,
+          "eva": "dol chokeo dair dam sochey chokody",
+          "decoded": "et et et et et et"
+        },
+        {
+          "folio": "f1v",
+          "line": 5,
+          "eva": "potoy shol dair cphoal dar chey tody otoaiin shoshy",
+          "decoded": "et et et et et et et et et"
+        },
+        {
+          "folio": "f1v",
+          "line": 6,
+          "eva": "choky chol ctho l shol okal dolchey chodo lol chy cthy",
+          "decoded": "et et et et et et et et ta et et"
+        }
+      ]
+    }
+  },
+  "unicity_envelope_48cells": [
+    {
+      "H": 1,
+      "key_mode": "static",
+      "null_frac": 0.0,
+      "gain_oos_bits": 0.0267,
+      "z_vs_shuf": 72.27,
+      "status": "DETECTABLE"
+    },
+    {
+      "H": 1,
+      "key_mode": "static",
+      "null_frac": 0.25,
+      "gain_oos_bits": 0.00057,
+      "z_vs_shuf": 19.54,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 1,
+      "key_mode": "static",
+      "null_frac": 0.5,
+      "gain_oos_bits": -0.0,
+      "z_vs_shuf": 2.9,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 1,
+      "key_mode": "obs_5state_seam",
+      "null_frac": 0.0,
+      "gain_oos_bits": 0.03192,
+      "z_vs_shuf": -10.11,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 1,
+      "key_mode": "obs_5state_seam",
+      "null_frac": 0.25,
+      "gain_oos_bits": 0.0005,
+      "z_vs_shuf": -73.11,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 1,
+      "key_mode": "obs_5state_seam",
+      "null_frac": 0.5,
+      "gain_oos_bits": 0.00042,
+      "z_vs_shuf": -67.01,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 1,
+      "key_mode": "hidden_line_shift17",
+      "null_frac": 0.0,
+      "gain_oos_bits": 0.02793,
+      "z_vs_shuf": 48.16,
+      "status": "DETECTABLE"
+    },
+    {
+      "H": 1,
+      "key_mode": "hidden_line_shift17",
+      "null_frac": 0.25,
+      "gain_oos_bits": 0.00865,
+      "z_vs_shuf": 20.29,
+      "status": "DETECTABLE"
+    },
+    {
+      "H": 1,
+      "key_mode": "hidden_line_shift17",
+      "null_frac": 0.5,
+      "gain_oos_bits": 0.00096,
+      "z_vs_shuf": 18.1,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 1,
+      "key_mode": "hidden_autokey17",
+      "null_frac": 0.0,
+      "gain_oos_bits": 0.2107,
+      "z_vs_shuf": 153.19,
+      "status": "DETECTABLE"
+    },
+    {
+      "H": 1,
+      "key_mode": "hidden_autokey17",
+      "null_frac": 0.25,
+      "gain_oos_bits": 0.07742,
+      "z_vs_shuf": 89.21,
+      "status": "DETECTABLE"
+    },
+    {
+      "H": 1,
+      "key_mode": "hidden_autokey17",
+      "null_frac": 0.5,
+      "gain_oos_bits": 0.02447,
+      "z_vs_shuf": 69.12,
+      "status": "DETECTABLE"
+    },
+    {
+      "H": 4,
+      "key_mode": "static",
+      "null_frac": 0.0,
+      "gain_oos_bits": 0.02046,
+      "z_vs_shuf": 40.16,
+      "status": "DETECTABLE"
+    },
+    {
+      "H": 4,
+      "key_mode": "static",
+      "null_frac": 0.25,
+      "gain_oos_bits": 0.00057,
+      "z_vs_shuf": 4.73,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 4,
+      "key_mode": "static",
+      "null_frac": 0.5,
+      "gain_oos_bits": 0.00055,
+      "z_vs_shuf": 0.96,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 4,
+      "key_mode": "obs_5state_seam",
+      "null_frac": 0.0,
+      "gain_oos_bits": 0.01546,
+      "z_vs_shuf": -11.82,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 4,
+      "key_mode": "obs_5state_seam",
+      "null_frac": 0.25,
+      "gain_oos_bits": -0.00101,
+      "z_vs_shuf": -25.8,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 4,
+      "key_mode": "obs_5state_seam",
+      "null_frac": 0.5,
+      "gain_oos_bits": 0.00144,
+      "z_vs_shuf": -20.34,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 4,
+      "key_mode": "hidden_line_shift17",
+      "null_frac": 0.0,
+      "gain_oos_bits": 0.00653,
+      "z_vs_shuf": 34.46,
+      "status": "DETECTABLE"
+    },
+    {
+      "H": 4,
+      "key_mode": "hidden_line_shift17",
+      "null_frac": 0.25,
+      "gain_oos_bits": 0.00033,
+      "z_vs_shuf": 8.72,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 4,
+      "key_mode": "hidden_line_shift17",
+      "null_frac": 0.5,
+      "gain_oos_bits": 0.0004,
+      "z_vs_shuf": 1.16,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 4,
+      "key_mode": "hidden_autokey17",
+      "null_frac": 0.0,
+      "gain_oos_bits": 0.1005,
+      "z_vs_shuf": 97.96,
+      "status": "DETECTABLE"
+    },
+    {
+      "H": 4,
+      "key_mode": "hidden_autokey17",
+      "null_frac": 0.25,
+      "gain_oos_bits": 0.05563,
+      "z_vs_shuf": 57.66,
+      "status": "DETECTABLE"
+    },
+    {
+      "H": 4,
+      "key_mode": "hidden_autokey17",
+      "null_frac": 0.5,
+      "gain_oos_bits": 0.00258,
+      "z_vs_shuf": 40.53,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 8,
+      "key_mode": "static",
+      "null_frac": 0.0,
+      "gain_oos_bits": 0.00466,
+      "z_vs_shuf": 20.11,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 8,
+      "key_mode": "static",
+      "null_frac": 0.25,
+      "gain_oos_bits": 0.00013,
+      "z_vs_shuf": 3.21,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 8,
+      "key_mode": "static",
+      "null_frac": 0.5,
+      "gain_oos_bits": 0.00039,
+      "z_vs_shuf": 0.2,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 8,
+      "key_mode": "obs_5state_seam",
+      "null_frac": 0.0,
+      "gain_oos_bits": 0.00078,
+      "z_vs_shuf": -25.0,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 8,
+      "key_mode": "obs_5state_seam",
+      "null_frac": 0.25,
+      "gain_oos_bits": -0.00156,
+      "z_vs_shuf": -25.52,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 8,
+      "key_mode": "obs_5state_seam",
+      "null_frac": 0.5,
+      "gain_oos_bits": -4e-05,
+      "z_vs_shuf": -15.09,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 8,
+      "key_mode": "hidden_line_shift17",
+      "null_frac": 0.0,
+      "gain_oos_bits": -5e-05,
+      "z_vs_shuf": 2.44,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 8,
+      "key_mode": "hidden_line_shift17",
+      "null_frac": 0.25,
+      "gain_oos_bits": 0.00021,
+      "z_vs_shuf": 0.7,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 8,
+      "key_mode": "hidden_line_shift17",
+      "null_frac": 0.5,
+      "gain_oos_bits": 0.00038,
+      "z_vs_shuf": 0.24,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 8,
+      "key_mode": "hidden_autokey17",
+      "null_frac": 0.0,
+      "gain_oos_bits": 0.05869,
+      "z_vs_shuf": 64.9,
+      "status": "DETECTABLE"
+    },
+    {
+      "H": 8,
+      "key_mode": "hidden_autokey17",
+      "null_frac": 0.25,
+      "gain_oos_bits": 0.01195,
+      "z_vs_shuf": 73.94,
+      "status": "DETECTABLE"
+    },
+    {
+      "H": 8,
+      "key_mode": "hidden_autokey17",
+      "null_frac": 0.5,
+      "gain_oos_bits": 0.00115,
+      "z_vs_shuf": 25.5,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 16,
+      "key_mode": "static",
+      "null_frac": 0.0,
+      "gain_oos_bits": 0.00022,
+      "z_vs_shuf": 5.53,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 16,
+      "key_mode": "static",
+      "null_frac": 0.25,
+      "gain_oos_bits": 0.00037,
+      "z_vs_shuf": 4.44,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 16,
+      "key_mode": "static",
+      "null_frac": 0.5,
+      "gain_oos_bits": 0.00021,
+      "z_vs_shuf": 0.98,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 16,
+      "key_mode": "obs_5state_seam",
+      "null_frac": 0.0,
+      "gain_oos_bits": -0.00126,
+      "z_vs_shuf": -14.52,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 16,
+      "key_mode": "obs_5state_seam",
+      "null_frac": 0.25,
+      "gain_oos_bits": -0.00074,
+      "z_vs_shuf": -12.17,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 16,
+      "key_mode": "obs_5state_seam",
+      "null_frac": 0.5,
+      "gain_oos_bits": 0.00038,
+      "z_vs_shuf": -6.34,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 16,
+      "key_mode": "hidden_line_shift17",
+      "null_frac": 0.0,
+      "gain_oos_bits": 0.00027,
+      "z_vs_shuf": 2.45,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 16,
+      "key_mode": "hidden_line_shift17",
+      "null_frac": 0.25,
+      "gain_oos_bits": 0.00017,
+      "z_vs_shuf": 0.04,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 16,
+      "key_mode": "hidden_line_shift17",
+      "null_frac": 0.5,
+      "gain_oos_bits": 0.00021,
+      "z_vs_shuf": -1.18,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 16,
+      "key_mode": "hidden_autokey17",
+      "null_frac": 0.0,
+      "gain_oos_bits": 0.01612,
+      "z_vs_shuf": 139.01,
+      "status": "DETECTABLE"
+    },
+    {
+      "H": 16,
+      "key_mode": "hidden_autokey17",
+      "null_frac": 0.25,
+      "gain_oos_bits": 0.00164,
+      "z_vs_shuf": 71.83,
+      "status": "SUB-THRESHOLD"
+    },
+    {
+      "H": 16,
+      "key_mode": "hidden_autokey17",
+      "null_frac": 0.5,
+      "gain_oos_bits": 0.00075,
+      "z_vs_shuf": 17.14,
+      "status": "SUB-THRESHOLD"
+    }
+  ]
+}

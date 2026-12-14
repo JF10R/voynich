@@ -1,0 +1,497 @@
+{
+  "ZL": {
+    "test_9a_rosetta": {
+      "corpus": "ZL",
+      "all_top1": {
+        "n_pairs": 103,
+        "hit_cs_es": 0.0485,
+        "null_cs_es": 0.0423,
+        "p_cs_es": 0.4588,
+        "hit_cs": 0.1262,
+        "null_cs": 0.114,
+        "p_cs": 0.3433,
+        "mean_idf_cs_es": 0.0782,
+        "null_idf_cs_es": 0.0574,
+        "p_idf": 0.2284,
+        "edit_le1_share": 0.3786,
+        "null_edit_le1": 0.398,
+        "p_edit_le1": 0.7986
+      },
+      "all_top3": {
+        "n_pairs": 103,
+        "hit_cs_es": 0.1068,
+        "null_cs_es": 0.0992,
+        "p_cs_es": 0.4298,
+        "hit_cs": 0.2039,
+        "null_cs": 0.1932,
+        "p_cs": 0.3863,
+        "mean_idf_cs_es": 0.1706,
+        "null_idf_cs_es": 0.1535,
+        "p_idf": 0.3348,
+        "edit_le1_share": 0.5243,
+        "null_edit_le1": 0.5299,
+        "p_edit_le1": 0.6982
+      },
+      "candidate1_top1": {
+        "n_pairs": 8,
+        "hit_cs_es": 0.0,
+        "null_cs_es": 0.0364,
+        "p_cs_es": 1.0,
+        "hit_cs": 0.125,
+        "null_cs": 0.0651,
+        "p_cs": 0.4328,
+        "mean_idf_cs_es": 0.0,
+        "null_idf_cs_es": 0.0711,
+        "p_idf": 1.0,
+        "edit_le1_share": 0.25,
+        "null_edit_le1": 0.4439,
+        "p_edit_le1": 0.979
+      }
+    },
+    "test_9b_zodiac": {
+      "corpus": "ZL",
+      "clockwise_lags": {
+        "lag_1": {
+          "n_pairs": 134,
+          "edit_sim": 0.3404,
+          "null_sim": 0.3234,
+          "z_sim": 1.38,
+          "p_sim": 0.084,
+          "shared_core": 0.0597,
+          "null_core": 0.0267,
+          "p_core": 0.013
+        },
+        "lag_2": {
+          "n_pairs": 125,
+          "edit_sim": 0.3379,
+          "null_sim": 0.3232,
+          "z_sim": 1.09,
+          "p_sim": 0.1344,
+          "shared_core": 0.048,
+          "null_core": 0.0264,
+          "p_core": 0.0985
+        },
+        "lag_3": {
+          "n_pairs": 116,
+          "edit_sim": 0.303,
+          "null_sim": 0.3241,
+          "z_sim": -1.48,
+          "p_sim": 0.9305,
+          "shared_core": 0.0086,
+          "null_core": 0.0266,
+          "p_core": 0.9665
+        },
+        "lag_7": {
+          "n_pairs": 80,
+          "edit_sim": 0.3215,
+          "null_sim": 0.3251,
+          "z_sim": -0.21,
+          "p_sim": 0.5842,
+          "shared_core": 0.0125,
+          "null_core": 0.0268,
+          "p_core": 0.9055
+        },
+        "lag_10": {
+          "n_pairs": 53,
+          "edit_sim": 0.3423,
+          "null_sim": 0.3282,
+          "z_sim": 0.63,
+          "p_sim": 0.2624,
+          "shared_core": 0.0566,
+          "null_core": 0.0273,
+          "p_core": 0.1739
+        }
+      },
+      "sample_edit_le2_chains": [
+        "f70v2: oty -> oky -> oty",
+        "f70v2: otaly -> otal -> otaldy",
+        "f70v2: otar -> otar -> otalar",
+        "f70v2: otar -> otalar -> otalam",
+        "f72r2: okalar -> okal -> okaly",
+        "f72r2: okal -> okaly -> okal",
+        "f72v2: yteody -> okeody -> okeoldy",
+        "f72v3: opal -> otaly -> otaly",
+        "f73r: ykeedy -> okeey -> okeedy"
+      ],
+      "ordinal_k_alignment": {
+        "n_rings15": 7,
+        "edit_sim": 0.2963,
+        "null_sim": 0.293,
+        "p_sim": 0.3393,
+        "shared_core": 0.0222,
+        "null_core": 0.0148,
+        "p_core": 0.1497
+      },
+      "zodiac_sign_cribs_9langs": {
+        "arabic": {
+          "odd_score": 2.35,
+          "null_mean": 1.817,
+          "p_odd": 0.3606
+        },
+        "french": {
+          "odd_score": 1.35,
+          "null_mean": 0.612,
+          "p_odd": 0.1708
+        },
+        "german": {
+          "odd_score": 0.7,
+          "null_mean": 0.633,
+          "p_odd": 0.5514
+        },
+        "hebrew": {
+          "odd_score": 0.0,
+          "null_mean": 0.592,
+          "p_odd": 1.0
+        },
+        "italian": {
+          "odd_score": 0.0,
+          "null_mean": 0.562,
+          "p_odd": 1.0
+        },
+        "latin": {
+          "odd_score": 2.35,
+          "null_mean": 0.728,
+          "p_odd": 0.039
+        },
+        "occitan_catalan": {
+          "odd_score": 0.35,
+          "null_mean": 0.56,
+          "p_odd": 0.5624
+        },
+        "persian": {
+          "odd_score": 2.0,
+          "null_mean": 0.963,
+          "p_odd": 0.1129
+        },
+        "spanish": {
+          "odd_score": 1.35,
+          "null_mean": 1.067,
+          "p_odd": 0.4515
+        }
+      },
+      "astrolabe_stars_odd": {
+        "n_odd_labels": 129,
+        "hit_rate_odd": 0.7209,
+        "null_randlex_mean": 0.2248,
+        "p_odd": 0.0033
+      }
+    },
+    "test_9c_botanical": {
+      "corpus": "ZL",
+      "n_distinct_folios": 37,
+      "pos_ctrl_botanical": {
+        "n_even": 19,
+        "n_odd": 18,
+        "odd_score": 18.2,
+        "null_mean": 3.923,
+        "p_odd": 0.001
+      },
+      "language_columns_oos": {
+        "names_latin": {
+          "n_even": 19,
+          "n_odd": 17,
+          "odd_score": 8.75,
+          "null_mean": 7.759,
+          "z_odd": 0.72,
+          "p_odd": 0.2489
+        },
+        "names_italian": {
+          "n_even": 19,
+          "n_odd": 17,
+          "odd_score": 5.45,
+          "null_mean": 6.083,
+          "z_odd": -0.51,
+          "p_odd": 0.7181
+        },
+        "names_german": {
+          "n_even": 17,
+          "n_odd": 16,
+          "odd_score": 3.4,
+          "null_mean": 2.601,
+          "z_odd": 0.8,
+          "p_odd": 0.2399
+        },
+        "names_french_occitan_catalan": {
+          "n_even": 16,
+          "n_odd": 17,
+          "odd_score": 3.1,
+          "null_mean": 2.131,
+          "z_odd": 1.12,
+          "p_odd": 0.1429
+        },
+        "names_greek": {
+          "n_even": 10,
+          "n_odd": 13,
+          "odd_score": 5.35,
+          "null_mean": 2.705,
+          "z_odd": 2.27,
+          "p_odd": 0.0225
+        },
+        "names_arabic": {
+          "n_even": 9,
+          "n_odd": 10,
+          "odd_score": 1.7,
+          "null_mean": 1.491,
+          "z_odd": 0.28,
+          "p_odd": 0.4553
+        },
+        "names_other": {
+          "n_even": 10,
+          "n_odd": 10,
+          "odd_score": 4.05,
+          "null_mean": 3.213,
+          "z_odd": 0.95,
+          "p_odd": 0.2214
+        }
+      }
+    }
+  },
+  "IT": {
+    "test_9a_rosetta": {
+      "corpus": "IT",
+      "all_top1": {
+        "n_pairs": 103,
+        "hit_cs_es": 0.0388,
+        "null_cs_es": 0.0418,
+        "p_cs_es": 0.6802,
+        "hit_cs": 0.1068,
+        "null_cs": 0.1137,
+        "p_cs": 0.7131,
+        "mean_idf_cs_es": 0.0397,
+        "null_idf_cs_es": 0.0561,
+        "p_idf": 0.6632,
+        "edit_le1_share": 0.3786,
+        "null_edit_le1": 0.3934,
+        "p_edit_le1": 0.7641
+      },
+      "all_top3": {
+        "n_pairs": 103,
+        "hit_cs_es": 0.0874,
+        "null_cs_es": 0.097,
+        "p_cs_es": 0.7596,
+        "hit_cs": 0.1748,
+        "null_cs": 0.1901,
+        "p_cs": 0.7836,
+        "mean_idf_cs_es": 0.1136,
+        "null_idf_cs_es": 0.1476,
+        "p_idf": 0.7481,
+        "edit_le1_share": 0.5049,
+        "null_edit_le1": 0.523,
+        "p_edit_le1": 0.8701
+      },
+      "candidate1_top1": {
+        "n_pairs": 8,
+        "hit_cs_es": 0.0,
+        "null_cs_es": 0.0296,
+        "p_cs_es": 1.0,
+        "hit_cs": 0.125,
+        "null_cs": 0.0624,
+        "p_cs": 0.4163,
+        "mean_idf_cs_es": 0.0,
+        "null_idf_cs_es": 0.0605,
+        "p_idf": 1.0,
+        "edit_le1_share": 0.375,
+        "null_edit_le1": 0.4397,
+        "p_edit_le1": 0.8456
+      }
+    },
+    "test_9b_zodiac": {
+      "corpus": "IT",
+      "clockwise_lags": {
+        "lag_1": {
+          "n_pairs": 146,
+          "edit_sim": 0.3472,
+          "null_sim": 0.3262,
+          "z_sim": 1.72,
+          "p_sim": 0.047,
+          "shared_core": 0.0479,
+          "null_core": 0.0268,
+          "p_core": 0.0635
+        },
+        "lag_2": {
+          "n_pairs": 136,
+          "edit_sim": 0.3145,
+          "null_sim": 0.3272,
+          "z_sim": -1.01,
+          "p_sim": 0.8406,
+          "shared_core": 0.0294,
+          "null_core": 0.0266,
+          "p_core": 0.5037
+        },
+        "lag_3": {
+          "n_pairs": 126,
+          "edit_sim": 0.3095,
+          "null_sim": 0.3279,
+          "z_sim": -1.4,
+          "p_sim": 0.921,
+          "shared_core": 0.0238,
+          "null_core": 0.0279,
+          "p_core": 0.7326
+        },
+        "lag_7": {
+          "n_pairs": 86,
+          "edit_sim": 0.3455,
+          "null_sim": 0.3308,
+          "z_sim": 0.88,
+          "p_sim": 0.1954,
+          "shared_core": 0.0233,
+          "null_core": 0.0287,
+          "p_core": 0.7546
+        },
+        "lag_10": {
+          "n_pairs": 56,
+          "edit_sim": 0.3546,
+          "null_sim": 0.336,
+          "z_sim": 0.85,
+          "p_sim": 0.2029,
+          "shared_core": 0.0536,
+          "null_core": 0.0314,
+          "p_core": 0.2289
+        }
+      },
+      "sample_edit_le2_chains": [
+        "f70v2: otar -> oty -> oky",
+        "f70v2: oty -> oky -> oty",
+        "f70v2: otaly -> otal -> otal",
+        "f70v2: otaral -> otalar -> otalam",
+        "f72r2: okalar -> okal -> okaly",
+        "f72r2: okal -> okaly -> okal",
+        "f72v2: yteody -> okeody -> okeoldy",
+        "f73r: okesdy -> okery -> oksedy",
+        "f73v: oteody -> oteody -> cheody"
+      ],
+      "ordinal_k_alignment": {
+        "n_rings15": 7,
+        "edit_sim": 0.3135,
+        "null_sim": 0.302,
+        "p_sim": 0.0699,
+        "shared_core": 0.0063,
+        "null_core": 0.0104,
+        "p_core": 0.8603
+      },
+      "zodiac_sign_cribs_9langs": {
+        "arabic": {
+          "odd_score": 3.0,
+          "null_mean": 1.49,
+          "p_odd": 0.04
+        },
+        "french": {
+          "odd_score": 2.35,
+          "null_mean": 1.24,
+          "p_odd": 0.0689
+        },
+        "german": {
+          "odd_score": 1.0,
+          "null_mean": 0.783,
+          "p_odd": 0.5055
+        },
+        "hebrew": {
+          "odd_score": 1.0,
+          "null_mean": 0.471,
+          "p_odd": 0.3606
+        },
+        "italian": {
+          "odd_score": 1.0,
+          "null_mean": 0.6,
+          "p_odd": 0.4246
+        },
+        "latin": {
+          "odd_score": 0.0,
+          "null_mean": 0.385,
+          "p_odd": 1.0
+        },
+        "occitan_catalan": {
+          "odd_score": 1.0,
+          "null_mean": 0.584,
+          "p_odd": 0.3277
+        },
+        "persian": {
+          "odd_score": 2.35,
+          "null_mean": 1.052,
+          "p_odd": 0.04
+        },
+        "spanish": {
+          "odd_score": 1.0,
+          "null_mean": 0.377,
+          "p_odd": 0.2887
+        }
+      },
+      "astrolabe_stars_odd": {
+        "n_odd_labels": 133,
+        "hit_rate_odd": 0.7218,
+        "null_randlex_mean": 0.2571,
+        "p_odd": 0.0033
+      }
+    },
+    "test_9c_botanical": {
+      "corpus": "IT",
+      "n_distinct_folios": 37,
+      "pos_ctrl_botanical": {
+        "n_even": 19,
+        "n_odd": 18,
+        "odd_score": 18.2,
+        "null_mean": 3.471,
+        "p_odd": 0.001
+      },
+      "language_columns_oos": {
+        "names_latin": {
+          "n_even": 19,
+          "n_odd": 17,
+          "odd_score": 6.75,
+          "null_mean": 6.793,
+          "z_odd": -0.03,
+          "p_odd": 0.5392
+        },
+        "names_italian": {
+          "n_even": 19,
+          "n_odd": 17,
+          "odd_score": 5.05,
+          "null_mean": 7.017,
+          "z_odd": -1.65,
+          "p_odd": 0.962
+        },
+        "names_german": {
+          "n_even": 17,
+          "n_odd": 16,
+          "odd_score": 2.75,
+          "null_mean": 2.888,
+          "z_odd": -0.13,
+          "p_odd": 0.5142
+        },
+        "names_french_occitan_catalan": {
+          "n_even": 16,
+          "n_odd": 17,
+          "odd_score": 3.4,
+          "null_mean": 3.849,
+          "z_odd": -0.38,
+          "p_odd": 0.6812
+        },
+        "names_greek": {
+          "n_even": 10,
+          "n_odd": 13,
+          "odd_score": 2.05,
+          "null_mean": 3.06,
+          "z_odd": -0.98,
+          "p_odd": 0.8666
+        },
+        "names_arabic": {
+          "n_even": 9,
+          "n_odd": 10,
+          "odd_score": 1.7,
+          "null_mean": 1.252,
+          "z_odd": 0.59,
+          "p_odd": 0.3323
+        },
+        "names_other": {
+          "n_even": 10,
+          "n_odd": 10,
+          "odd_score": 2.35,
+          "null_mean": 1.975,
+          "z_odd": 0.45,
+          "p_odd": 0.3698
+        }
+      }
+    }
+  },
+  "runtime_sec": 240.28
+}

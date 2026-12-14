@@ -1,0 +1,75 @@
+{
+  "ZL": {
+    "corpus": "ZL",
+    "modes": {
+      "prefix3": {
+        "n_odd": 129,
+        "n_non_astro": 336,
+        "obs_odd_hit": 0.7364,
+        "obs_non_astro_hit": 0.5952,
+        "p_domain_specificity": 0.008,
+        "sym_shuffled_stars_mean": 0.7481,
+        "sym_shuffled_stars_max": 0.845,
+        "p_vs_shuffled_stars": 0.6238,
+        "sym_marginal_matched_mean": 0.7623,
+        "sym_marginal_matched_max": 0.876,
+        "p_vs_marginal_matched": 0.7723
+      },
+      "exact_full": {
+        "n_odd": 129,
+        "n_non_astro": 336,
+        "obs_odd_hit": 0.3411,
+        "obs_non_astro_hit": 0.256,
+        "p_domain_specificity": 0.0509,
+        "sym_shuffled_stars_mean": 0.3726,
+        "sym_shuffled_stars_max": 0.5349,
+        "p_vs_shuffled_stars": 0.703,
+        "sym_marginal_matched_mean": 0.3867,
+        "sym_marginal_matched_max": 0.5891,
+        "p_vs_marginal_matched": 0.7624
+      }
+    },
+    "planted_star_pos_ctrl_exact": {
+      "obs_odd_hit": 0.3876,
+      "sym_shuffled_mean": 0.3626,
+      "p_vs_shuffled_stars": 0.4706
+    }
+  },
+  "IT": {
+    "corpus": "IT",
+    "modes": {
+      "prefix3": {
+        "n_odd": 133,
+        "n_non_astro": 331,
+        "obs_odd_hit": 0.797,
+        "obs_non_astro_hit": 0.4894,
+        "p_domain_specificity": 0.001,
+        "sym_shuffled_stars_mean": 0.7463,
+        "sym_shuffled_stars_max": 0.8872,
+        "p_vs_shuffled_stars": 0.2277,
+        "sym_marginal_matched_mean": 0.7614,
+        "sym_marginal_matched_max": 0.8722,
+        "p_vs_marginal_matched": 0.2475
+      },
+      "exact_full": {
+        "n_odd": 133,
+        "n_non_astro": 331,
+        "obs_odd_hit": 0.4737,
+        "obs_non_astro_hit": 0.2568,
+        "p_domain_specificity": 0.001,
+        "sym_shuffled_stars_mean": 0.35,
+        "sym_shuffled_stars_max": 0.5338,
+        "p_vs_shuffled_stars": 0.0495,
+        "sym_marginal_matched_mean": 0.3802,
+        "sym_marginal_matched_max": 0.5564,
+        "p_vs_marginal_matched": 0.0891
+      }
+    },
+    "planted_star_pos_ctrl_exact": {
+      "obs_odd_hit": 0.4286,
+      "sym_shuffled_mean": 0.345,
+      "p_vs_shuffled_stars": 0.1373
+    }
+  },
+  "runtime_sec": 56.81
+}

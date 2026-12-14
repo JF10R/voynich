@@ -11,6 +11,50 @@ ZL_PATH = Path("D:/github/voynich/external/lets_crack_voynich/data/ZL3b-n.txt")
 IT_PATH = Path("D:/github/voynich/external/voynich-research/voynich_20261028/data/IT2a-n.txt")
 TOKENS_TSV_PATH = Path("D:/github/voynich/external/lets_crack_voynich/data/corpus/tokens.tsv")
 DATA_DIR = Path("D:/github/voynich/external/lets_crack_voynich/data")
+PERIOD_DIR = DATA_DIR / "period"
+
+HISTORICAL_40_CORPORA: dict[str, Path] = {
+    "northit_bologna_ricettario": PERIOD_DIR / "italianmed_ricettario_galante_sec16.txt",
+    "lombard_mantova": PERIOD_DIR / "lombard_schivenoglia_cronaca_mantovana_1445_1484.txt",
+    "lombard_bonvesin": PERIOD_DIR / "lombard_bonvesin_opere_minori.txt",
+    "venetian_brendano": PERIOD_DIR / "venetian_navigatio_brendani.txt",
+    "friulian_joppi": PERIOD_DIR / "friulian_joppi_testi_inediti_sec14_16.txt",
+    "italian_herbal_crescenzi": PERIOD_DIR / "italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento.txt",
+    "italian_tuscan_boccaccio": DATA_DIR / "italian_boccaccio.txt",
+    "sicilian_lentini": PERIOD_DIR / "sicilian_simone_da_lentini_conquesta_di_sicilia.txt",
+    "sardinian_carta": PERIOD_DIR / "sardinian_carta_de_logu_1392.txt",
+    "romansh_psalter": PERIOD_DIR / "romansh_chiampel_psalter_1562.txt",
+    "latin_herbal_egerton747": PERIOD_DIR / "latin_herbarium_egerton747.txt",
+    "latin_trotula": PERIOD_DIR / "latin_trotula.txt",
+    "latin_platearius": PERIOD_DIR / "latin_platearius_practica.txt",
+    "latin_astro_mscot": PERIOD_DIR / "latin_michael_scot_liber_introductorius.txt",
+    "latin_bacon_secretum": PERIOD_DIR / "latin_bacon_secretum_secretorum.txt",
+    "occitan_thesaur_pauvres": PERIOD_DIR / "occitan_thesaur_de_pauvres.txt",
+    "french_menagier": PERIOD_DIR / "frm_menagier_de_paris.txt",
+    "francoitalian_macaire": PERIOD_DIR / "francoitalian_macaire_venise.txt",
+    "catalan_tirant": PERIOD_DIR / "catalan_tirant_lo_blanch.txt",
+    "aragonese_albeiteria": PERIOD_DIR / "aragonese_libro_albeiteria_dies.txt",
+    "castilian_macer_herbal": PERIOD_DIR / "castilian_macer_herbolario_ms.txt",
+    "castilian_lapidario_astro": PERIOD_DIR / "castilian_lapidario_alfonso_x.txt",
+    "portuguese_duarte": PERIOD_DIR / "portuguese_duarte_leal_conselheiro_ensinanca.txt",
+    "enhg_hortus_sanitatis": PERIOD_DIR / "enhg_hortus_sanitatis_johann_wonnecke_von_cube_kaub.txt",
+    "enhg_iatromath_hausbuch": PERIOD_DIR / "enhg_iatromathematisches_hausbuch_heinrich_stegmuller_von_wiesensteig.txt",
+    "enhg_krauterbuch": PERIOD_DIR / "enhg_krauterbuch_rezeptsammlung.txt",
+    "mhg_salomons_zeichen": PERIOD_DIR / "mhg_salomons_haus_von_den_zeichen.txt",
+    "oldczech_herbar": PERIOD_DIR / "oldczech_herbar_se_zdravovedou.txt",
+    "oldczech_zenske_lekarstvi": PERIOD_DIR / "oldczech_zenske_lekarstvi_sbirka_pojednani.txt",
+    "oldczech_hvezdarstvi": PERIOD_DIR / "oldczech_hvezdarstvi_krale_jana.txt",
+    "polish_zofia": PERIOD_DIR / "polish_biblia_krolowej_zofii.txt",
+    "greek_dioscorides": PERIOD_DIR / "greek_dioscorides_materia_medica.txt",
+    "arabic_avicenna_qanun": PERIOD_DIR / "arabic_ibn_sina_qanun.txt",
+    "arabic_ibn_baytar_herbal": PERIOD_DIR / "arabic_ibn_baytar_jami.txt",
+    "hebrew_maimonides_astro": PERIOD_DIR / "hebrew_maimonides_mishneh_torah_madda_astronomy.txt",
+    "persian_mansuri_med": PERIOD_DIR / "persian_ibn_ilyas_kifaya_mansuri.txt",
+    "armenian_heratsi_fevers": PERIOD_DIR / "armenian_mkhitar_heratsi_jermants_mkhitarutiun.txt",
+    "hungarian_muncheni": PERIOD_DIR / "hungarian_muncheni_kodex.txt",
+    "basque_gero": PERIOD_DIR / "basque_axular_gero.txt",
+    "turkish_dede_korkut": PERIOD_DIR / "turkish_dede_korkut_dresden.txt",
+}
 
 CONTROL_FILES: dict[str, str] = {
     "latin": "latin_caesar.txt",
@@ -105,6 +149,7 @@ class LocusEntry:
     is_para_end: bool
     is_label: bool
     tokens: list[TokenEntry]
+    is_ring: bool = False
 
 
 @dataclass
@@ -178,7 +223,8 @@ def load_ivtff(path: Path) -> Corpus:
                     toks[-1].before_break = True
             is_para = "P" in tag
             is_pt = "=Pt" in tag
-            is_label = tag.startswith("@L") or "+L" in tag or "=L" in tag or "*L" in tag
+            is_label = ("L" in tag) and ("P" not in tag)
+            is_ring = (("C" in tag) or ("R" in tag)) and ("P" not in tag)
             loci.append(
                 LocusEntry(
                     page=page,
@@ -190,6 +236,7 @@ def load_ivtff(path: Path) -> Corpus:
                     is_para_end=is_para_end,
                     is_label=is_label,
                     tokens=toks,
+                    is_ring=is_ring,
                 )
             )
     return Corpus(pages_meta=pages_meta, page_order=page_order, loci=loci)
@@ -318,6 +365,16 @@ def load_control_words(lang: str, max_words: int = 25000) -> list[str]:
     fp = DATA_DIR / fname
     txt = fp.read_text(encoding="utf-8", errors="replace")
     if fname.endswith(".html.txt"):
+        txt = HTML_TAG_RE.sub(" ", txt)
+    words = [w.lower() for w in WORD_RE.findall(txt)]
+    return words[:max_words]
+
+
+def load_historical_words(key: str, max_words: int = 25000) -> list[str]:
+    """Load lowercase alphabetic words from one of the 40 historical domain corpora."""
+    fp = HISTORICAL_40_CORPORA[key]
+    txt = fp.read_text(encoding="utf-8", errors="replace")
+    if "<" in txt[:2000]:
         txt = HTML_TAG_RE.sub(" ", txt)
     words = [w.lower() for w in WORD_RE.findall(txt)]
     return words[:max_words]
