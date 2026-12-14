@@ -1,0 +1,233 @@
+{
+  "corpus_summary": {
+    "folios": 227,
+    "loci": 5385,
+    "clean_para_tokens": 38710,
+    "unique_clean_types": 8052,
+    "dots": 30129,
+    "commas": 2748,
+    "drawing_breaks": 758,
+    "margin_key_pages": [
+      "f1r",
+      "f1r",
+      "f58r"
+    ]
+  },
+  "anomaly_1_drawing_breaks": {
+    "post_break_tokens": 743,
+    "jsd_post_break_vs_mid_line_init_bits": 0.1316,
+    "jsd_post_break_vs_line_start_init_bits": 0.1873,
+    "jsd_pre_break_vs_mid_line_last_bits": 0.042,
+    "jsd_pre_break_vs_line_end_last_bits": 0.0699,
+    "mean_len_pre_break": 4.308,
+    "mean_len_post_break": 4.869,
+    "mean_len_mid_line": 4.962,
+    "break_pairs_total": 739,
+    "break_joined_in_vocab_count": 43,
+    "break_joined_in_vocab_rate": 0.0582
+  },
+  "anomaly_2_pt_tail_lines": {
+    "pt_lines_count": 10,
+    "pt_mean_tokens_per_line": 2.2,
+    "normal_para_end_mean_tokens": 6.06,
+    "mid_para_mean_tokens": 8.9,
+    "pt_mean_word_len": 5.409,
+    "pt_total_tokens": 22,
+    "pt_exclusive_token_rate": 0.2727,
+    "pt_sections": {
+      "T": 4,
+      "H": 6
+    },
+    "pt_top_folios": [
+      [
+        "f1r",
+        4
+      ],
+      [
+        "f8r",
+        3
+      ],
+      [
+        "f25r",
+        1
+      ],
+      [
+        "f42v",
+        1
+      ],
+      [
+        "f46v",
+        1
+      ]
+    ]
+  },
+  "anomaly_3_bifolium_vs_reading_order": {
+    "same_bifolium_nonadj_pairs": 224,
+    "same_bifolium_nonadj_mean_jaccard": 0.1086,
+    "diff_bifolium_adj_pairs": 68,
+    "diff_bifolium_adj_mean_jaccard": 0.1017,
+    "same_bifolium_nonadj_mean_char3_cos": 0.7999,
+    "diff_bifolium_adj_mean_char3_cos": 0.7346
+  },
+  "anomaly_4_label_paragraph_coupling": {
+    "H": {
+      "folios": 5,
+      "labels": 17,
+      "same_folio_match_rate": 0.2353,
+      "same_sec_other_folio_match_rate": 0.1176,
+      "lift": 2.0
+    },
+    "T": {
+      "folios": 2,
+      "labels": 40,
+      "same_folio_match_rate": 0.25,
+      "same_sec_other_folio_match_rate": 0.25,
+      "lift": 1.0
+    },
+    "A": {
+      "folios": 3,
+      "labels": 66,
+      "same_folio_match_rate": 0.0758,
+      "same_sec_other_folio_match_rate": 0.0227,
+      "lift": 3.33
+    },
+    "C": {
+      "folios": 4,
+      "labels": 154,
+      "same_folio_match_rate": 0.0519,
+      "same_sec_other_folio_match_rate": 0.0216,
+      "lift": 2.4
+    },
+    "B": {
+      "folios": 11,
+      "labels": 112,
+      "same_folio_match_rate": 0.2321,
+      "same_sec_other_folio_match_rate": 0.2196,
+      "lift": 1.06
+    },
+    "P": {
+      "folios": 15,
+      "labels": 239,
+      "same_folio_match_rate": 0.0753,
+      "same_sec_other_folio_match_rate": 0.0705,
+      "lift": 1.07
+    }
+  },
+  "anomaly_5_line_position_and_compression": {
+    "mean_len_first": 5.426,
+    "mean_len_mid": 4.955,
+    "mean_len_penultimate": 4.94,
+    "mean_len_last": 4.682,
+    "corr_tokens_vs_mean_word_len": -0.1794,
+    "by_hand_last_vs_mid": {
+      "1": {
+        "n_lines": 1192,
+        "mean_last": 4.642,
+        "mean_mid": 4.657
+      },
+      "2": {
+        "n_lines": 1140,
+        "mean_last": 4.508,
+        "mean_mid": 4.897
+      },
+      "3": {
+        "n_lines": 1137,
+        "mean_last": 4.881,
+        "mean_mid": 5.194
+      },
+      "4": {
+        "n_lines": 44,
+        "mean_last": 4.636,
+        "mean_mid": 4.772
+      },
+      "5": {
+        "n_lines": 89,
+        "mean_last": 4.596,
+        "mean_mid": 5.258
+      },
+      "?": {
+        "n_lines": 45,
+        "mean_last": 5.378,
+        "mean_mid": 5.285
+      }
+    },
+    "q_initial_line_start_rate": 0.1283,
+    "q_initial_mid_line_rate": 0.1661,
+    "m_final_line_end_rate": 0.1548,
+    "m_final_mid_line_rate": 0.0095
+  },
+  "anomaly_6_reduplication_and_ngrams": {
+    "immed_dups_per_1000_by_lang": {
+      "?": 5.474,
+      "A": 8.459,
+      "B": 8.234
+    },
+    "multi_page_3grams_count": 143,
+    "multi_page_4grams_count": 1,
+    "sample_multi_page_4grams": [
+      {
+        "ngram": "ol shedy qokedy qokeedy",
+        "pages": [
+          "f75v",
+          "f84r"
+        ]
+      }
+    ]
+  },
+  "anomaly_7_non_eva_codes": {
+    "distinct_at_codes": 89,
+    "total_at_occurrences": 182,
+    "top_at_codes": [
+      {
+        "code": "133",
+        "count": 11,
+        "folios": 11
+      },
+      {
+        "code": "132",
+        "count": 10,
+        "folios": 10
+      },
+      {
+        "code": "175",
+        "count": 7,
+        "folios": 5
+      },
+      {
+        "code": "172",
+        "count": 6,
+        "folios": 2
+      },
+      {
+        "code": "246",
+        "count": 5,
+        "folios": 5
+      },
+      {
+        "code": "196",
+        "count": 5,
+        "folios": 5
+      },
+      {
+        "code": "169",
+        "count": 5,
+        "folios": 2
+      },
+      {
+        "code": "170",
+        "count": 5,
+        "folios": 1
+      },
+      {
+        "code": "171",
+        "count": 5,
+        "folios": 1
+      },
+      {
+        "code": "192",
+        "count": 4,
+        "folios": 3
+      }
+    ]
+  }
+}

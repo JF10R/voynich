@@ -1,0 +1,265 @@
+{
+  "probe_1_bifolium_controlled": {
+    "controlled_same_hand_sec_lang": {
+      "same_bifolium_nonadj_n": 200,
+      "same_bifolium_char3_cos": 0.8079,
+      "same_bifolium_jaccard": 0.1124,
+      "same_bifolium_mean_e_diff": 0.1525,
+      "diff_bifolium_adj_n": 44,
+      "diff_bifolium_adj_char3_cos": 0.8095,
+      "diff_bifolium_adj_jaccard": 0.1228,
+      "diff_bifolium_adj_mean_e_diff": 0.141
+    },
+    "verdict": "KILLED if diff_bifolium_adj >= same_bifolium once Hand/Sec/Lang controlled"
+  },
+  "probe_2_label_coupling_controlled": {
+    "A_H4_L?_all_words": {
+      "folios": 3,
+      "labels": 66,
+      "same_hits": 5,
+      "same_rate": 0.0758,
+      "null_rate": 0.0227,
+      "lift": 3.33
+    },
+    "A_H4_L?_no_top50": {
+      "folios": 3,
+      "labels": 61,
+      "same_hits": 4,
+      "same_rate": 0.0656,
+      "null_rate": 0.0164,
+      "lift": 4.0
+    },
+    "B_H2_LB_all_words": {
+      "folios": 11,
+      "labels": 112,
+      "same_hits": 26,
+      "same_rate": 0.2321,
+      "null_rate": 0.2196,
+      "lift": 1.06
+    },
+    "B_H2_LB_no_top50": {
+      "folios": 11,
+      "labels": 91,
+      "same_hits": 11,
+      "same_rate": 0.1209,
+      "null_rate": 0.0868,
+      "lift": 1.39
+    },
+    "C_H4_L?_all_words": {
+      "folios": 3,
+      "labels": 19,
+      "same_hits": 1,
+      "same_rate": 0.0526,
+      "null_rate": 0.0263,
+      "lift": 2.0
+    },
+    "C_H4_L?_no_top50": {
+      "folios": 3,
+      "labels": 15,
+      "same_hits": 1,
+      "same_rate": 0.0667,
+      "null_rate": 0.0,
+      "lift": null
+    },
+    "H_H1_LA_all_words": {
+      "folios": 4,
+      "labels": 16,
+      "same_hits": 4,
+      "same_rate": 0.25,
+      "null_rate": 0.1458,
+      "lift": 1.71
+    },
+    "H_H1_LA_no_top50": {
+      "folios": 4,
+      "labels": 12,
+      "same_hits": 2,
+      "same_rate": 0.1667,
+      "null_rate": 0.0278,
+      "lift": 6.0
+    },
+    "P_H1_LA_all_words": {
+      "folios": 15,
+      "labels": 239,
+      "same_hits": 18,
+      "same_rate": 0.0753,
+      "null_rate": 0.0705,
+      "lift": 1.07
+    },
+    "P_H1_LA_no_top50": {
+      "folios": 15,
+      "labels": 223,
+      "same_hits": 12,
+      "same_rate": 0.0538,
+      "null_rate": 0.0445,
+      "lift": 1.21
+    }
+  },
+  "probe_3_gradus_reduplication": {
+    "voynich_by_section": {
+      "A": {
+        "tokens": 279,
+        "obs_dups": 1,
+        "exp_unigram_dups": 0.98,
+        "ratio_obs_exp": 1.022
+      },
+      "B": {
+        "tokens": 6240,
+        "obs_dups": 65,
+        "exp_unigram_dups": 58.72,
+        "ratio_obs_exp": 1.107
+      },
+      "C": {
+        "tokens": 694,
+        "obs_dups": 8,
+        "exp_unigram_dups": 4.21,
+        "ratio_obs_exp": 1.899
+      },
+      "H": {
+        "tokens": 11468,
+        "obs_dups": 94,
+        "exp_unigram_dups": 78.59,
+        "ratio_obs_exp": 1.196
+      },
+      "P": {
+        "tokens": 2306,
+        "obs_dups": 18,
+        "exp_unigram_dups": 15.44,
+        "ratio_obs_exp": 1.165
+      },
+      "S": {
+        "tokens": 11584,
+        "obs_dups": 84,
+        "exp_unigram_dups": 51.89,
+        "ratio_obs_exp": 1.619
+      },
+      "T": {
+        "tokens": 2284,
+        "obs_dups": 18,
+        "exp_unigram_dups": 12.48,
+        "ratio_obs_exp": 1.443
+      }
+    },
+    "historical_controls": {
+      "latin_caesar.txt": {
+        "obs": 0,
+        "exp": 58.69,
+        "ratio": 0.0
+      },
+      "italian_boccaccio.txt": {
+        "obs": 0,
+        "exp": 117.78,
+        "ratio": 0.0
+      },
+      "czech_dalimil.txt": {
+        "obs": 28,
+        "exp": 80.94,
+        "ratio": 0.346
+      },
+      "german_ackermann.html.txt": {
+        "obs": 18,
+        "exp": 47.58,
+        "ratio": 0.378
+      }
+    }
+  },
+  "probe_4_breaks_seam_and_margin": {
+    "lengths_and_m_by_hand": {
+      "H1": {
+        "n_pre_b": 518,
+        "mean_pre_b": 4.297,
+        "mean_post_b": 4.89,
+        "mean_mid": 4.72,
+        "mean_last": 4.779,
+        "mean_first": 5.253,
+        "m_rate_short_line": 0.0861,
+        "m_rate_long_line": 0.1215
+      },
+      "H2": {
+        "n_pre_b": 160,
+        "mean_pre_b": 4.075,
+        "mean_post_b": 5.041,
+        "mean_mid": 4.928,
+        "mean_last": 4.56,
+        "mean_first": 5.466,
+        "m_rate_short_line": 0.0846,
+        "m_rate_long_line": 0.1529
+      },
+      "H3": {
+        "n_pre_b": 23,
+        "mean_pre_b": 4.348,
+        "mean_post_b": 5.609,
+        "mean_mid": 5.187,
+        "mean_last": 4.928,
+        "mean_first": 5.598,
+        "m_rate_short_line": 0.102,
+        "m_rate_long_line": 0.2599
+      },
+      "H5": {
+        "n_pre_b": 36,
+        "mean_pre_b": 5.361,
+        "mean_post_b": 5.686,
+        "mean_mid": 5.2,
+        "mean_last": 4.734,
+        "mean_first": 5.766,
+        "m_rate_short_line": 0.3,
+        "m_rate_long_line": 0.1786
+      }
+    },
+    "seam_crossing_bits": {
+      "mid_line_n": 29980,
+      "mid_line_mi": 0.2016,
+      "mid_line_excess": 0.1946,
+      "across_drawing_break_n": 745,
+      "across_drawing_break_mi": 0.1283,
+      "across_drawing_break_excess": 0.0256,
+      "across_line_break_n": 3811,
+      "across_line_break_mi": 0.0469,
+      "across_line_break_excess": 0.0127
+    },
+    "seam_crossing_by_hand": {
+      "H1": {
+        "mid_n": 8483,
+        "mid_excess_bits": 0.1369,
+        "across_break_n": 521,
+        "across_break_excess_bits": 0.0081
+      },
+      "H2": {
+        "mid_n": 9411,
+        "mid_excess_bits": 0.2586,
+        "across_break_n": 161,
+        "across_break_excess_bits": 0.1132
+      },
+      "H3": {
+        "mid_n": 10494,
+        "mid_excess_bits": 0.2371,
+        "across_break_n": 23,
+        "across_break_excess_bits": -0.1241
+      }
+    },
+    "y_to_q_rate": {
+      "mid_line": {
+        "y_n": 12249,
+        "q_after_y_rate": 0.2817
+      },
+      "across_drawing_break": {
+        "y_n": 335,
+        "q_after_y_rate": 0.0418
+      },
+      "across_line_break": {
+        "y_n": 1473,
+        "q_after_y_rate": 0.1426
+      }
+    }
+  },
+  "probe_5_residual_beyond_markov2": {
+    "heldout_odd_words": 17276,
+    "markov2_bits_per_word": 11.3756,
+    "markov2_bits_per_char": 1.8978,
+    "mid_line_initial_char_entropy_bits": {
+      "unigram": 3.1306,
+      "given_line_pos": 3.0941,
+      "given_prev_last_char": 2.9307,
+      "given_both": 2.9178
+    }
+  }
+}
