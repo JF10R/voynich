@@ -1,0 +1,113 @@
+{
+  "diag_decomposition": {
+    "ZL_H2_K16": {
+      "k_top": 16,
+      "diag_same_obs": 0.3306,
+      "diag_same_null": 0.3257,
+      "off_diag_mi_obs": 0.43085,
+      "off_diag_mi_null": 0.40656,
+      "off_diag_excess_bits": 0.02429
+    },
+    "ZL_H2_K48": {
+      "k_top": 48,
+      "diag_same_obs": 0.1584,
+      "diag_same_null": 0.1471,
+      "off_diag_mi_obs": 0.48564,
+      "off_diag_mi_null": 0.43214,
+      "off_diag_excess_bits": 0.0535
+    },
+    "TSV_H3_K16": {
+      "k_top": 16,
+      "diag_same_obs": 0.3609,
+      "diag_same_null": 0.3519,
+      "off_diag_mi_obs": 0.46421,
+      "off_diag_mi_null": 0.43857,
+      "off_diag_excess_bits": 0.02564
+    },
+    "TSV_H3_K48": {
+      "k_top": 48,
+      "diag_same_obs": 0.1525,
+      "diag_same_null": 0.1421,
+      "off_diag_mi_obs": 0.47827,
+      "off_diag_mi_null": 0.4049,
+      "off_diag_excess_bits": 0.07338
+    }
+  },
+  "sa_oos_probe": {
+    "ZL_H2_vs_italian": {
+      "k_dim": 24,
+      "odd_pairs": 2106,
+      "oos_bigram_gain_over_unigram_bits": -0.18004
+    },
+    "ZL_H2_vs_italian_SHUF": {
+      "k_dim": 24,
+      "odd_pairs": 2106,
+      "oos_bigram_gain_over_unigram_bits": -0.0332
+    },
+    "TSV_H3_vs_italian": {
+      "k_dim": 24,
+      "odd_pairs": 2692,
+      "oos_bigram_gain_over_unigram_bits": -0.14012
+    },
+    "ZL_H2_vs_occitan": {
+      "k_dim": 24,
+      "odd_pairs": 2106,
+      "oos_bigram_gain_over_unigram_bits": -0.20781
+    },
+    "ZL_H2_vs_occitan_SHUF": {
+      "k_dim": 24,
+      "odd_pairs": 2106,
+      "oos_bigram_gain_over_unigram_bits": -0.0341
+    },
+    "TSV_H3_vs_occitan": {
+      "k_dim": 24,
+      "odd_pairs": 2692,
+      "oos_bigram_gain_over_unigram_bits": -0.1948
+    },
+    "ZL_H2_vs_catalan": {
+      "k_dim": 24,
+      "odd_pairs": 2106,
+      "oos_bigram_gain_over_unigram_bits": -0.26784
+    },
+    "ZL_H2_vs_catalan_SHUF": {
+      "k_dim": 24,
+      "odd_pairs": 2106,
+      "oos_bigram_gain_over_unigram_bits": -0.01639
+    },
+    "TSV_H3_vs_catalan": {
+      "k_dim": 24,
+      "odd_pairs": 2692,
+      "oos_bigram_gain_over_unigram_bits": -0.28658
+    },
+    "ZL_H2_vs_latin": {
+      "k_dim": 24,
+      "odd_pairs": 2106,
+      "oos_bigram_gain_over_unigram_bits": -0.10257
+    },
+    "ZL_H2_vs_latin_SHUF": {
+      "k_dim": 24,
+      "odd_pairs": 2106,
+      "oos_bigram_gain_over_unigram_bits": -0.06709
+    },
+    "TSV_H3_vs_latin": {
+      "k_dim": 24,
+      "odd_pairs": 2692,
+      "oos_bigram_gain_over_unigram_bits": -0.13591
+    },
+    "ZL_H2_vs_basque": {
+      "k_dim": 24,
+      "odd_pairs": 2106,
+      "oos_bigram_gain_over_unigram_bits": -0.16997
+    },
+    "ZL_H2_vs_basque_SHUF": {
+      "k_dim": 24,
+      "odd_pairs": 2106,
+      "oos_bigram_gain_over_unigram_bits": -0.08452
+    },
+    "TSV_H3_vs_basque": {
+      "k_dim": 24,
+      "odd_pairs": 2692,
+      "oos_bigram_gain_over_unigram_bits": -0.21704
+    }
+  }
+}
