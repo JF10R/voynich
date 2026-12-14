@@ -1,0 +1,1129 @@
+{
+  "meta": {
+    "elapsed_sec": 701.36
+  },
+  "part12a_slot_stats": {
+    "ZL_Even": {
+      "n_recipes": 154,
+      "slot0_raw_H": 7.127,
+      "slot0_peeled_H": 6.83,
+      "slot1_H": 6.906,
+      "slot_m2_H": 6.78,
+      "slot_m1_H": 6.925,
+      "interior_H": 9.529,
+      "jsd_slot0_raw_vs_mid": 0.9454,
+      "jsd_slot0_peeled_vs_mid": 0.6663,
+      "jsd_slot_m1_vs_mid": 0.7073,
+      "top5_slot0_raw": [
+        [
+          "pair",
+          3
+        ],
+        [
+          "tchedy",
+          3
+        ],
+        [
+          "pchedal",
+          2
+        ],
+        [
+          "polchedy",
+          2
+        ],
+        [
+          "qokeey",
+          2
+        ]
+      ],
+      "top5_slot_m1": [
+        [
+          "chedy",
+          5
+        ],
+        [
+          "aiin",
+          3
+        ],
+        [
+          "dam",
+          3
+        ],
+        [
+          "chey",
+          3
+        ],
+        [
+          "cheody",
+          3
+        ]
+      ]
+    },
+    "ZL_Odd": {
+      "n_recipes": 138,
+      "slot0_raw_H": 6.733,
+      "slot0_peeled_H": 6.498,
+      "slot1_H": 6.739,
+      "slot_m2_H": 6.715,
+      "slot_m1_H": 6.871,
+      "interior_H": 9.299,
+      "jsd_slot0_raw_vs_mid": 0.9596,
+      "jsd_slot0_peeled_vs_mid": 0.667,
+      "jsd_slot_m1_vs_mid": 0.6876,
+      "top5_slot0_raw": [
+        [
+          "polaiin",
+          5
+        ],
+        [
+          "pol",
+          4
+        ],
+        [
+          "tol",
+          3
+        ],
+        [
+          "pcheor",
+          3
+        ],
+        [
+          "pchodain",
+          3
+        ]
+      ],
+      "top5_slot_m1": [
+        [
+          "daiin",
+          3
+        ],
+        [
+          "sheey",
+          2
+        ],
+        [
+          "okeey",
+          2
+        ],
+        [
+          "qokeey",
+          2
+        ],
+        [
+          "cheody",
+          2
+        ]
+      ]
+    },
+    "IT_Even": {
+      "n_recipes": 154,
+      "slot0_raw_H": 7.119,
+      "slot0_peeled_H": 6.842,
+      "slot1_H": 6.897,
+      "slot_m2_H": 6.697,
+      "slot_m1_H": 6.957,
+      "interior_H": 9.601,
+      "jsd_slot0_raw_vs_mid": 0.9489,
+      "jsd_slot0_peeled_vs_mid": 0.6717,
+      "jsd_slot_m1_vs_mid": 0.7083,
+      "top5_slot0_raw": [
+        [
+          "tchedy",
+          3
+        ],
+        [
+          "pchedal",
+          2
+        ],
+        [
+          "podar",
+          2
+        ],
+        [
+          "polchedy",
+          2
+        ],
+        [
+          "qokeey",
+          2
+        ]
+      ],
+      "top5_slot_m1": [
+        [
+          "chedy",
+          6
+        ],
+        [
+          "dam",
+          3
+        ],
+        [
+          "chey",
+          3
+        ],
+        [
+          "cheody",
+          3
+        ],
+        [
+          "aiin",
+          2
+        ]
+      ]
+    },
+    "IT_Odd": {
+      "n_recipes": 139,
+      "slot0_raw_H": 6.706,
+      "slot0_peeled_H": 6.425,
+      "slot1_H": 6.669,
+      "slot_m2_H": 6.692,
+      "slot_m1_H": 6.835,
+      "interior_H": 9.375,
+      "jsd_slot0_raw_vs_mid": 0.9396,
+      "jsd_slot0_peeled_vs_mid": 0.6566,
+      "jsd_slot_m1_vs_mid": 0.7034,
+      "top5_slot0_raw": [
+        [
+          "pol",
+          6
+        ],
+        [
+          "polaiin",
+          5
+        ],
+        [
+          "tol",
+          3
+        ],
+        [
+          "pcheor",
+          3
+        ],
+        [
+          "pchodain",
+          3
+        ]
+      ],
+      "top5_slot_m1": [
+        [
+          "qokeey",
+          3
+        ],
+        [
+          "chedy",
+          3
+        ],
+        [
+          "sheey",
+          2
+        ],
+        [
+          "okeey",
+          2
+        ],
+        [
+          "or",
+          2
+        ]
+      ]
+    },
+    "Historical": {
+      "northit_bologna_ricettario": {
+        "n_recipes": 348,
+        "slot0_H": 6.291,
+        "slot_m1_H": 6.68,
+        "interior_H": 8.744,
+        "jsd_slot0_vs_mid": 0.4838,
+        "jsd_slot_m1_vs_mid": 0.4225,
+        "top5_openers": [
+          [
+            "piglia",
+            67
+          ],
+          [
+            "et",
+            26
+          ],
+          [
+            "di",
+            7
+          ],
+          [
+            "che",
+            7
+          ],
+          [
+            "in",
+            7
+          ]
+        ]
+      },
+      "latin_platearius": {
+        "n_recipes": 807,
+        "slot0_H": 7.692,
+        "slot_m1_H": 8.366,
+        "interior_H": 10.373,
+        "jsd_slot0_vs_mid": 0.5102,
+        "jsd_slot_m1_vs_mid": 0.4733,
+        "top5_openers": [
+          [
+            "contra",
+            75
+          ],
+          [
+            "et",
+            41
+          ],
+          [
+            "in",
+            21
+          ],
+          [
+            "item",
+            19
+          ],
+          [
+            "ex",
+            19
+          ]
+        ]
+      },
+      "latin_trotula": {
+        "n_recipes": 368,
+        "slot0_H": 5.432,
+        "slot_m1_H": 7.628,
+        "interior_H": 9.925,
+        "jsd_slot0_vs_mid": 0.7145,
+        "jsd_slot_m1_vs_mid": 0.5943,
+        "top5_openers": [
+          [
+            "accipe",
+            97
+          ],
+          [
+            "recipe",
+            29
+          ],
+          [
+            "item",
+            25
+          ],
+          [
+            "nota",
+            15
+          ],
+          [
+            "unguento",
+            13
+          ]
+        ]
+      },
+      "occitan_thesaur_pauvres": {
+        "n_recipes": 631,
+        "slot0_H": 1.216,
+        "slot_m1_H": 7.459,
+        "interior_H": 8.808,
+        "jsd_slot0_vs_mid": 0.88,
+        "jsd_slot_m1_vs_mid": 0.6575,
+        "top5_openers": [
+          [
+            "item",
+            557
+          ],
+          [
+            "de",
+            3
+          ],
+          [
+            "las",
+            3
+          ],
+          [
+            "en",
+            2
+          ],
+          [
+            "vol",
+            2
+          ]
+        ]
+      },
+      "enhg_krauterbuch": {
+        "n_recipes": 422,
+        "slot0_H": 7.28,
+        "slot_m1_H": 7.374,
+        "interior_H": 9.347,
+        "jsd_slot0_vs_mid": 0.4404,
+        "jsd_slot_m1_vs_mid": 0.4206,
+        "top5_openers": [
+          [
+            "nym",
+            27
+          ],
+          [
+            "ind",
+            17
+          ],
+          [
+            "item",
+            11
+          ],
+          [
+            "in",
+            8
+          ],
+          [
+            "is",
+            8
+          ]
+        ]
+      },
+      "oldczech_zenske_lekarstvi": {
+        "n_recipes": 496,
+        "slot0_H": 6.978,
+        "slot_m1_H": 7.818,
+        "interior_H": 9.963,
+        "jsd_slot0_vs_mid": 0.551,
+        "jsd_slot_m1_vs_mid": 0.5107,
+        "top5_openers": [
+          [
+            "vezmi",
+            85
+          ],
+          [
+            "a",
+            23
+          ],
+          [
+            "item",
+            16
+          ],
+          [
+            "se",
+            13
+          ],
+          [
+            "jest",
+            8
+          ]
+        ]
+      }
+    }
+  },
+  "part12a_anchored_crib": {
+    "POS_CTRL_RECIPE_G7_H3": [
+      {
+        "lang": "oldczech_zenske_lekarstvi",
+        "unanchored_oos": 0.22645,
+        "anchored_oos": 0.16485,
+        "anchor_lift": -0.0616,
+        "anchored_delta_fwd_rev": 0.00383
+      },
+      {
+        "lang": "latin_platearius",
+        "unanchored_oos": 0.2031,
+        "anchored_oos": 0.12554,
+        "anchor_lift": -0.07756,
+        "anchored_delta_fwd_rev": 0.09003
+      },
+      {
+        "lang": "enhg_krauterbuch",
+        "unanchored_oos": 0.27866,
+        "anchored_oos": 0.11371,
+        "anchor_lift": -0.16495,
+        "anchored_delta_fwd_rev": -0.07852
+      },
+      {
+        "lang": "occitan_thesaur_pauvres",
+        "unanchored_oos": 0.24564,
+        "anchored_oos": 0.11293,
+        "anchor_lift": -0.13271,
+        "anchored_delta_fwd_rev": -0.00897
+      },
+      {
+        "lang": "northit_bologna_ricettario",
+        "unanchored_oos": 0.26635,
+        "anchored_oos": 0.07509,
+        "anchor_lift": -0.19126,
+        "anchored_delta_fwd_rev": 0.02112
+      },
+      {
+        "lang": "latin_trotula",
+        "unanchored_oos": 0.20687,
+        "anchored_oos": 0.06744,
+        "anchor_lift": -0.13944,
+        "anchored_delta_fwd_rev": -0.0361
+      }
+    ],
+    "ZL_StarredRecipes": [
+      {
+        "lang": "oldczech_zenske_lekarstvi",
+        "unanchored_oos": -0.00312,
+        "anchored_oos": -0.10114,
+        "anchor_lift": -0.09802,
+        "anchored_delta_fwd_rev": -0.04864
+      },
+      {
+        "lang": "northit_bologna_ricettario",
+        "unanchored_oos": -0.01717,
+        "anchored_oos": -0.10551,
+        "anchor_lift": -0.08834,
+        "anchored_delta_fwd_rev": 0.03263
+      },
+      {
+        "lang": "enhg_krauterbuch",
+        "unanchored_oos": -0.03555,
+        "anchored_oos": -0.10982,
+        "anchor_lift": -0.07426,
+        "anchored_delta_fwd_rev": -0.0032
+      },
+      {
+        "lang": "latin_platearius",
+        "unanchored_oos": -0.00398,
+        "anchored_oos": -0.11304,
+        "anchor_lift": -0.10907,
+        "anchored_delta_fwd_rev": 0.00065
+      },
+      {
+        "lang": "occitan_thesaur_pauvres",
+        "unanchored_oos": -0.02905,
+        "anchored_oos": -0.14567,
+        "anchor_lift": -0.11663,
+        "anchored_delta_fwd_rev": -0.02135
+      },
+      {
+        "lang": "latin_trotula",
+        "unanchored_oos": -0.01417,
+        "anchored_oos": -0.15197,
+        "anchor_lift": -0.1378,
+        "anchored_delta_fwd_rev": -0.01062
+      }
+    ],
+    "IT_StarredRecipes": [
+      {
+        "lang": "oldczech_zenske_lekarstvi",
+        "unanchored_oos": -0.00966,
+        "anchored_oos": -0.13426,
+        "anchor_lift": -0.1246,
+        "anchored_delta_fwd_rev": 0.04364
+      },
+      {
+        "lang": "latin_platearius",
+        "unanchored_oos": -0.00054,
+        "anchored_oos": -0.13636,
+        "anchor_lift": -0.13582,
+        "anchored_delta_fwd_rev": 0.05981
+      },
+      {
+        "lang": "latin_trotula",
+        "unanchored_oos": -0.02701,
+        "anchored_oos": -0.13687,
+        "anchor_lift": -0.10986,
+        "anchored_delta_fwd_rev": 0.02333
+      },
+      {
+        "lang": "northit_bologna_ricettario",
+        "unanchored_oos": -0.02205,
+        "anchored_oos": -0.15251,
+        "anchor_lift": -0.13046,
+        "anchored_delta_fwd_rev": -0.00434
+      },
+      {
+        "lang": "enhg_krauterbuch",
+        "unanchored_oos": -0.07009,
+        "anchored_oos": -0.15459,
+        "anchor_lift": -0.0845,
+        "anchored_delta_fwd_rev": -0.0117
+      },
+      {
+        "lang": "occitan_thesaur_pauvres",
+        "unanchored_oos": -0.00913,
+        "anchored_oos": -0.15526,
+        "anchor_lift": -0.14614,
+        "anchored_delta_fwd_rev": -0.00323
+      }
+    ],
+    "NEG_CTRL_RECIPE_MARKOV": [
+      {
+        "lang": "northit_bologna_ricettario",
+        "unanchored_oos": 0.13502,
+        "anchored_oos": 0.08745,
+        "anchor_lift": -0.04757,
+        "anchored_delta_fwd_rev": 0.03888
+      },
+      {
+        "lang": "occitan_thesaur_pauvres",
+        "unanchored_oos": 0.13569,
+        "anchored_oos": 0.0584,
+        "anchor_lift": -0.07729,
+        "anchored_delta_fwd_rev": -0.00256
+      },
+      {
+        "lang": "oldczech_zenske_lekarstvi",
+        "unanchored_oos": 0.12785,
+        "anchored_oos": 0.05277,
+        "anchor_lift": -0.07508,
+        "anchored_delta_fwd_rev": -0.00946
+      },
+      {
+        "lang": "latin_platearius",
+        "unanchored_oos": 0.13749,
+        "anchored_oos": 0.0381,
+        "anchor_lift": -0.09939,
+        "anchored_delta_fwd_rev": 0.02683
+      },
+      {
+        "lang": "enhg_krauterbuch",
+        "unanchored_oos": 0.12376,
+        "anchored_oos": 0.03456,
+        "anchor_lift": -0.08919,
+        "anchored_delta_fwd_rev": -0.04568
+      },
+      {
+        "lang": "latin_trotula",
+        "unanchored_oos": 0.12249,
+        "anchored_oos": 0.0329,
+        "anchor_lift": -0.08959,
+        "anchored_delta_fwd_rev": 0.01024
+      }
+    ]
+  },
+  "part12b_stego_streams": {
+    "S1_WordFirstGlyph": {
+      "ZL_B": {
+        "best_lang": "catalan_tirant",
+        "fwd_oos_gain": 0.01242,
+        "rev_oos_gain": 0.01103,
+        "delta_fwd_rev": 0.00139,
+        "top3": [
+          [
+            "catalan_tirant",
+            0.01164
+          ],
+          [
+            "northit_bologna_ricettario",
+            0.00836
+          ],
+          [
+            "enhg_krauterbuch",
+            0.00648
+          ]
+        ]
+      },
+      "IT_B": {
+        "best_lang": "catalan_tirant",
+        "fwd_oos_gain": 0.00931,
+        "rev_oos_gain": 0.0069,
+        "delta_fwd_rev": 0.00241,
+        "top3": [
+          [
+            "catalan_tirant",
+            0.00845
+          ],
+          [
+            "enhg_krauterbuch",
+            0.00795
+          ],
+          [
+            "hungarian_muncheni",
+            0.00726
+          ]
+        ]
+      },
+      "NEG_G7_NULL": {
+        "best_lang": "northit_bologna_ricettario",
+        "fwd_oos_gain": 0.00278,
+        "rev_oos_gain": 0.00214,
+        "delta_fwd_rev": 0.00064,
+        "top3": [
+          [
+            "northit_bologna_ricettario",
+            0.00298
+          ],
+          [
+            "greek_dioscorides",
+            0.00286
+          ],
+          [
+            "hungarian_muncheni",
+            0.00282
+          ]
+        ]
+      }
+    },
+    "S2_AltWordFirstGlyph": {
+      "ZL_B": {
+        "best_lang": "enhg_krauterbuch",
+        "fwd_oos_gain": 0.00077,
+        "rev_oos_gain": 0.00135,
+        "delta_fwd_rev": -0.00059,
+        "top3": [
+          [
+            "enhg_krauterbuch",
+            0.00078
+          ],
+          [
+            "arabic_avicenna_qanun",
+            0.00051
+          ],
+          [
+            "oldczech_herbar",
+            0.0003
+          ]
+        ]
+      },
+      "IT_B": {
+        "best_lang": "arabic_avicenna_qanun",
+        "fwd_oos_gain": 0.00075,
+        "rev_oos_gain": 0.00069,
+        "delta_fwd_rev": 6e-05,
+        "top3": [
+          [
+            "arabic_avicenna_qanun",
+            0.00102
+          ],
+          [
+            "northit_bologna_ricettario",
+            0.00023
+          ],
+          [
+            "occitan_thesaur_pauvres",
+            0.00014
+          ]
+        ]
+      },
+      "NEG_G7_NULL": {
+        "best_lang": "arabic_avicenna_qanun",
+        "fwd_oos_gain": 0.00043,
+        "rev_oos_gain": 0.00015,
+        "delta_fwd_rev": 0.00028,
+        "top3": [
+          [
+            "arabic_avicenna_qanun",
+            0.0004
+          ],
+          [
+            "hungarian_muncheni",
+            0.00023
+          ],
+          [
+            "enhg_krauterbuch",
+            0.00022
+          ]
+        ]
+      },
+      "POS_CTRL_STEGO_S2": {
+        "best_lang": "castilian_macer_herbal",
+        "fwd_oos_gain": 0.12159,
+        "rev_oos_gain": 0.11546,
+        "delta_fwd_rev": 0.00613,
+        "top3": [
+          [
+            "castilian_macer_herbal",
+            0.12352
+          ],
+          [
+            "hungarian_muncheni",
+            0.12164
+          ],
+          [
+            "latin_herbal_egerton747",
+            0.11792
+          ]
+        ]
+      }
+    },
+    "S3_PeeledCoreFirstGlyph": {
+      "ZL_B": {
+        "best_lang": "castilian_macer_herbal",
+        "fwd_oos_gain": 0.00655,
+        "rev_oos_gain": 0.00639,
+        "delta_fwd_rev": 0.00016,
+        "top3": [
+          [
+            "castilian_macer_herbal",
+            0.00694
+          ],
+          [
+            "northit_bologna_ricettario",
+            0.0066
+          ],
+          [
+            "enhg_krauterbuch",
+            0.00603
+          ]
+        ]
+      },
+      "IT_B": {
+        "best_lang": "enhg_krauterbuch",
+        "fwd_oos_gain": 0.00515,
+        "rev_oos_gain": 0.00582,
+        "delta_fwd_rev": -0.00068,
+        "top3": [
+          [
+            "enhg_krauterbuch",
+            0.00581
+          ],
+          [
+            "northit_bologna_ricettario",
+            0.00524
+          ],
+          [
+            "castilian_macer_herbal",
+            0.00422
+          ]
+        ]
+      },
+      "NEG_G7_NULL": {
+        "best_lang": "enhg_krauterbuch",
+        "fwd_oos_gain": 0.00141,
+        "rev_oos_gain": 0.00229,
+        "delta_fwd_rev": -0.00089,
+        "top3": [
+          [
+            "enhg_krauterbuch",
+            0.00369
+          ],
+          [
+            "castilian_macer_herbal",
+            0.00256
+          ],
+          [
+            "hungarian_muncheni",
+            0.00198
+          ]
+        ]
+      },
+      "POS_CTRL_STEGO_S3": {
+        "best_lang": "hungarian_muncheni",
+        "fwd_oos_gain": 0.13081,
+        "rev_oos_gain": 0.1261,
+        "delta_fwd_rev": 0.00471,
+        "top3": [
+          [
+            "hungarian_muncheni",
+            0.13609
+          ],
+          [
+            "castilian_macer_herbal",
+            0.13358
+          ],
+          [
+            "oldczech_herbar",
+            0.13024
+          ]
+        ]
+      }
+    },
+    "S4_PeeledCoreLastGlyph": {
+      "ZL_B": {
+        "best_lang": "enhg_krauterbuch",
+        "fwd_oos_gain": 0.00148,
+        "rev_oos_gain": 0.0015,
+        "delta_fwd_rev": -3e-05,
+        "top3": [
+          [
+            "enhg_krauterbuch",
+            0.00185
+          ],
+          [
+            "northit_bologna_ricettario",
+            0.00181
+          ],
+          [
+            "castilian_macer_herbal",
+            0.00158
+          ]
+        ]
+      },
+      "IT_B": {
+        "best_lang": "enhg_krauterbuch",
+        "fwd_oos_gain": 0.00138,
+        "rev_oos_gain": 0.00213,
+        "delta_fwd_rev": -0.00074,
+        "top3": [
+          [
+            "enhg_krauterbuch",
+            0.00258
+          ],
+          [
+            "northit_bologna_ricettario",
+            0.00199
+          ],
+          [
+            "hungarian_muncheni",
+            0.00063
+          ]
+        ]
+      },
+      "NEG_G7_NULL": {
+        "best_lang": "enhg_krauterbuch",
+        "fwd_oos_gain": 0.00094,
+        "rev_oos_gain": 0.00087,
+        "delta_fwd_rev": 8e-05,
+        "top3": [
+          [
+            "enhg_krauterbuch",
+            0.00179
+          ],
+          [
+            "northit_bologna_ricettario",
+            0.00163
+          ],
+          [
+            "castilian_macer_herbal",
+            0.00154
+          ]
+        ]
+      }
+    },
+    "S5_GallowsSequence": {
+      "ZL_B": {
+        "best_lang": "hungarian_muncheni",
+        "fwd_oos_gain": 0.02354,
+        "rev_oos_gain": 0.02544,
+        "delta_fwd_rev": -0.0019,
+        "top3": [
+          [
+            "hungarian_muncheni",
+            0.02196
+          ],
+          [
+            "enhg_krauterbuch",
+            0.01798
+          ],
+          [
+            "castilian_macer_herbal",
+            0.01751
+          ]
+        ]
+      },
+      "IT_B": {
+        "best_lang": "hungarian_muncheni",
+        "fwd_oos_gain": 0.02258,
+        "rev_oos_gain": 0.02333,
+        "delta_fwd_rev": -0.00075,
+        "top3": [
+          [
+            "hungarian_muncheni",
+            0.02036
+          ],
+          [
+            "castilian_macer_herbal",
+            0.01666
+          ],
+          [
+            "enhg_krauterbuch",
+            0.01432
+          ]
+        ]
+      },
+      "NEG_G7_NULL": {
+        "best_lang": "enhg_krauterbuch",
+        "fwd_oos_gain": 0.01036,
+        "rev_oos_gain": 0.0104,
+        "delta_fwd_rev": -4e-05,
+        "top3": [
+          [
+            "enhg_krauterbuch",
+            0.01249
+          ],
+          [
+            "castilian_macer_herbal",
+            0.00738
+          ],
+          [
+            "northit_bologna_ricettario",
+            0.00615
+          ]
+        ]
+      }
+    },
+    "S6_LineInitialCoreGlyph": {
+      "ZL_B": {
+        "best_lang": "northit_bologna_ricettario",
+        "fwd_oos_gain": -0.00305,
+        "rev_oos_gain": -0.03766,
+        "delta_fwd_rev": 0.0346,
+        "top3": [
+          [
+            "northit_bologna_ricettario",
+            0.00178
+          ],
+          [
+            "hebrew_maimonides_astro",
+            -0.00029
+          ],
+          [
+            "occitan_thesaur_pauvres",
+            -0.00045
+          ]
+        ]
+      },
+      "IT_B": {
+        "best_lang": "occitan_thesaur_pauvres",
+        "fwd_oos_gain": -0.02426,
+        "rev_oos_gain": -0.0269,
+        "delta_fwd_rev": 0.00264,
+        "top3": [
+          [
+            "occitan_thesaur_pauvres",
+            0.00266
+          ],
+          [
+            "hungarian_muncheni",
+            -0.00015
+          ],
+          [
+            "hebrew_maimonides_astro",
+            -0.00044
+          ]
+        ]
+      },
+      "NEG_G7_NULL": {
+        "best_lang": "castilian_macer_herbal",
+        "fwd_oos_gain": -0.03099,
+        "rev_oos_gain": -0.01869,
+        "delta_fwd_rev": -0.0123,
+        "top3": [
+          [
+            "castilian_macer_herbal",
+            0.00206
+          ],
+          [
+            "enhg_krauterbuch",
+            0.0015
+          ],
+          [
+            "hungarian_muncheni",
+            0.0009
+          ]
+        ]
+      }
+    },
+    "S7_PostBreakAndParaInitial": {
+      "ZL_B": {
+        "best_lang": "northit_bologna_ricettario",
+        "fwd_oos_gain": -0.03627,
+        "rev_oos_gain": -0.0041,
+        "delta_fwd_rev": -0.03217,
+        "top3": [
+          [
+            "northit_bologna_ricettario",
+            -0.00284
+          ],
+          [
+            "hebrew_maimonides_astro",
+            -0.00308
+          ],
+          [
+            "arabic_avicenna_qanun",
+            -0.00622
+          ]
+        ]
+      },
+      "IT_B": {
+        "best_lang": "arabic_avicenna_qanun",
+        "fwd_oos_gain": -0.00284,
+        "rev_oos_gain": -0.00592,
+        "delta_fwd_rev": 0.00308,
+        "top3": [
+          [
+            "arabic_avicenna_qanun",
+            -0.00214
+          ],
+          [
+            "hebrew_maimonides_astro",
+            -0.0026
+          ],
+          [
+            "enhg_krauterbuch",
+            -0.00263
+          ]
+        ]
+      },
+      "NEG_G7_NULL": {
+        "best_lang": "greek_dioscorides",
+        "fwd_oos_gain": -0.04501,
+        "rev_oos_gain": -0.03643,
+        "delta_fwd_rev": -0.00859,
+        "top3": [
+          [
+            "greek_dioscorides",
+            -0.00428
+          ],
+          [
+            "hebrew_maimonides_astro",
+            -0.00524
+          ],
+          [
+            "latin_herbal_egerton747",
+            -0.00535
+          ]
+        ]
+      }
+    },
+    "S8_PrefixPlusEndingPair": {
+      "ZL_B": {
+        "best_lang": "enhg_krauterbuch",
+        "fwd_oos_gain": 0.06215,
+        "rev_oos_gain": 0.04936,
+        "delta_fwd_rev": 0.0128,
+        "top3": [
+          [
+            "enhg_krauterbuch",
+            0.05859
+          ],
+          [
+            "castilian_macer_herbal",
+            0.0569
+          ],
+          [
+            "latin_herbal_egerton747",
+            0.05372
+          ]
+        ]
+      },
+      "IT_B": {
+        "best_lang": "enhg_krauterbuch",
+        "fwd_oos_gain": 0.06348,
+        "rev_oos_gain": 0.05934,
+        "delta_fwd_rev": 0.00414,
+        "top3": [
+          [
+            "enhg_krauterbuch",
+            0.06271
+          ],
+          [
+            "castilian_macer_herbal",
+            0.05809
+          ],
+          [
+            "hebrew_maimonides_astro",
+            0.05071
+          ]
+        ]
+      },
+      "NEG_G7_NULL": {
+        "best_lang": "arabic_avicenna_qanun",
+        "fwd_oos_gain": 0.04285,
+        "rev_oos_gain": 0.03626,
+        "delta_fwd_rev": 0.00659,
+        "top3": [
+          [
+            "arabic_avicenna_qanun",
+            0.03934
+          ],
+          [
+            "enhg_krauterbuch",
+            0.03916
+          ],
+          [
+            "greek_dioscorides",
+            0.03156
+          ]
+        ]
+      }
+    }
+  }
+}

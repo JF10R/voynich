@@ -1,0 +1,1841 @@
+{
+  "meta": {
+    "device": "cuda",
+    "V": 192,
+    "M": 64,
+    "elapsed_sec": 923.76
+  },
+  "stream_cov": {
+    "POS_G7_H3_LATIN_k64": [
+      0.913,
+      0.91
+    ],
+    "POS_G7_H3_NORTHIT_k64": [
+      0.921,
+      0.911
+    ],
+    "POS_G7_RAW_LATIN_k128": [
+      0.779,
+      0.763
+    ],
+    "ZL_CurrierA": [
+      0.747,
+      0.747
+    ],
+    "ZL_CurrierB": [
+      0.777,
+      0.773
+    ],
+    "IT_CurrierA": [
+      0.743,
+      0.737
+    ],
+    "IT_CurrierB": [
+      0.778,
+      0.761
+    ],
+    "TSV_Unglued_B": [
+      0.962,
+      0.956
+    ],
+    "NEG_CTRL_MARKOV_CORE": [
+      0.777,
+      0.773
+    ],
+    "NEG_CTRL_G7_NULL": [
+      0.744,
+      0.73
+    ]
+  },
+  "tier1": {
+    "POS_G7_H3_LATIN_k64": {
+      "Mode_S64_Syllable3g": {
+        "occitan_thesaur_pauvres": 0.1532,
+        "castilian_macer_herbal": 0.14604,
+        "enhg_iatromath_hausbuch": 0.13825,
+        "northit_bologna_ricettario": 0.13698,
+        "enhg_krauterbuch": 0.13613,
+        "italian_herbal_crescenzi": 0.13386,
+        "armenian_heratsi_fevers": 0.13201,
+        "latin_herbal_egerton747": 0.12564,
+        "catalan_tirant": 0.12334,
+        "latin_trotula": 0.12333,
+        "greek_dioscorides": 0.1227,
+        "french_menagier": 0.1219,
+        "enhg_hortus_sanitatis": 0.12023,
+        "arabic_ibn_baytar_herbal": 0.11917,
+        "hungarian_muncheni": 0.11749,
+        "castilian_lapidario_astro": 0.11729,
+        "oldczech_herbar": 0.11612,
+        "hebrew_maimonides_astro": 0.11405,
+        "basque_gero": 0.10941,
+        "arabic_avicenna_qanun": 0.10867,
+        "oldczech_zenske_lekarstvi": 0.10761,
+        "latin_platearius": 0.10736,
+        "venetian_brendano": 0.10579,
+        "lombard_bonvesin": 0.09551,
+        "latin_astro_mscot": 0.09534
+      },
+      "Mode_W64_AbbrevWord3g": {
+        "enhg_krauterbuch": 0.13695,
+        "occitan_thesaur_pauvres": 0.11625,
+        "castilian_macer_herbal": 0.11441,
+        "venetian_brendano": 0.11345,
+        "enhg_iatromath_hausbuch": 0.11267,
+        "oldczech_herbar": 0.10944,
+        "italian_herbal_crescenzi": 0.10847,
+        "enhg_hortus_sanitatis": 0.10376,
+        "catalan_tirant": 0.10268,
+        "armenian_heratsi_fevers": 0.1026,
+        "latin_trotula": 0.10178,
+        "latin_herbal_egerton747": 0.10078,
+        "castilian_lapidario_astro": 0.09708,
+        "lombard_bonvesin": 0.09447,
+        "northit_bologna_ricettario": 0.09179,
+        "latin_platearius": 0.09175,
+        "greek_dioscorides": 0.07943,
+        "oldczech_zenske_lekarstvi": 0.07649,
+        "latin_astro_mscot": 0.06834,
+        "basque_gero": 0.0654,
+        "french_menagier": 0.06357,
+        "arabic_ibn_baytar_herbal": 0.05924,
+        "hebrew_maimonides_astro": 0.05517,
+        "hungarian_muncheni": 0.05482,
+        "arabic_avicenna_qanun": 0.04302
+      }
+    },
+    "POS_G7_H3_NORTHIT_k64": {
+      "Mode_S64_Syllable3g": {
+        "enhg_hortus_sanitatis": 0.25514,
+        "enhg_krauterbuch": 0.24807,
+        "castilian_macer_herbal": 0.24286,
+        "catalan_tirant": 0.24005,
+        "northit_bologna_ricettario": 0.23881,
+        "hungarian_muncheni": 0.23303,
+        "enhg_iatromath_hausbuch": 0.23113,
+        "occitan_thesaur_pauvres": 0.22985,
+        "venetian_brendano": 0.22775,
+        "greek_dioscorides": 0.22609,
+        "castilian_lapidario_astro": 0.2189,
+        "french_menagier": 0.21819,
+        "latin_herbal_egerton747": 0.21713,
+        "italian_herbal_crescenzi": 0.2109,
+        "oldczech_herbar": 0.21058,
+        "armenian_heratsi_fevers": 0.20939,
+        "latin_trotula": 0.19854,
+        "hebrew_maimonides_astro": 0.19748,
+        "basque_gero": 0.19615,
+        "latin_astro_mscot": 0.18985,
+        "arabic_ibn_baytar_herbal": 0.18956,
+        "oldczech_zenske_lekarstvi": 0.18376,
+        "arabic_avicenna_qanun": 0.18178,
+        "lombard_bonvesin": 0.18054,
+        "latin_platearius": 0.17906
+      },
+      "Mode_W64_AbbrevWord3g": {
+        "enhg_hortus_sanitatis": 0.22501,
+        "northit_bologna_ricettario": 0.21795,
+        "enhg_krauterbuch": 0.21173,
+        "castilian_macer_herbal": 0.21055,
+        "italian_herbal_crescenzi": 0.20035,
+        "oldczech_herbar": 0.19965,
+        "armenian_heratsi_fevers": 0.19473,
+        "castilian_lapidario_astro": 0.1938,
+        "enhg_iatromath_hausbuch": 0.19337,
+        "occitan_thesaur_pauvres": 0.19231,
+        "latin_herbal_egerton747": 0.18998,
+        "venetian_brendano": 0.18241,
+        "latin_trotula": 0.17769,
+        "catalan_tirant": 0.16247,
+        "latin_platearius": 0.15875,
+        "oldczech_zenske_lekarstvi": 0.14665,
+        "latin_astro_mscot": 0.13969,
+        "lombard_bonvesin": 0.13684,
+        "arabic_ibn_baytar_herbal": 0.13313,
+        "french_menagier": 0.12662,
+        "basque_gero": 0.11707,
+        "greek_dioscorides": 0.11527,
+        "hungarian_muncheni": 0.10022,
+        "hebrew_maimonides_astro": 0.08984,
+        "arabic_avicenna_qanun": 0.07124
+      }
+    },
+    "POS_G7_RAW_LATIN_k128": {
+      "Mode_S64_Syllable3g": {
+        "castilian_macer_herbal": 0.15368,
+        "northit_bologna_ricettario": 0.15259,
+        "enhg_krauterbuch": 0.14979,
+        "occitan_thesaur_pauvres": 0.1495,
+        "hungarian_muncheni": 0.13767,
+        "enhg_hortus_sanitatis": 0.1375,
+        "enhg_iatromath_hausbuch": 0.13403,
+        "hebrew_maimonides_astro": 0.13372,
+        "armenian_heratsi_fevers": 0.13043,
+        "catalan_tirant": 0.13018,
+        "oldczech_zenske_lekarstvi": 0.12896,
+        "greek_dioscorides": 0.12843,
+        "french_menagier": 0.12656,
+        "lombard_bonvesin": 0.12634,
+        "arabic_ibn_baytar_herbal": 0.12376,
+        "latin_trotula": 0.12281,
+        "basque_gero": 0.12098,
+        "oldczech_herbar": 0.11943,
+        "italian_herbal_crescenzi": 0.11804,
+        "latin_herbal_egerton747": 0.11666,
+        "venetian_brendano": 0.11474,
+        "castilian_lapidario_astro": 0.11357,
+        "latin_platearius": 0.11314,
+        "latin_astro_mscot": 0.11088,
+        "arabic_avicenna_qanun": 0.1057
+      },
+      "Mode_W64_AbbrevWord3g": {
+        "enhg_krauterbuch": 0.14159,
+        "northit_bologna_ricettario": 0.13139,
+        "armenian_heratsi_fevers": 0.13087,
+        "occitan_thesaur_pauvres": 0.13008,
+        "castilian_macer_herbal": 0.12632,
+        "latin_herbal_egerton747": 0.126,
+        "enhg_hortus_sanitatis": 0.12337,
+        "oldczech_herbar": 0.11514,
+        "venetian_brendano": 0.11301,
+        "castilian_lapidario_astro": 0.1128,
+        "latin_trotula": 0.11096,
+        "catalan_tirant": 0.10972,
+        "enhg_iatromath_hausbuch": 0.10784,
+        "lombard_bonvesin": 0.1078,
+        "italian_herbal_crescenzi": 0.1059,
+        "latin_platearius": 0.09367,
+        "basque_gero": 0.09137,
+        "french_menagier": 0.09023,
+        "greek_dioscorides": 0.08739,
+        "oldczech_zenske_lekarstvi": 0.08456,
+        "latin_astro_mscot": 0.07818,
+        "arabic_ibn_baytar_herbal": 0.07532,
+        "hebrew_maimonides_astro": 0.06898,
+        "hungarian_muncheni": 0.05937,
+        "arabic_avicenna_qanun": 0.03671
+      }
+    },
+    "ZL_CurrierA": {
+      "Mode_S64_Syllable3g": {
+        "lombard_bonvesin": -0.00054,
+        "oldczech_zenske_lekarstvi": -0.00702,
+        "french_menagier": -0.01076,
+        "catalan_tirant": -0.01582,
+        "latin_platearius": -0.01603,
+        "hebrew_maimonides_astro": -0.01726,
+        "greek_dioscorides": -0.0176,
+        "latin_trotula": -0.02134,
+        "italian_herbal_crescenzi": -0.02321,
+        "hungarian_muncheni": -0.02365,
+        "arabic_avicenna_qanun": -0.02405,
+        "latin_astro_mscot": -0.02406,
+        "venetian_brendano": -0.03489,
+        "enhg_iatromath_hausbuch": -0.03531,
+        "northit_bologna_ricettario": -0.03578,
+        "latin_herbal_egerton747": -0.03668,
+        "basque_gero": -0.04127,
+        "oldczech_herbar": -0.04734,
+        "enhg_hortus_sanitatis": -0.04787,
+        "arabic_ibn_baytar_herbal": -0.05001,
+        "occitan_thesaur_pauvres": -0.05163,
+        "castilian_lapidario_astro": -0.05381,
+        "castilian_macer_herbal": -0.07273,
+        "enhg_krauterbuch": -0.07572,
+        "armenian_heratsi_fevers": -0.08999
+      },
+      "Mode_W64_AbbrevWord3g": {
+        "latin_platearius": 0.0125,
+        "french_menagier": 0.00654,
+        "latin_astro_mscot": 0.00302,
+        "hebrew_maimonides_astro": 0.00227,
+        "greek_dioscorides": 0.00162,
+        "lombard_bonvesin": 0.00035,
+        "arabic_avicenna_qanun": -0.0006,
+        "basque_gero": -0.00106,
+        "hungarian_muncheni": -0.00107,
+        "enhg_iatromath_hausbuch": -0.0011,
+        "catalan_tirant": -0.00395,
+        "arabic_ibn_baytar_herbal": -0.00592,
+        "venetian_brendano": -0.00711,
+        "latin_trotula": -0.00861,
+        "latin_herbal_egerton747": -0.00875,
+        "italian_herbal_crescenzi": -0.01006,
+        "northit_bologna_ricettario": -0.01096,
+        "oldczech_zenske_lekarstvi": -0.01711,
+        "armenian_heratsi_fevers": -0.02259,
+        "occitan_thesaur_pauvres": -0.03065,
+        "oldczech_herbar": -0.03342,
+        "castilian_macer_herbal": -0.03369,
+        "enhg_krauterbuch": -0.04139,
+        "enhg_hortus_sanitatis": -0.04595,
+        "castilian_lapidario_astro": -0.05119
+      }
+    },
+    "ZL_CurrierB": {
+      "Mode_S64_Syllable3g": {
+        "italian_herbal_crescenzi": 0.0397,
+        "arabic_ibn_baytar_herbal": 0.02843,
+        "arabic_avicenna_qanun": 0.02682,
+        "oldczech_herbar": 0.02675,
+        "french_menagier": 0.02609,
+        "hebrew_maimonides_astro": 0.02468,
+        "latin_platearius": 0.02332,
+        "greek_dioscorides": 0.02318,
+        "occitan_thesaur_pauvres": 0.02309,
+        "latin_trotula": 0.02274,
+        "hungarian_muncheni": 0.0198,
+        "northit_bologna_ricettario": 0.01851,
+        "latin_astro_mscot": 0.01804,
+        "basque_gero": 0.01776,
+        "enhg_iatromath_hausbuch": 0.01748,
+        "oldczech_zenske_lekarstvi": 0.01737,
+        "enhg_hortus_sanitatis": 0.01703,
+        "venetian_brendano": 0.01669,
+        "latin_herbal_egerton747": 0.01464,
+        "catalan_tirant": 0.01367,
+        "castilian_lapidario_astro": 0.01362,
+        "armenian_heratsi_fevers": 0.00919,
+        "castilian_macer_herbal": 0.00642,
+        "lombard_bonvesin": 0.00573,
+        "enhg_krauterbuch": -0.00486
+      },
+      "Mode_W64_AbbrevWord3g": {
+        "catalan_tirant": 0.03365,
+        "armenian_heratsi_fevers": 0.03325,
+        "northit_bologna_ricettario": 0.02957,
+        "occitan_thesaur_pauvres": 0.0292,
+        "oldczech_herbar": 0.02899,
+        "latin_astro_mscot": 0.02813,
+        "enhg_krauterbuch": 0.02773,
+        "hungarian_muncheni": 0.0251,
+        "italian_herbal_crescenzi": 0.02457,
+        "french_menagier": 0.0228,
+        "latin_trotula": 0.02212,
+        "lombard_bonvesin": 0.02211,
+        "venetian_brendano": 0.02145,
+        "oldczech_zenske_lekarstvi": 0.01855,
+        "latin_platearius": 0.01838,
+        "arabic_ibn_baytar_herbal": 0.01795,
+        "enhg_hortus_sanitatis": 0.01611,
+        "latin_herbal_egerton747": 0.0157,
+        "basque_gero": 0.01512,
+        "enhg_iatromath_hausbuch": 0.01491,
+        "castilian_macer_herbal": 0.01473,
+        "hebrew_maimonides_astro": 0.01107,
+        "greek_dioscorides": 0.00956,
+        "arabic_avicenna_qanun": 0.00533,
+        "castilian_lapidario_astro": -0.00551
+      }
+    },
+    "IT_CurrierA": {
+      "Mode_S64_Syllable3g": {
+        "lombard_bonvesin": -0.00783,
+        "latin_platearius": -0.0103,
+        "hebrew_maimonides_astro": -0.01452,
+        "hungarian_muncheni": -0.01751,
+        "latin_trotula": -0.01784,
+        "french_menagier": -0.01888,
+        "catalan_tirant": -0.02026,
+        "latin_astro_mscot": -0.02375,
+        "oldczech_zenske_lekarstvi": -0.0249,
+        "venetian_brendano": -0.02846,
+        "italian_herbal_crescenzi": -0.02851,
+        "arabic_avicenna_qanun": -0.02853,
+        "basque_gero": -0.02855,
+        "greek_dioscorides": -0.032,
+        "latin_herbal_egerton747": -0.03405,
+        "northit_bologna_ricettario": -0.03528,
+        "oldczech_herbar": -0.03555,
+        "enhg_iatromath_hausbuch": -0.03606,
+        "arabic_ibn_baytar_herbal": -0.03674,
+        "occitan_thesaur_pauvres": -0.0547,
+        "enhg_krauterbuch": -0.05675,
+        "castilian_lapidario_astro": -0.06212,
+        "castilian_macer_herbal": -0.07388,
+        "enhg_hortus_sanitatis": -0.07426,
+        "armenian_heratsi_fevers": -0.09046
+      },
+      "Mode_W64_AbbrevWord3g": {
+        "catalan_tirant": 0.01332,
+        "lombard_bonvesin": 0.00946,
+        "french_menagier": 0.00934,
+        "hungarian_muncheni": 0.00646,
+        "latin_astro_mscot": 0.00455,
+        "greek_dioscorides": 0.00161,
+        "latin_platearius": 0.00066,
+        "basque_gero": -0.00071,
+        "latin_trotula": -0.00083,
+        "hebrew_maimonides_astro": -0.00096,
+        "enhg_iatromath_hausbuch": -0.00206,
+        "arabic_avicenna_qanun": -0.00214,
+        "arabic_ibn_baytar_herbal": -0.00543,
+        "latin_herbal_egerton747": -0.00563,
+        "italian_herbal_crescenzi": -0.00722,
+        "venetian_brendano": -0.0076,
+        "armenian_heratsi_fevers": -0.00856,
+        "oldczech_zenske_lekarstvi": -0.01779,
+        "occitan_thesaur_pauvres": -0.02845,
+        "enhg_krauterbuch": -0.03047,
+        "oldczech_herbar": -0.0343,
+        "northit_bologna_ricettario": -0.04237,
+        "enhg_hortus_sanitatis": -0.05258,
+        "castilian_lapidario_astro": -0.05465,
+        "castilian_macer_herbal": -0.06528
+      }
+    },
+    "IT_CurrierB": {
+      "Mode_S64_Syllable3g": {
+        "french_menagier": 0.03075,
+        "arabic_avicenna_qanun": 0.02897,
+        "northit_bologna_ricettario": 0.02282,
+        "greek_dioscorides": 0.02172,
+        "latin_herbal_egerton747": 0.0209,
+        "italian_herbal_crescenzi": 0.01912,
+        "latin_astro_mscot": 0.0189,
+        "catalan_tirant": 0.01854,
+        "venetian_brendano": 0.01819,
+        "occitan_thesaur_pauvres": 0.01799,
+        "latin_trotula": 0.01577,
+        "hungarian_muncheni": 0.01422,
+        "latin_platearius": 0.01403,
+        "enhg_hortus_sanitatis": 0.01302,
+        "enhg_iatromath_hausbuch": 0.01132,
+        "oldczech_herbar": 0.01072,
+        "arabic_ibn_baytar_herbal": 0.01061,
+        "hebrew_maimonides_astro": 0.0099,
+        "enhg_krauterbuch": 0.00902,
+        "basque_gero": 0.00899,
+        "oldczech_zenske_lekarstvi": 0.00658,
+        "lombard_bonvesin": 0.00536,
+        "castilian_lapidario_astro": -0.00097,
+        "castilian_macer_herbal": -0.00711,
+        "armenian_heratsi_fevers": -0.01441
+      },
+      "Mode_W64_AbbrevWord3g": {
+        "catalan_tirant": 0.0368,
+        "latin_herbal_egerton747": 0.03254,
+        "latin_trotula": 0.02822,
+        "northit_bologna_ricettario": 0.02808,
+        "armenian_heratsi_fevers": 0.02673,
+        "italian_herbal_crescenzi": 0.02552,
+        "venetian_brendano": 0.02228,
+        "latin_astro_mscot": 0.02162,
+        "castilian_macer_herbal": 0.0212,
+        "hungarian_muncheni": 0.02022,
+        "latin_platearius": 0.01914,
+        "enhg_hortus_sanitatis": 0.019,
+        "occitan_thesaur_pauvres": 0.01891,
+        "lombard_bonvesin": 0.01821,
+        "french_menagier": 0.01819,
+        "basque_gero": 0.01698,
+        "enhg_iatromath_hausbuch": 0.01641,
+        "greek_dioscorides": 0.01542,
+        "arabic_ibn_baytar_herbal": 0.01539,
+        "oldczech_herbar": 0.01373,
+        "enhg_krauterbuch": 0.00998,
+        "oldczech_zenske_lekarstvi": 0.00901,
+        "hebrew_maimonides_astro": 0.0057,
+        "arabic_avicenna_qanun": 0.00496,
+        "castilian_lapidario_astro": -0.0032
+      }
+    },
+    "TSV_Unglued_B": {
+      "Mode_S64_Syllable3g": {
+        "castilian_lapidario_astro": 0.09291,
+        "enhg_hortus_sanitatis": 0.09186,
+        "enhg_krauterbuch": 0.09171,
+        "oldczech_zenske_lekarstvi": 0.08733,
+        "northit_bologna_ricettario": 0.087,
+        "hungarian_muncheni": 0.07409,
+        "greek_dioscorides": 0.07296,
+        "occitan_thesaur_pauvres": 0.07263,
+        "castilian_macer_herbal": 0.06923,
+        "basque_gero": 0.06891,
+        "italian_herbal_crescenzi": 0.06816,
+        "armenian_heratsi_fevers": 0.06774,
+        "venetian_brendano": 0.06634,
+        "catalan_tirant": 0.06606,
+        "french_menagier": 0.06486,
+        "latin_herbal_egerton747": 0.06465,
+        "enhg_iatromath_hausbuch": 0.06412,
+        "oldczech_herbar": 0.06348,
+        "latin_astro_mscot": 0.06151,
+        "latin_trotula": 0.06115,
+        "arabic_ibn_baytar_herbal": 0.0593,
+        "hebrew_maimonides_astro": 0.05773,
+        "lombard_bonvesin": 0.05193,
+        "latin_platearius": 0.05157,
+        "arabic_avicenna_qanun": 0.0469
+      },
+      "Mode_W64_AbbrevWord3g": {
+        "enhg_iatromath_hausbuch": 0.08881,
+        "enhg_hortus_sanitatis": 0.08095,
+        "armenian_heratsi_fevers": 0.07292,
+        "northit_bologna_ricettario": 0.07283,
+        "castilian_macer_herbal": 0.07248,
+        "italian_herbal_crescenzi": 0.0707,
+        "enhg_krauterbuch": 0.06707,
+        "catalan_tirant": 0.06426,
+        "occitan_thesaur_pauvres": 0.06207,
+        "latin_herbal_egerton747": 0.05744,
+        "venetian_brendano": 0.05183,
+        "oldczech_herbar": 0.0511,
+        "latin_astro_mscot": 0.0488,
+        "latin_trotula": 0.04604,
+        "greek_dioscorides": 0.04438,
+        "latin_platearius": 0.04279,
+        "castilian_lapidario_astro": 0.0409,
+        "oldczech_zenske_lekarstvi": 0.03678,
+        "lombard_bonvesin": 0.03257,
+        "arabic_ibn_baytar_herbal": 0.03125,
+        "french_menagier": 0.03057,
+        "basque_gero": 0.03032,
+        "hebrew_maimonides_astro": 0.02639,
+        "arabic_avicenna_qanun": 0.02022,
+        "hungarian_muncheni": 0.01596
+      }
+    },
+    "NEG_CTRL_MARKOV_CORE": {
+      "Mode_S64_Syllable3g": {
+        "occitan_thesaur_pauvres": 0.12404,
+        "enhg_iatromath_hausbuch": 0.10987,
+        "enhg_hortus_sanitatis": 0.10402,
+        "italian_herbal_crescenzi": 0.10172,
+        "armenian_heratsi_fevers": 0.10164,
+        "oldczech_herbar": 0.09985,
+        "enhg_krauterbuch": 0.09797,
+        "venetian_brendano": 0.09673,
+        "hebrew_maimonides_astro": 0.096,
+        "hungarian_muncheni": 0.09578,
+        "arabic_ibn_baytar_herbal": 0.09539,
+        "northit_bologna_ricettario": 0.09454,
+        "castilian_macer_herbal": 0.09427,
+        "latin_trotula": 0.09255,
+        "latin_herbal_egerton747": 0.0924,
+        "castilian_lapidario_astro": 0.09032,
+        "oldczech_zenske_lekarstvi": 0.09005,
+        "greek_dioscorides": 0.08967,
+        "catalan_tirant": 0.08772,
+        "latin_astro_mscot": 0.08722,
+        "basque_gero": 0.08693,
+        "arabic_avicenna_qanun": 0.08558,
+        "french_menagier": 0.08491,
+        "latin_platearius": 0.08144,
+        "lombard_bonvesin": 0.07499
+      },
+      "Mode_W64_AbbrevWord3g": {
+        "occitan_thesaur_pauvres": 0.10273,
+        "northit_bologna_ricettario": 0.10192,
+        "enhg_krauterbuch": 0.09947,
+        "castilian_macer_herbal": 0.09335,
+        "armenian_heratsi_fevers": 0.09197,
+        "enhg_hortus_sanitatis": 0.08665,
+        "italian_herbal_crescenzi": 0.08519,
+        "enhg_iatromath_hausbuch": 0.08474,
+        "latin_trotula": 0.08204,
+        "catalan_tirant": 0.07811,
+        "latin_herbal_egerton747": 0.07759,
+        "venetian_brendano": 0.07503,
+        "lombard_bonvesin": 0.07401,
+        "oldczech_zenske_lekarstvi": 0.07356,
+        "oldczech_herbar": 0.07278,
+        "latin_platearius": 0.06972,
+        "castilian_lapidario_astro": 0.05863,
+        "hungarian_muncheni": 0.05734,
+        "french_menagier": 0.05363,
+        "latin_astro_mscot": 0.05305,
+        "basque_gero": 0.04791,
+        "greek_dioscorides": 0.0471,
+        "arabic_ibn_baytar_herbal": 0.04084,
+        "hebrew_maimonides_astro": 0.03627,
+        "arabic_avicenna_qanun": 0.01883
+      }
+    },
+    "NEG_CTRL_G7_NULL": {
+      "Mode_S64_Syllable3g": {
+        "latin_platearius": 0.00557,
+        "arabic_avicenna_qanun": 0.0022,
+        "oldczech_zenske_lekarstvi": 0.00167,
+        "lombard_bonvesin": 0.00158,
+        "italian_herbal_crescenzi": 0.00129,
+        "french_menagier": -0.00027,
+        "catalan_tirant": -0.00036,
+        "latin_astro_mscot": -0.00128,
+        "venetian_brendano": -0.00296,
+        "hungarian_muncheni": -0.00476,
+        "hebrew_maimonides_astro": -0.00503,
+        "greek_dioscorides": -0.0051,
+        "arabic_ibn_baytar_herbal": -0.00529,
+        "latin_herbal_egerton747": -0.00663,
+        "basque_gero": -0.00684,
+        "latin_trotula": -0.00844,
+        "oldczech_herbar": -0.01023,
+        "enhg_iatromath_hausbuch": -0.01103,
+        "northit_bologna_ricettario": -0.0149,
+        "enhg_hortus_sanitatis": -0.01824,
+        "enhg_krauterbuch": -0.01928,
+        "occitan_thesaur_pauvres": -0.02312,
+        "castilian_lapidario_astro": -0.02711,
+        "castilian_macer_herbal": -0.03755,
+        "armenian_heratsi_fevers": -0.04593
+      },
+      "Mode_W64_AbbrevWord3g": {
+        "catalan_tirant": 0.00865,
+        "latin_trotula": 0.00859,
+        "french_menagier": 0.00808,
+        "lombard_bonvesin": 0.00718,
+        "latin_platearius": 0.00511,
+        "hungarian_muncheni": 0.00484,
+        "latin_astro_mscot": 0.00453,
+        "occitan_thesaur_pauvres": 0.00426,
+        "venetian_brendano": 0.00421,
+        "basque_gero": 0.00357,
+        "enhg_iatromath_hausbuch": 0.00324,
+        "greek_dioscorides": 0.0025,
+        "latin_herbal_egerton747": 0.00182,
+        "hebrew_maimonides_astro": 0.00146,
+        "italian_herbal_crescenzi": 0.00138,
+        "arabic_avicenna_qanun": 0.00079,
+        "arabic_ibn_baytar_herbal": -0.00014,
+        "armenian_heratsi_fevers": -0.00109,
+        "northit_bologna_ricettario": -0.00215,
+        "castilian_macer_herbal": -0.00504,
+        "enhg_krauterbuch": -0.01123,
+        "oldczech_zenske_lekarstvi": -0.01306,
+        "enhg_hortus_sanitatis": -0.01349,
+        "castilian_lapidario_astro": -0.01384,
+        "oldczech_herbar": -0.01503
+      }
+    }
+  },
+  "tier2": {
+    "POS_G7_H3_LATIN_k64": {
+      "Mode_S64_Syllable3g": [
+        {
+          "lang": "occitan_thesaur_pauvres",
+          "rank_tier1": 1,
+          "train_gain": 0.40093,
+          "fwd_oos_gain": 0.15438,
+          "rev_oos_gain": 0.15537,
+          "delta_fwd_rev": -0.00099,
+          "key_lift_obs": 0.0995,
+          "key_lift_null": 0.0055,
+          "key_lift_z": 4.41,
+          "lex_ge4_pct": 36.64,
+          "char3_xent_bits": 3.9009,
+          "snippets": [
+            "es [item] [fenda] de [comensa] men d",
+            "[aquelas] [item] sia em plas lo em plas ma",
+            "tem [pauzada] sus lo ma da e pau",
+            "les pe ri [item] lo suc de se"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "castilian_macer_herbal",
+          "rank_tier1": 2,
+          "train_gain": 0.42291,
+          "fwd_oos_gain": 0.15347,
+          "rev_oos_gain": 0.14125,
+          "delta_fwd_rev": 0.01222,
+          "key_lift_obs": 0.1637,
+          "key_lift_null": 0.0069,
+          "key_lift_z": 6.55,
+          "lex_ge4_pct": 56.19,
+          "char3_xent_bits": 3.9743,
+          "snippets": [
+            "el [cumo] es [beujda] con [vjno] [sanara]",
+            "et sy el [cumo] [esto] se [capitulo]",
+            "[cara] con [faze] la es la [dolor]",
+            "tu ra [capitulo] [enel] se me"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "latin_herbal_egerton747",
+          "rank_tier1": 8,
+          "train_gain": 0.35817,
+          "fwd_oos_gain": 0.14408,
+          "rev_oos_gain": 0.13102,
+          "delta_fwd_rev": 0.01305,
+          "key_lift_obs": 0.0924,
+          "key_lift_null": 0.004,
+          "key_lift_z": 5.27,
+          "lex_ge4_pct": 49.86,
+          "char3_xent_bits": 3.6351,
+          "snippets": [
+            "ra tio nis [eius] po ta ti bus et [inde]",
+            "[mire] la tio nis [eius] et [colatura] li",
+            "per [ponatur] in [vase] et [super]",
+            "de in me [dicitur] in [calida]"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": 0.0869
+        }
+      ],
+      "Mode_W64_AbbrevWord3g": [
+        {
+          "lang": "enhg_krauterbuch",
+          "rank_tier1": 1,
+          "train_gain": 0.31251,
+          "fwd_oos_gain": 0.14262,
+          "rev_oos_gain": 0.13265,
+          "delta_fwd_rev": 0.00997,
+          "key_lift_obs": 0.1407,
+          "key_lift_null": 0.0141,
+          "key_lift_z": 4.78,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.1974,
+          "snippets": [
+            "dn_mn m_ei ſc_mn n_mn ſc_x gl_x dm_mn l_ei n_mn dn_mn gr_x",
+            "kr_x s_sz g_ou m_ei ſc_mn n_mn dm_mn l_ei n_mn dm_mn l_ei dn_mn",
+            "dˢ_x ſl_lr dt_x s_sz gt_x n_mn d_ei dr_ei gr_x nd_x",
+            "nd_x lſ_ou gn_sz bn_ei pt_x d_ei gl_x dn_mn ſt_mn n_mn"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "occitan_thesaur_pauvres",
+          "rank_tier1": 2,
+          "train_gain": 0.32789,
+          "fwd_oos_gain": 0.12906,
+          "rev_oos_gain": 0.1275,
+          "delta_fwd_rev": 0.00155,
+          "key_lift_obs": 0.0432,
+          "key_lift_null": 0.0028,
+          "key_lift_z": 1.81,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 5.8505,
+          "snippets": [
+            "dt_x a_a br_ei e_ei pc_x e_ei tn_x sn_a fr_x f_a pc_x",
+            "d_ei l_a fn_a a_a br_ei e_ei tn_x sn_a ds_sz tm_mn ss_sz ls_sz",
+            "ls_sz ql_sz s_ei l_a fn_a pr_a tm_mn l_ou sc_x d_ei",
+            "d_ei l_a fn_a q_ei s_a ct_x n_mn vn_ei e_ei mb_ei"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        }
+      ]
+    },
+    "POS_G7_H3_NORTHIT_k64": {
+      "Mode_S64_Syllable3g": [
+        {
+          "lang": "enhg_hortus_sanitatis",
+          "rank_tier1": 1,
+          "train_gain": 0.49641,
+          "fwd_oos_gain": 0.27822,
+          "rev_oos_gain": 0.26354,
+          "delta_fwd_rev": 0.01468,
+          "key_lift_obs": 0.1812,
+          "key_lift_null": 0.0085,
+          "key_lift_z": 8.03,
+          "lex_ge4_pct": 39.66,
+          "char3_xent_bits": 3.8918,
+          "snippets": [
+            "men mit dem [oder] die das iſt den men",
+            "[domit] geſ vnd [domit] [geſſen] den ge der",
+            "dem [buch] [geben] [hait] vnd das iſt zu",
+            "[ander] die zu [haben] den [buch]"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "enhg_krauterbuch",
+          "rank_tier1": 2,
+          "train_gain": 0.49347,
+          "fwd_oos_gain": 0.26664,
+          "rev_oos_gain": 0.25965,
+          "delta_fwd_rev": 0.00699,
+          "key_lift_obs": 0.1326,
+          "key_lift_null": 0.0072,
+          "key_lift_z": 5.26,
+          "lex_ge4_pct": 43.13,
+          "char3_xent_bits": 3.949,
+          "snippets": [
+            "ind is ru vp ey an [wurtzel] ge pu",
+            "[andere] jte dyt is ey an den ge ge",
+            "[gena] t i [waſſer] ind das ey is",
+            "wyn ind den [alle] ge dye na t"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "northit_bologna_ricettario",
+          "rank_tier1": 5,
+          "train_gain": 0.51437,
+          "fwd_oos_gain": 0.2664,
+          "rev_oos_gain": 0.26587,
+          "delta_fwd_rev": 0.00054,
+          "key_lift_obs": 0.1813,
+          "key_lift_null": 0.0021,
+          "key_lift_z": 8.6,
+          "lex_ge4_pct": 53.56,
+          "char3_xent_bits": 4.2347,
+          "snippets": [
+            "ta da [mani] et e [cosa] [bene]",
+            "[cosi] il [medesimo] a [rosa] et",
+            "a [fare] et poi [fare] ca et si",
+            "no et e una no a [fare]"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": 0.2086
+        }
+      ],
+      "Mode_W64_AbbrevWord3g": [
+        {
+          "lang": "enhg_hortus_sanitatis",
+          "rank_tier1": 1,
+          "train_gain": 0.4179,
+          "fwd_oos_gain": 0.2413,
+          "rev_oos_gain": 0.22812,
+          "delta_fwd_rev": 0.01318,
+          "key_lift_obs": 0.1572,
+          "key_lift_null": 0.0124,
+          "key_lift_z": 4.29,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.159,
+          "snippets": [
+            "gm_x mt_x hn_x n_mn dm_mn nd_mn b_ou ch_x gn_x d_ei",
+            "b_ou ch_x gn_x d_ei w_ou rt_lr gſ_mn n_mn wn_mn vn_x dn_mn",
+            "mſ_lr ſp_mn dz_sz dß_x ſ_ei n_mn d_ei b_ou ch_x gn_x",
+            "gl_x vn_mn dm_mn nt_x mn_mn n_mn dr_lr ſp_mn dz_sz"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "northit_bologna_ricettario",
+          "rank_tier1": 2,
+          "train_gain": 0.40379,
+          "fwd_oos_gain": 0.24048,
+          "rev_oos_gain": 0.22264,
+          "delta_fwd_rev": 0.01784,
+          "key_lift_obs": 0.1134,
+          "key_lift_null": 0.0033,
+          "key_lift_z": 3.82,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.1959,
+          "snippets": [
+            "t_x mt_ei n_mn sc_ei a_a l_lr sl_ei pr_lr gr_ei t_x",
+            "l_a pl_ei d_ei p_ei f_a bl_ei tn_ou ch_ei l_a rd_ei d_ei",
+            "dt_a cq_a rs_a t_x p_ei f_a bl_ei l_a pr_a cq_a",
+            "ng_ei l_ei rd_ei d_ei p_ei lv_ei l_lr cq_a d_ei"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        }
+      ]
+    },
+    "POS_G7_RAW_LATIN_k128": {
+      "Mode_S64_Syllable3g": [
+        {
+          "lang": "castilian_macer_herbal",
+          "rank_tier1": 1,
+          "train_gain": 0.40729,
+          "fwd_oos_gain": 0.15424,
+          "rev_oos_gain": 0.14698,
+          "delta_fwd_rev": 0.00726,
+          "key_lift_obs": 0.0978,
+          "key_lift_null": 0.0049,
+          "key_lift_z": 5.5,
+          "lex_ge4_pct": 56.24,
+          "char3_xent_bits": 3.9241,
+          "snippets": [
+            "lo [mucho] al do [todas] las ye",
+            "sy es [pisada] pues [toma] el",
+            "a los que [seca] [enel] a",
+            "la [majada] con [vjno] o con"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "northit_bologna_ricettario",
+          "rank_tier1": 2,
+          "train_gain": 0.35644,
+          "fwd_oos_gain": 0.15823,
+          "rev_oos_gain": 0.13811,
+          "delta_fwd_rev": 0.02012,
+          "key_lift_obs": 0.1047,
+          "key_lift_null": 0.0047,
+          "key_lift_z": 5.86,
+          "lex_ge4_pct": 48.71,
+          "char3_xent_bits": 4.2126,
+          "snippets": [
+            "et [mettila] in si mo r o",
+            "[radice] di ro fa li et si",
+            "a [fare] [sapone] [dipoi]",
+            "re et [mettila] al [sole]"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "latin_herbal_egerton747",
+          "rank_tier1": 20,
+          "train_gain": 0.33943,
+          "fwd_oos_gain": 0.13954,
+          "rev_oos_gain": 0.1389,
+          "delta_fwd_rev": 0.00064,
+          "key_lift_obs": 0.0737,
+          "key_lift_null": 0.0022,
+          "key_lift_z": 5.13,
+          "lex_ge4_pct": 54.16,
+          "char3_xent_bits": 3.5104,
+          "snippets": [
+            "[vino] de co lo [coquatur] et",
+            "et vi ri na et ori fi ce",
+            "et [contra] ca le ex [aqua]",
+            "[esule] ri cum [aceto]"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        }
+      ],
+      "Mode_W64_AbbrevWord3g": [
+        {
+          "lang": "enhg_krauterbuch",
+          "rank_tier1": 1,
+          "train_gain": 0.32256,
+          "fwd_oos_gain": 0.14703,
+          "rev_oos_gain": 0.14067,
+          "delta_fwd_rev": 0.00636,
+          "key_lift_obs": 0.1686,
+          "key_lift_null": 0.0134,
+          "key_lift_z": 6.43,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.2683,
+          "snippets": [
+            "nd_x gm_ei gt_x gn_sz tz_ou dm_mn l_ei n_mn dn_mn",
+            "nd_x d_ei wr_lr n_mn dn_mn dr_ei gr_x nd_x dn_mn",
+            "nd_x dr_ei ck_ei s_sz hl_x dt_x kr_x s_sz",
+            "ck_ei ht_x jt_ei wr_lr n_mn dm_mn dr_ei gr_x"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "northit_bologna_ricettario",
+          "rank_tier1": 2,
+          "train_gain": 0.31203,
+          "fwd_oos_gain": 0.14189,
+          "rev_oos_gain": 0.13327,
+          "delta_fwd_rev": 0.00862,
+          "key_lift_obs": 0.1032,
+          "key_lift_null": 0.0017,
+          "key_lift_z": 3.93,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.1713,
+          "snippets": [
+            "cn_mn l_lr sl_ei n_ou d_ei p_ei lv_ei l_a dt_a",
+            "d_ei p_ei l_ei mt_ei n_mn pc_ou d_ei p_ei ch_ei",
+            "n_a t_x ch_ei l_a dt_a pl_ei t_x nn_mn",
+            "ch_ei s_ei tr_ei gr_ei t_x l_lr cq_a rs_a"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        }
+      ]
+    },
+    "ZL_CurrierA": {
+      "Mode_S64_Syllable3g": [
+        {
+          "lang": "lombard_bonvesin",
+          "rank_tier1": 1,
+          "train_gain": 0.2582,
+          "fwd_oos_gain": -0.00947,
+          "rev_oos_gain": -0.02418,
+          "delta_fwd_rev": 0.01471,
+          "key_lift_obs": 0.1174,
+          "key_lift_null": 0.0062,
+          "key_lift_z": 6.4,
+          "lex_ge4_pct": 27.88,
+          "char3_xent_bits": 4.3999,
+          "snippets": [
+            "[illora] lo di",
+            "pec ta se tu",
+            "el vo",
+            "zo k"
+          ],
+          "target_folios": {
+            "f1v": {
+              "ge4_pct": 23.08,
+              "lines": [
+                "[illora] lo di",
+                "pec ta se tu",
+                "el vo",
+                "zo k"
+              ]
+            },
+            "f3v": {
+              "ge4_pct": 34.15,
+              "lines": [
+                "in [tuto]",
+                "[tuto] zo k el",
+                "in con ti el",
+                "tra ra lo pec [cativa] e"
+              ]
+            },
+            "f88v": {
+              "ge4_pct": 34.15,
+              "lines": [
+                "lo pec [cativa] eli",
+                "no de zo ve ri",
+                "ale [novo]",
+                "fi [quel] mi li"
+              ]
+            }
+          },
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "oldczech_zenske_lekarstvi",
+          "rank_tier1": 2,
+          "train_gain": 0.30716,
+          "fwd_oos_gain": -0.00745,
+          "rev_oos_gain": -0.02742,
+          "delta_fwd_rev": 0.01997,
+          "key_lift_obs": 0.0753,
+          "key_lift_null": 0.0058,
+          "key_lift_z": 4.4,
+          "lex_ge4_pct": 59.5,
+          "char3_xent_bits": 3.6993,
+          "snippets": [
+            "da [veci] [jako]",
+            "[nebo] te ti",
+            "v ko",
+            "[seme]"
+          ],
+          "target_folios": {
+            "f1v": {
+              "ge4_pct": 64.0,
+              "lines": [
+                "da [veci] [jako]",
+                "[nebo] te ti",
+                "v ko",
+                "[seme]"
+              ]
+            },
+            "f3v": {
+              "ge4_pct": 78.05,
+              "lines": [
+                "ze [sena]",
+                "du [vydave] z",
+                "[aneb] [jako]",
+                "[jest] [jalovy] da ve [nebo]"
+              ]
+            },
+            "f88v": {
+              "ge4_pct": 47.22,
+              "lines": [
+                "a na du [oleje] a",
+                "a to [byti] le",
+                "[netoliko]",
+                "ke de po zi"
+              ]
+            }
+          },
+          "planted_syl_acc": null
+        }
+      ],
+      "Mode_W64_AbbrevWord3g": [
+        {
+          "lang": "latin_platearius",
+          "rank_tier1": 1,
+          "train_gain": 0.22969,
+          "fwd_oos_gain": 0.00634,
+          "rev_oos_gain": -0.00711,
+          "delta_fwd_rev": 0.01345,
+          "key_lift_obs": 0.1056,
+          "key_lift_null": 0.0019,
+          "key_lift_z": 4.53,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.0977,
+          "snippets": [
+            "n_mn q_a t_x x_x hc_x",
+            "pr_lr i_ei vl_lr i_ei",
+            "nt_mn qd_x",
+            "hc_x sn_x"
+          ],
+          "target_folios": {
+            "f1v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "n_mn q_a t_x x_x hc_x",
+                "pr_lr i_ei vl_lr i_ei",
+                "nt_mn qd_x",
+                "hc_x sn_x"
+              ]
+            },
+            "f3v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "pl_ei sp_sz q_ei",
+                "cl_sz t_x st_x qn_ei ft_x",
+                "t_x cr_sz d_x ps_a",
+                "fr_ei t_x x_x hc_x qd_x n_mn i_ei pl_sz"
+              ]
+            },
+            "f88v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "x_x cl_sz ps_sz rs_sz ps_a st_x s_ei",
+                "st_x n_mn cs_a x_x l_ou",
+                "pr_lr s_ei nn_mn pr_lr",
+                "qn_ei s_ei vr_ou sn_sz"
+              ]
+            }
+          },
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "french_menagier",
+          "rank_tier1": 2,
+          "train_gain": 0.19168,
+          "fwd_oos_gain": 0.00518,
+          "rev_oos_gain": 0.007,
+          "delta_fwd_rev": -0.00182,
+          "key_lift_obs": 0.0794,
+          "key_lift_null": 0.005,
+          "key_lift_z": 3.89,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.1689,
+          "snippets": [
+            "s_a gr_x j_ei n_ei m_ei",
+            "mr_ei t_x pr_lr c_ei",
+            "l_a pr_ei",
+            "l_lr n_mn"
+          ],
+          "target_folios": {
+            "f1v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "s_a gr_x j_ei n_ei m_ei",
+                "mr_ei t_x pr_lr c_ei",
+                "l_a pr_ei",
+                "l_lr n_mn"
+              ]
+            },
+            "f3v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "ps_sz t_x q_ou",
+                "cl_ei q_ei ft_x t_x n_mn",
+                "ls_sz pr_sz d_ei s_a",
+                "qn_x a_a cl_ei q_ei l_ei vs_ei pr_lr cm_ei"
+              ]
+            },
+            "f88v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "q_ou ll_ei n_mn t_x l_ei ds_x q_ou",
+                "pr_lr l_a gr_x cl_ei mr_sz",
+                "l_a pr_ei d_ei vs_ei",
+                "vt_x t_x ll_ei l_ei"
+              ]
+            }
+          },
+          "planted_syl_acc": null
+        }
+      ]
+    },
+    "ZL_CurrierB": {
+      "Mode_S64_Syllable3g": [
+        {
+          "lang": "italian_herbal_crescenzi",
+          "rank_tier1": 1,
+          "train_gain": 0.18992,
+          "fwd_oos_gain": 0.03547,
+          "rev_oos_gain": 0.02139,
+          "delta_fwd_rev": 0.01408,
+          "key_lift_obs": 0.1252,
+          "key_lift_null": 0.0081,
+          "key_lift_z": 6.33,
+          "lex_ge4_pct": 50.03,
+          "char3_xent_bits": 3.6921,
+          "snippets": [
+            "za na men to e [della] sua",
+            "sua de co e la sua de co",
+            "za men to [della] [mala] sua a",
+            "la se na men to da e sec"
+          ],
+          "target_folios": {
+            "f103v": {
+              "ge4_pct": 56.1,
+              "lines": [
+                "e [contro] [allato] si ta",
+                "te [nelle] [contro] [alla] [secca] nel",
+                "mi da nel se [contro] [alla] sua de co e",
+                "e il [seme] e la sua"
+              ]
+            }
+          },
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "arabic_ibn_baytar_herbal",
+          "rank_tier1": 2,
+          "train_gain": 0.21022,
+          "fwd_oos_gain": 0.02837,
+          "rev_oos_gain": 0.02834,
+          "delta_fwd_rev": 3e-05,
+          "key_lift_obs": 0.1119,
+          "key_lift_null": 0.0068,
+          "key_lift_z": 3.78,
+          "lex_ge4_pct": 54.22,
+          "char3_xent_bits": 4.0789,
+          "snippets": [
+            "ع اس ير [ابرا] من [الاس]",
+            "تي ن [التي] [يقال] له او",
+            "ع ال به ر وا لا مع ال يق",
+            "[الماء] وي ة ال با لي"
+          ],
+          "target_folios": {
+            "f103v": {
+              "ge4_pct": 54.55,
+              "lines": [
+                "باء [واذا] ار ة في ال",
+                "ا في ال مع [الادوية] هو نب",
+                "[الاورام] وي [نبات] له [اسهال] ال",
+                "ة من [الماء] [واذا]"
+              ]
+            }
+          },
+          "planted_syl_acc": null
+        }
+      ],
+      "Mode_W64_AbbrevWord3g": [
+        {
+          "lang": "catalan_tirant",
+          "rank_tier1": 1,
+          "train_gain": 0.15558,
+          "fwd_oos_gain": 0.03575,
+          "rev_oos_gain": 0.03403,
+          "delta_fwd_rev": 0.00172,
+          "key_lift_obs": 0.128,
+          "key_lift_null": 0.0065,
+          "key_lift_z": 4.67,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.1327,
+          "snippets": [
+            "d_ei ls_sz dn_sz e_ei dn_sz d_ei l_a cm_a",
+            "vs_a sn_a vs_a m_ei e_ei tt_x l_ou q_ei",
+            "d_ei ls_sz pr_sz d_ei l_a cl_lr d_ei l_a n_ou",
+            "l_a pr_a pr_x l_ou r_ei e_ei tt_sz b_x"
+          ],
+          "target_folios": {
+            "f103v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "l_ou pr_x d_ei l_a m_a e_ei ms_sz pr_lr",
+                "r_ei f_ou pr_ei a_a l_a cm_a d_ei tr_a e_ei n_ou",
+                "mr_x l_ou ms_sz n_mn l_ou mn_mn sn_lr m_ei n_mn l_a m_a e_ei",
+                "e_ei d_ei l_a m_a e_ei n_mn l_a"
+              ]
+            }
+          },
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "armenian_heratsi_fevers",
+          "rank_tier1": 2,
+          "train_gain": 0.19662,
+          "fwd_oos_gain": 0.04375,
+          "rev_oos_gain": 0.03121,
+          "delta_fwd_rev": 0.01254,
+          "key_lift_obs": 0.1725,
+          "key_lift_null": 0.0057,
+          "key_lift_z": 4.87,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.0394,
+          "snippets": [
+            "ձթ_x ւ_x ի_ei տք_x ժմ_mn ր_lr ստ_mn զր_x",
+            "յս_sz է_ei ր_lr ի_ei զր_x ր_lr ի_ei յր_lr",
+            "ձթ_x ւ_x ւր_lr նշ_mn յս_sz ջր_sz ր_lr պտ_mn ի_ei",
+            "է_ei գտ_lr է_ei պ_a թ_ei հւ_mn ւ_x ստ_x"
+          ],
+          "target_folios": {
+            "f103v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "ւ_x յլ_lr պտ_x է_ei ր_lr ի_ei յն_mn ւ_x",
+                "թ_ei ւր_lr ստ_mn յն_mn է_ei ր_lr հւ_mn ի_ei վր_x հւ_mn",
+                "ր_lr ի_ei յր_lr լն_ei ւ_x մր_mn վս_mn րք_x պտ_x է_ei ր_lr ի_ei",
+                "ի_ei յր_mn ւ_x րկ_x պտ_mn յն_mn է_ei"
+              ]
+            }
+          },
+          "planted_syl_acc": null
+        }
+      ]
+    },
+    "IT_CurrierA": {
+      "Mode_S64_Syllable3g": [
+        {
+          "lang": "lombard_bonvesin",
+          "rank_tier1": 1,
+          "train_gain": 0.26623,
+          "fwd_oos_gain": -0.01044,
+          "rev_oos_gain": -0.0179,
+          "delta_fwd_rev": 0.00745,
+          "key_lift_obs": 0.1133,
+          "key_lift_null": 0.0105,
+          "key_lift_z": 5.29,
+          "lex_ge4_pct": 30.6,
+          "char3_xent_bits": 4.2928,
+          "snippets": [
+            "me fa",
+            "zo ke l",
+            "lo di",
+            "la ver me ri"
+          ],
+          "target_folios": {
+            "f1v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "me fa",
+                "zo ke l",
+                "lo di",
+                "la ver me ri"
+              ]
+            },
+            "f3v": {
+              "ge4_pct": 20.51,
+              "lines": [
+                "in con ti",
+                "ho in tu ra el",
+                "e la [rosa] zo",
+                "[alta] no i ni mi si"
+              ]
+            },
+            "f88v": {
+              "ge4_pct": 21.74,
+              "lines": [
+                "[faza] per le ta de ke",
+                "a re de ti ma",
+                "per lo [contra]",
+                "pec ta se tu no"
+              ]
+            }
+          },
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "latin_platearius",
+          "rank_tier1": 2,
+          "train_gain": 0.32695,
+          "fwd_oos_gain": -0.02662,
+          "rev_oos_gain": -0.03776,
+          "delta_fwd_rev": 0.01114,
+          "key_lift_obs": 0.0463,
+          "key_lift_null": 0.0021,
+          "key_lift_z": 3.42,
+          "lex_ge4_pct": 48.22,
+          "char3_xent_bits": 3.6872,
+          "snippets": [
+            "ra li",
+            "bus e ma",
+            "[vero]",
+            "ne sa li to"
+          ],
+          "target_folios": {
+            "f1v": {
+              "ge4_pct": 18.18,
+              "lines": [
+                "ra li",
+                "bus e ma",
+                "[vero]",
+                "ne sa li to"
+              ]
+            },
+            "f3v": {
+              "ge4_pct": 36.96,
+              "lines": [
+                "me [dici]",
+                "[posito] con ti",
+                "tis [melonis] cu",
+                "li tum con ti ne ri bus"
+              ]
+            },
+            "f88v": {
+              "ge4_pct": 51.16,
+              "lines": [
+                "[doque] rum [opilacio]",
+                "li do [aceto]",
+                "rum et a ro",
+                "te et [sene] et"
+              ]
+            }
+          },
+          "planted_syl_acc": null
+        }
+      ],
+      "Mode_W64_AbbrevWord3g": [
+        {
+          "lang": "catalan_tirant",
+          "rank_tier1": 1,
+          "train_gain": 0.27216,
+          "fwd_oos_gain": 0.00421,
+          "rev_oos_gain": -0.0126,
+          "delta_fwd_rev": 0.01681,
+          "key_lift_obs": 0.0911,
+          "key_lift_null": 0.0065,
+          "key_lift_z": 3.79,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.1648,
+          "snippets": [
+            "pr_lr c_ou",
+            "n_mn l_ou mn_mn",
+            "q_ei s_sz",
+            "q_ei l_a pr_sz dl_sz"
+          ],
+          "target_folios": {
+            "f1v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "pr_lr c_ou",
+                "n_mn l_ou mn_mn",
+                "q_ei s_sz",
+                "q_ei l_a pr_sz dl_sz"
+              ]
+            },
+            "f3v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "pr_a e_ei n_mn",
+                "ls_sz ms_sz rm_sz e_ei pr_lr",
+                "ls_sz pr_sz d_ei ls_sz rm_sz",
+                "vs_a d_ei ql_lr f_ou pr_ei a_a cl_lr"
+              ]
+            },
+            "f88v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "n_mn l_a h_a sn_a vs_a m_ei q_ei",
+                "l_ou r_ei q_ei ql_lr vs_a",
+                "ls_sz dn_sz e_ei dn_sz",
+                "l_lr cl_lr e_ei n_ou ds_sz"
+              ]
+            }
+          },
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "lombard_bonvesin",
+          "rank_tier1": 2,
+          "train_gain": 0.24444,
+          "fwd_oos_gain": -0.00997,
+          "rev_oos_gain": -0.01239,
+          "delta_fwd_rev": 0.00242,
+          "key_lift_obs": 0.1015,
+          "key_lift_null": 0.0055,
+          "key_lift_z": 4.45,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.0301,
+          "snippets": [
+            "h_a d_ou",
+            "s_sz l_lr vl_lr",
+            "e_ei l_ou",
+            "n_ou pc_lr m_a e_ou"
+          ],
+          "target_folios": {
+            "f1v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "h_a d_ou",
+                "s_sz l_lr vl_lr",
+                "e_ei l_ou",
+                "n_ou pc_lr m_a e_ou"
+              ]
+            },
+            "f3v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "bn_mn f_ei ds_ou",
+                "fr_a d_x e_ei l_ei t_ei",
+                "dl_lr mn_ou d_a l_a tr_a",
+                "z_ou k_x e_ou st_a k_x l_lr n_ou"
+              ]
+            },
+            "f88v": {
+              "ge4_pct": 0.0,
+              "lines": [
+                "v_a v_a pl_ou t_x p_ou t_x a_a",
+                "m_a e_ou k_ei s_a k_ei",
+                "f_ei f_ei pr_lr l_ou",
+                "k_x l_lr l_a vr_ei e_ei"
+              ]
+            }
+          },
+          "planted_syl_acc": null
+        }
+      ]
+    },
+    "IT_CurrierB": {
+      "Mode_S64_Syllable3g": [
+        {
+          "lang": "french_menagier",
+          "rank_tier1": 1,
+          "train_gain": 0.15664,
+          "fwd_oos_gain": 0.03342,
+          "rev_oos_gain": 0.01679,
+          "delta_fwd_rev": 0.01663,
+          "key_lift_obs": 0.041,
+          "key_lift_null": 0.008,
+          "key_lift_z": 1.61,
+          "lex_ge4_pct": 47.51,
+          "char3_xent_bits": 3.904,
+          "snippets": [
+            "en une [autre]",
+            "[mesmes] que par l [espace]",
+            "[quelle] luy dit la [mere]",
+            "que les pa ce qu il"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "arabic_avicenna_qanun",
+          "rank_tier1": 2,
+          "train_gain": 0.188,
+          "fwd_oos_gain": 0.0286,
+          "rev_oos_gain": 0.02701,
+          "delta_fwd_rev": 0.00159,
+          "key_lift_obs": 0.2,
+          "key_lift_null": -0.0002,
+          "key_lift_z": 7.57,
+          "lex_ge4_pct": 50.18,
+          "char3_xent_bits": 4.1387,
+          "snippets": [
+            "[الاسباب] ال",
+            "[والا] ول [القوة] [التي]",
+            "ر [العضل] [الاسباب]",
+            "[لانها] يع ي ال"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        }
+      ],
+      "Mode_W64_AbbrevWord3g": [
+        {
+          "lang": "catalan_tirant",
+          "rank_tier1": 1,
+          "train_gain": 0.16323,
+          "fwd_oos_gain": 0.0408,
+          "rev_oos_gain": 0.03296,
+          "delta_fwd_rev": 0.00783,
+          "key_lift_obs": 0.0991,
+          "key_lift_null": 0.0088,
+          "key_lift_z": 3.33,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.1717,
+          "snippets": [
+            "e_ei d_ei ml_sz lt_sz cl_sz",
+            "m_a l_a cm_a pr_lr c_ou cm_mn l_ou r_ei",
+            "pr_sz d_ei l_a m_a e_ei tt_sz ls_sz lt_sz",
+            "d_ei tt_x l_ou q_ei ll_lr l_ei"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "latin_herbal_egerton747",
+          "rank_tier1": 2,
+          "train_gain": 0.17275,
+          "fwd_oos_gain": 0.03309,
+          "rev_oos_gain": 0.04181,
+          "delta_fwd_rev": -0.00872,
+          "key_lift_obs": 0.1099,
+          "key_lift_null": 0.0053,
+          "key_lift_z": 3.54,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.2684,
+          "snippets": [
+            "n_mn q_a l_ei vr_mn hb_x",
+            "dm_mn st_x cl_mn st_x t_x sc_mn n_mn sc_ou",
+            "gr_ou st_x tm_mn hr_a cm_mn vn_ou pr_lr nn_mn",
+            "sc_ou gr_ou st_x t_x sc_mn n_mn"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        }
+      ]
+    },
+    "TSV_Unglued_B": {
+      "Mode_S64_Syllable3g": [
+        {
+          "lang": "castilian_lapidario_astro",
+          "rank_tier1": 1,
+          "train_gain": 0.24371,
+          "fwd_oos_gain": 0.09852,
+          "rev_oos_gain": 0.07633,
+          "delta_fwd_rev": 0.02219,
+          "key_lift_obs": 0.2291,
+          "key_lift_null": 0.0131,
+          "key_lift_z": 7.76,
+          "lex_ge4_pct": 65.33,
+          "char3_xent_bits": 3.8835,
+          "snippets": [
+            "[dela] [piedra] mas [pero] la [uertud] et [quan]",
+            "de su [natura] [esta] [piedra] que [esta]",
+            "las [otras] [piedras] [dela] [piedra] que [esta]",
+            "[piedra] que es en me ra [dela] [piedra]"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "enhg_hortus_sanitatis",
+          "rank_tier1": 2,
+          "train_gain": 0.24992,
+          "fwd_oos_gain": 0.09631,
+          "rev_oos_gain": 0.10829,
+          "delta_fwd_rev": -0.01198,
+          "key_lift_obs": 0.0984,
+          "key_lift_null": 0.0063,
+          "key_lift_z": 4.26,
+          "lex_ge4_pct": 39.67,
+          "char3_xent_bits": 4.0045,
+          "snippets": [
+            "ti ne a ra der [meiſter] daz der [meiſter] von",
+            "ne der [ſamelen] die [meiſter] [ſame] [lenden]",
+            "an dem an dem er [haben] [alle] die [meiſter]",
+            "dem [ander] [meiſter] daz diß ſy eyn an dem"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        }
+      ],
+      "Mode_W64_AbbrevWord3g": [
+        {
+          "lang": "enhg_iatromath_hausbuch",
+          "rank_tier1": 1,
+          "train_gain": 0.16616,
+          "fwd_oos_gain": 0.09903,
+          "rev_oos_gain": 0.06969,
+          "delta_fwd_rev": 0.02934,
+          "key_lift_obs": 0.0394,
+          "key_lift_null": 0.0097,
+          "key_lift_z": 0.97,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.0982,
+          "snippets": [
+            "g_ou t_x n_mn z_ei vl_lr bl_ou t_x n_mn z_ei wr_mn vn_x ch_x",
+            "t_x n_mn z_ei vl_lr bl_ou t_x s_ou ſl_lr mn_mn lſ_mn fr_lr ds_sz",
+            "ſt_x z_ou vl_lr vn_x ſn_x dr_ei t_x tg_x nc_x vn_x ſn_x ch_x",
+            "n_mn dn_mn ſl_lr mn_mn lſ_mn fr_lr ds_sz dr_lr mn_mn mt_x jn_mn"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "enhg_hortus_sanitatis",
+          "rank_tier1": 2,
+          "train_gain": 0.20892,
+          "fwd_oos_gain": 0.07724,
+          "rev_oos_gain": 0.07486,
+          "delta_fwd_rev": 0.00238,
+          "key_lift_obs": 0.177,
+          "key_lift_null": 0.0172,
+          "key_lift_z": 5.91,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.0422,
+          "snippets": [
+            "dm_mn cp_lr ſc_x dr_lr ſt_x fſ_x g_ou t_x dn_mn d_ei d_ou fſ_x",
+            "dß_x kr_x ſt_x g_ou mſ_lr ſp_mn dz_sz dß_x g_ou t_x dr_lr mſ_lr",
+            "ſp_mn dz_sz dß_x ſ_ei n_mn dm_mn b_ou ch_x n_mn d_ei b_ou ch_x",
+            "vn_x ſp_x dz_sz dß_x kr_x dr_lr mſ_lr ſc_x ſp_x dz_sz dß_x"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        }
+      ]
+    },
+    "NEG_CTRL_MARKOV_CORE": {
+      "Mode_S64_Syllable3g": [
+        {
+          "lang": "occitan_thesaur_pauvres",
+          "rank_tier1": 1,
+          "train_gain": 0.37059,
+          "fwd_oos_gain": 0.12076,
+          "rev_oos_gain": 0.10419,
+          "delta_fwd_rev": 0.01656,
+          "key_lift_obs": 0.0904,
+          "key_lift_null": 0.0069,
+          "key_lift_z": 4.16,
+          "lex_ge4_pct": 44.68,
+          "char3_xent_bits": 3.7358,
+          "snippets": [
+            "men tas [causas] [caudas] sus lo",
+            "[aquela] fa ve ra de co",
+            "[sera] [dolor] d a [picadas]",
+            "a la con tas [ambe] [causas]"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "enhg_iatromath_hausbuch",
+          "rank_tier1": 2,
+          "train_gain": 0.33713,
+          "fwd_oos_gain": 0.11316,
+          "rev_oos_gain": 0.11325,
+          "delta_fwd_rev": -9e-05,
+          "key_lift_obs": 0.1334,
+          "key_lift_null": 0.0058,
+          "key_lift_z": 5.27,
+          "lex_ge4_pct": 32.69,
+          "char3_xent_bits": 4.0629,
+          "snippets": [
+            "der von [erden] vnd fur die na",
+            "[aber] das mit [alſo] das man",
+            "dˢ men zu dem men te vnd in dem",
+            "das dˢ da [gelichen] die ſol"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        }
+      ],
+      "Mode_W64_AbbrevWord3g": [
+        {
+          "lang": "occitan_thesaur_pauvres",
+          "rank_tier1": 1,
+          "train_gain": 0.30521,
+          "fwd_oos_gain": 0.10736,
+          "rev_oos_gain": 0.10372,
+          "delta_fwd_rev": 0.00364,
+          "key_lift_obs": 0.1988,
+          "key_lift_null": 0.0013,
+          "key_lift_z": 9.21,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 5.8854,
+          "snippets": [
+            "ls_sz cs_sz ql_sz q_ei y_ei vl_lr tm_mn ls_sz",
+            "d_ei fn_a d_ei l_a sn_a l_a dl_lr ds_sz",
+            "s_a pz_x ss_sz l_ou ds_sz mb_ei vn_mn f_a l_ou",
+            "q_ei s_a ct_x tt_x dt_x pl_a d_ei l_a"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "northit_bologna_ricettario",
+          "rank_tier1": 2,
+          "train_gain": 0.31952,
+          "fwd_oos_gain": 0.11343,
+          "rev_oos_gain": 0.11443,
+          "delta_fwd_rev": -0.001,
+          "key_lift_obs": 0.0918,
+          "key_lift_null": 0.0022,
+          "key_lift_z": 3.67,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.1746,
+          "snippets": [
+            "rd_ei d_ei cl_a mt_ei n_mn n_mn l_a dt_a",
+            "bl_ei tn_ou d_ei p_ei cn_mn dt_a cm_ei sp_a",
+            "t_x f_a bl_ei cn_mn cq_a rs_a t_x f_a bl_ei",
+            "l_ou cm_ei s_ei l_ei cp_ei t_x cs_ei l_a"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        }
+      ]
+    },
+    "NEG_CTRL_G7_NULL": {
+      "Mode_S64_Syllable3g": [
+        {
+          "lang": "latin_platearius",
+          "rank_tier1": 1,
+          "train_gain": 0.12804,
+          "fwd_oos_gain": -0.00144,
+          "rev_oos_gain": -0.00451,
+          "delta_fwd_rev": 0.00307,
+          "key_lift_obs": 0.0437,
+          "key_lift_null": 0.0022,
+          "key_lift_z": 3.52,
+          "lex_ge4_pct": 58.81,
+          "char3_xent_bits": 3.7389,
+          "snippets": [
+            "si [vero] ex me [dicitur] ex",
+            "per [ponatur] in [oculorum] e",
+            "ex [calore] in",
+            "[rosata] me [dicitur] ex co"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "arabic_avicenna_qanun",
+          "rank_tier1": 2,
+          "train_gain": 0.14527,
+          "fwd_oos_gain": -0.00256,
+          "rev_oos_gain": -0.00807,
+          "delta_fwd_rev": 0.00551,
+          "key_lift_obs": 0.0993,
+          "key_lift_null": 0.0045,
+          "key_lift_z": 4.69,
+          "lex_ge4_pct": 58.8,
+          "char3_xent_bits": 4.1764,
+          "snippets": [
+            "[التي] كا لم س [واما] [منال]",
+            "في [العضل] [الراس] الى [الان]",
+            "[القوة] [التي]",
+            "[واما] [العضل] [الاركان]"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        }
+      ],
+      "Mode_W64_AbbrevWord3g": [
+        {
+          "lang": "catalan_tirant",
+          "rank_tier1": 1,
+          "train_gain": 0.13309,
+          "fwd_oos_gain": 0.00247,
+          "rev_oos_gain": 0.00389,
+          "delta_fwd_rev": -0.00142,
+          "key_lift_obs": 0.076,
+          "key_lift_null": 0.0072,
+          "key_lift_z": 3.34,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.1638,
+          "snippets": [
+            "ls_sz lt_sz cl_sz e_ei dn_sz d_ei l_a m_a e_ei",
+            "l_ou r_ei e_ei ls_sz lt_sz b_x tt_x sn_mn d_ei l_a",
+            "e_ei tt_sz ls_sz lt_sz rm_sz",
+            "q_ei pr_lr vs_a sn_a q_ei ls_sz dn_sz e_ei dn_sz"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        },
+        {
+          "lang": "latin_trotula",
+          "rank_tier1": 2,
+          "train_gain": 0.10028,
+          "fwd_oos_gain": 0.0054,
+          "rev_oos_gain": 0.00634,
+          "delta_fwd_rev": -0.00093,
+          "key_lift_obs": 0.0516,
+          "key_lift_null": 0.0015,
+          "key_lift_z": 2.04,
+          "lex_ge4_pct": 0.0,
+          "char3_xent_bits": 6.1045,
+          "snippets": [
+            "t_x sc_x mn_a hc_x md_ou cc_ei pl_mn t_x cm_mn",
+            "pl_mn t_x cm_mn q_a cl_a t_x mn_ei sd_x tm_mn cr_a",
+            "t_x l_ei cc_ei n_mn n_ou",
+            "t_x s_ei r_ou ml_sz t_x q_a n_mn q_a t_x"
+          ],
+          "target_folios": {},
+          "planted_syl_acc": null
+        }
+      ]
+    }
+  }
+}

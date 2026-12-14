@@ -1,8 +1,8 @@
-# Synthèse de l'Enquête Voynich (`exp01`–`exp10`, Double Transcription `ZL` & `IT`)
+# Synthèse de l'Enquête Voynich (`exp01`–`exp14`, Double Transcription `ZL` & `IT`)
 
-Ce document rassemble l'ensemble des faits vérifiés, des hypothèses réfutées et des découvertes obtenues sur **Beinecke MS 408** à travers les deux transcriptions indépendantes (`ZL3b-n.txt` : `227` folios, `34 855` mots propres de paragraphes, `299` étiquettes Zodiac `$I=Z` ; `IT2a-n.txt` : `225` folios, `34 409` mots propres, `299` étiquettes `$I=Z`), la couche normalisée `tokens.tsv` (`34 390` lignes), `12` corpus témoins historiques et **`40` traités historiques ciblés** (médecine, herbiers, astronomie, vernaculaires XVe s.).
+Ce document rassemble l'ensemble des faits vérifiés, des hypothèses réfutées et des découvertes obtenues sur **Beinecke MS 408** à travers les deux transcriptions indépendantes (`ZL3b-n.txt` : `227` folios, `34 855` mots propres de paragraphes, `299` étiquettes Zodiac `$I=Z` ; `IT2a-n.txt` : `225` folios, `34 409` mots propres, `299` étiquettes `$I=Z`), la couche normalisée `tokens.tsv` (`34 390` lignes), `12` corpus témoins historiques, **`40` traités historiques ciblés** (`data/period/`) et **`12` corpus magiques / *verba ignota*** (`data/controls/magic/`).
 
-**Verdict global à l'issue de la campagne `/goal déchiffre Voynich` (`exp01`–`exp10`) :** **aucun texte en clair n'est déchiffré ni validé.** Toutes les pistes cryptographiques, abréviatives et iconographiques testables au niveau du mot/syllabe/racine sur `34 855` mots ont été soit réfutées face aux témoins négatifs stricts (`NEG_CTRL_G7_NULL` et `NEG_CTRL_MARKOV_CORE`), soit bornées sous le seuil d'identifiabilité de Shannon (`exp10`).
+**Verdict global à l'issue des vagues `exp01`–`exp14` (avec solveur GPU 3-gramme PT-MCMC + Sinkhorn-EM) :** **aucun texte en clair n'est déchiffré ni validé.** Toutes les pistes cryptographiques, abréviatives, stéganographiques (`S1`–`S8`), formulaires (`$I=S`), iconographiques (`exp09`) et marginales (`f116v`, `f66r`, `f17r`) ont échoué face aux témoins négatifs stricts (`NEG_CTRL_G7_NULL` et `NEG_CTRL_MARKOV_CORE`), alors même que les témoins positifs plantés (`POS_G7_H3`, `POS_CTRL_STEGO`) percent nettement au-dessus des nuls. En revanche, l'alignement cyclique entre la colonne verticale `f66r.16..49` et l'anneau à 4 répétitions `f57v.3_+Cc` est confirmé statistiquement (`z = +3,12`, `p = 0,007`).
 
 ---
 
@@ -89,6 +89,43 @@ Ce document rassemble l'ensemble des faits vérifiés, des hypothèses réfutée
 
 ---
 
-## 7. Conclusion finale sur l'énigme Voynich
-1. **Un mécanisme structurel unifié (`G7` : syllabes homophoniques à choix collant + coutures scribales d'ordre 1 et bords adaptés à la mise en page)** bat tous les générateurs purement aléatoires (`G1`, `G2`, `G5`, `G7_NullScribe`) et écrase le chiffre `Naibbe` (`0/17` plage en B contre `7/17` plage / `13/17` tol20 pour `G7b`).
-2. **Pourquoi il reste non déchiffré à ce jour :** l'ensemble des tests sans biais d'apophénie (`exp05`, `exp08`, `exp08b`, `exp09`, `exp09b`, `exp10`) démontre qu'avec `~34 855` mots, si le manuscrit chiffre réellement une prose médicale ou astronomique XVe s. via `>= 8–16` racines homophoniques contextuelles ou un mélange de nuls/contractions hors-grammaire (`exp10`), **l'entropie résiduelle par symbole franchit la distance d'unicité de Shannon pour une attaque statistique aveugle sans crib bilingue physique.** Seule une ancre externe non ambiguë (nouveau folio/glossaire parallèle d'époque, transcription multispectrale de `f116v`, ou modèle morpho-lexical exact de la déformation intra-ligne `k/t` + `edit<=2`) pourra lever cette barrière informationnelle.
+## 7. Vagues 8–11 : Solveur GPU 3-gramme PT-MCMC/Sinkhorn-EM, Stéganographie, Marginalia & Tables Physiques (`exp11`–`exp14`)
+
+### A. Crible GPU 3-gramme `25` Langues × `2` Granularités × `10` Flux (`exp11`, RTX 5070 Ti)
+Pour éliminer l'effondrement sur un seul état (`"et et et"`) de `exp10`, `src/voynich_gpu_solver.py` combine un **MCMC discret tempéré en parallèle sur CUDA** (`128` chaînes × `1 800` pas, échanges de clusters et de voisins de rang sur l'objectif 3-gramme + 2-gramme exact) et un **Sinkhorn-EM à 2 étages** (1er -> 2nd ordre `j`-vectorisé, vérifié à `96,9 %` de précision syllabique sur `H=4`, `lat_gain = +1,1221` vs `ar_gain = +0,3859` bits/tok).
+
+| Flux (train pair -> eval impair) | Meilleure langue (`Mode_S64`) | `fwd_oos_gain` (bit) | `rev_oos_gain` | `key_lift_z` | `lex_ge4_pct` (DP) | `Mode_W64` (top Tier 1 / Tier 2) |
+|---|---|---|---|---|---|---|
+| **`POS_G7_H3_NORTHIT_k64`** | `enhg_hortus_sanitatis` | **`+0,2782`** | `+0,2635` | `+8,03` | `39,66 %` | `+0,2250` |
+| **`POS_G7_H3_LATIN_k64`** | `occitan_thesaur_pauvres` | **`+0,1544`** | `+0,1554` | `+4,41` | `36,64 %` | `+0,1369` |
+| **`POS_G7_RAW_LATIN_k128`** | `castilian_macer_herbal` | **`+0,1542`** | `+0,1470` | `+5,50` | `56,24 %` | `+0,1416` |
+| **`NEG_CTRL_MARKOV_CORE` (zéro texte)** | `occitan_thesaur_pauvres` | **`+0,1208`** | `+0,1042` | `+4,16` | `44,68 %` | `+0,1074` (`occitan`) / `+0,1134` (`northit`) |
+| **`NEG_CTRL_G7_NULL` (zéro texte)** | `latin_platearius` | `-0,0014` | `-0,0045` | `+3,52` | **`58,81 %`** | `+0,0025` (`catalan`) |
+| `ZL_CurrierA` | `lombard_bonvesin` | `-0,0095` | `-0,0242` | `+6,40` | `27,88 %` | `+0,0125` (`latin_platearius`) |
+| `IT_CurrierA` | `lombard_bonvesin` | `-0,0104` | `-0,0179` | `+5,29` | `30,60 %` | `+0,0042` (`catalan`) |
+| `ZL_CurrierB` | `italian_herbal_crescenzi` | `+0,0355` | `+0,0214` | `+6,33` | `50,03 %` | `+0,0358` (`catalan`) |
+| `IT_CurrierB` | `french_menagier` | `+0,0334` | `+0,0168` | `+1,61` | `47,51 %` | `+0,0408` (`catalan`) |
+| `TSV_Unglued_B` (`pieces_stem`) | `castilian_lapidario_astro` | `+0,0985` | `+0,0763` | `+7,76` | `65,33 %` | `+0,0990` (`enhg_hausbuch`) |
+
+- **Preuve critique contre l'apophénie :** sous contrainte marginale Sinkhorn, `NEG_CTRL_G7_NULL` génère **`58,81 %` de faux mots latins >= 4 lettres** (`per [ponatur] in [oculorum]`), dépassant le vrai Voynich (`27,9–50,0 %`). Aucun flux Voynich réel (`ZL`, `IT`, `TSV_Unglued_B`) ne dépasse `NEG_CTRL_MARKOV_CORE (+0,1208 bit)`, et `ZL_B` vs `IT_B` choisissent des langues incompatibles (`italian_herbal` vs `french_menagier`).
+
+### B. Recettes Étoilées (`$I=S`) & 8 Flux Stéganographiques Trithemius (`exp12`)
+- **12A (`$I=S`, `154` recettes paires / `138` impaires)** : aucune formule d'ouverture fixe (`slot0_raw_H = 7,127` bits en `ZL_Even`, `top5` = `pair (3), tchedy (3), pchedal (2)...`). Sous ancres positionnelles top-4 début/fin, `POS_CTRL_RECIPE_G7_H3` atteint `+0,2265` bit (non-ancré) et `NEG_CTRL_RECIPE_MARKOV` `+0,1350`, alors que `ZL_StarredRecipes` (`-0,0031`, ancré `-0,1011`) et `IT_StarredRecipes` (`-0,0097`, ancré `-0,1343`) restent nuls.
+- **12B (`8` sous-flux `S1..S8` sur `12` langues)** : `POS_CTRL_STEGO_S2` (**`+0,1216`** vs `NEG_G7_NULL = +0,0004`) et `POS_CTRL_STEGO_S3` (**`+0,1308`** vs `+0,0014`) percent massivement, mais les `8` sous-flux réels — y compris l'hypothèse inverse `S8_PrefixPlusEndingPair` (`ZL_B = +0,0622`, `IT_B = +0,0635` vs `NEG_G7_NULL = +0,0429`, `delta ≈ 0`) — restent au niveau du nul.
+
+### C. Marginalia (`f116v`, `f66r`, `f57v`, `f17r`) (`exp13`)
+- **13A (`f116v` paléographie `multo<d>`, `porta<d>`, `oladab<yd>`)** : appliquée à `$I=S`, la translittération directe ne produit que `0,000 %–0,056 %` de lexique >= 4 lettres (`latin_herbal/platearius`, `enhg_krauterbuch`), sous `NEG_G7_NULL` (`0,092 %–0,110 %`), avec une entropie 4-gramme (`5,41–5,69` bits) et un score GPU (`0,487–0,648`) indiscernables du nul (`5,39–5,70`, `0,516–0,624`).
+- **13B (`oror.sheey` comme glose bilingue de `valsch vbren...` / `multos portas maria`)** : aucune propagation par ancre dure (`engh` : `z = +0,40` `ZL` / `+0,32` `IT` ; `latin_platearius` `por+tas` : `z = +0,60` `ZL`, `p = 0,225` / `+2,68` `IT`, `oos = -0,0024` vs `-0,0122` non-ancré, toujours `< 0`).
+- **13C (`f66r` ↔ `f57v` & `f17r`)** : la colonne de `34` signes `<f66r.16..49,+L0>` s'aligne significativement par LCS cyclique avec l'anneau à `4` répétitions `<f57v.3,+Cc>` (**`obs_LCS = 18` vs `14,84` sous `1 000` mélanges, `z = +3,12`, `p = 0,007`**, `11` signes rares partagés dont `@172`, `x`, `p`, `c`, `d`, `f`, `l`, `o`, `r`, `t`, `y`). Le bloc `f66r.1..15` forme un paradigme morphologique structuré (`rary/dary/fary`, `sals/saly/salf`, `qor/qokal/qolsa`, dont `5/15` absents de Currier B), tandis que `f17r.13,@Lx` (`oteeeon`, `oiil`) n'apparaît pas sur `f17r`.
+
+### D. Clôture `G8` vs Tables Physiques sans Langage vs `12` Corpus *Verba Ignota* (`exp14`)
+- **`G8_StatefulCipher` (`Latin` / `NorthIt`)** : `10–11/17` (`A`) et `12/17` (`B`), distance standardisée à `VOYNICH_ZL_B` = **`1,220–1,324 σ`** (`VOYNICH_IT_B = 0,204 σ`).
+- **`G8_PhysicalTable_12x12` (grille `144` cases, fenêtre `5×5`, zéro langage)** : réfuté (`5/17` A, `6/17` B, **`3,859 σ`** ; sur-répétition `9,65×`, `adj_edit12 = +10,47 pp`).
+- **`G8_MultiScaleTable_NoLanguage` (grille `24×24 = 576` cases, zéro langage)** : `8/17` A et B (**`2,502 σ`**, comparable à `G8_NullScribe_iID` à `2,439 σ`), échoue sur la courbe en U (`13_hapax_mid_to_edge = 1,006 vs 0,497`), le creux `6..20x` (`0,298 vs 0,177`) et la pente Zipf (`-0,343 vs -0,729`).
+- **`12` corpus *verba ignota* / magiques** (*Ars Notoria*, *Liber Iuratus*, *Steganographia*, *Loagaeth*, *Lemegeton*, *PDM xiv*...) : tous très éloignés de `VOYNICH_ZL_B` (**`2,955–6,618 σ`** ; entropie conditionnelle caractère `2,434–3,521` bits contre `2,0065` bits dans Voynich B).
+
+---
+
+## 8. Conclusion finale sur l'énigme Voynich
+1. **Ce qui sépare le Voynich de tous les générateurs purement sans langage testés :** les tables physiques 2D sans langage (`12×12` et `24×24`, `2,50–3,86 σ`) comme les `12` corpus *verba ignota* historiques (`2,96–6,62 σ`) s'écartent nettement de la signature lexicale, entropique (`2,01` bits/car.) et scribale (`G7`/`G8`, `1,22–1,32 σ`, `14/17` union en `G7b`) du manuscrit.
+2. **Pourquoi aucun texte clair n'émerge malgré le solveur GPU 3-gramme, les recettes `$I=S`, les `8` flux Trithemius et les marginalia (`f116v`, `f66r`, `f17r`) :** soit le système chiffre un contenu réel au-delà de la frontière d'unicité de Shannon pour une attaque statistique à `~34 855` mots (homophonie contextuelle élevée >= `8–16` ou >= `25 %` de nuls/contractions non linéaires, avec des marginalia `f116v`/`f66r` indépendantes du corps principal malgré le lien structurel `f66r ↔ f57v`), soit la couche « cœur » résulte d'une grammaire constructive ou pseudo-linguistique sur-spécifique qu'aucune des `40` langues ni tables simples testées ne reproduit. Sans bilingue authentique supplémentaire (nouveau feuillet parallèle, lecture multispectrale complète de `f116v`), les attaques statistiques aveugles sur les transcriptions actuelles ont atteint leur plafond informationnel prouvé.

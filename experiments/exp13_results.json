@@ -1,0 +1,779 @@
+{
+  "meta": {
+    "elapsed_sec": 206.66
+  },
+  "part13a_f116v_paleo": {
+    "latin_platearius": {
+      "ZL_Starred": {
+        "direct_lex_ge4_pct": 0.0,
+        "char4_xent_bits": 5.655,
+        "gpu_char_oos_bits": 0.5214,
+        "gpu_char_delta_fwd_rev": 0.01879
+      },
+      "IT_Starred": {
+        "direct_lex_ge4_pct": 0.019,
+        "char4_xent_bits": 5.6415,
+        "gpu_char_oos_bits": 0.51849,
+        "gpu_char_delta_fwd_rev": -0.03741
+      },
+      "NEG_G7_NULL": {
+        "direct_lex_ge4_pct": 0.11,
+        "char4_xent_bits": 5.5965,
+        "gpu_char_oos_bits": 0.51567,
+        "gpu_char_delta_fwd_rev": -0.0035
+      }
+    },
+    "latin_herbal_egerton747": {
+      "ZL_Starred": {
+        "direct_lex_ge4_pct": 0.055,
+        "char4_xent_bits": 5.4238,
+        "gpu_char_oos_bits": 0.49991,
+        "gpu_char_delta_fwd_rev": -0.02411
+      },
+      "IT_Starred": {
+        "direct_lex_ge4_pct": 0.056,
+        "char4_xent_bits": 5.4103,
+        "gpu_char_oos_bits": 0.48668,
+        "gpu_char_delta_fwd_rev": -0.03595
+      },
+      "NEG_G7_NULL": {
+        "direct_lex_ge4_pct": 0.092,
+        "char4_xent_bits": 5.3942,
+        "gpu_char_oos_bits": 0.52654,
+        "gpu_char_delta_fwd_rev": 0.03868
+      }
+    },
+    "enhg_krauterbuch": {
+      "ZL_Starred": {
+        "direct_lex_ge4_pct": 0.0,
+        "char4_xent_bits": 5.6873,
+        "gpu_char_oos_bits": 0.64819,
+        "gpu_char_delta_fwd_rev": 0.04951
+      },
+      "IT_Starred": {
+        "direct_lex_ge4_pct": 0.0,
+        "char4_xent_bits": 5.6792,
+        "gpu_char_oos_bits": 0.64463,
+        "gpu_char_delta_fwd_rev": 0.04872
+      },
+      "NEG_G7_NULL": {
+        "direct_lex_ge4_pct": 0.0,
+        "char4_xent_bits": 5.6971,
+        "gpu_char_oos_bits": 0.62419,
+        "gpu_char_delta_fwd_rev": 0.03771
+      }
+    }
+  },
+  "part13b_f116v_gloss_anchors": {
+    "ZL_Starred": {
+      "oror_stem": "r|or",
+      "v_oror": 177,
+      "sheey_stem": "S|ey",
+      "v_sheey": 12,
+      "tests": {
+        "enhg_krauterbuch": {
+          "base_unanchored": -0.05156,
+          "candidates": [
+            {
+              "pair": "val+sch",
+              "u_ids": [
+                48,
+                1
+              ],
+              "oos_bits": -0.06536
+            },
+            {
+              "pair": "so+nim",
+              "u_ids": [
+                0,
+                22
+              ],
+              "oos_bits": -0.07342
+            },
+            {
+              "pair": "nim+gaf",
+              "u_ids": [
+                22,
+                1
+              ],
+              "oos_bits": -0.06964
+            },
+            {
+              "pair": "gaf+mich",
+              "u_ids": [
+                1,
+                9
+              ],
+              "oos_bits": -0.06963
+            }
+          ],
+          "best_gloss_oos": -0.06536,
+          "rand40_mean": -0.07092,
+          "rand40_sd": 0.01387,
+          "z_vs_rand40": 0.4,
+          "p_emp": 0.275
+        },
+        "latin_platearius": {
+          "base_unanchored": -0.0109,
+          "candidates": [
+            {
+              "pair": "mul+tos",
+              "u_ids": [
+                17,
+                2
+              ],
+              "oos_bits": -0.02137
+            },
+            {
+              "pair": "por+tas",
+              "u_ids": [
+                32,
+                2
+              ],
+              "oos_bits": -0.01889
+            },
+            {
+              "pair": "ma+ria",
+              "u_ids": [
+                17,
+                9
+              ],
+              "oos_bits": -0.02262
+            },
+            {
+              "pair": "mul+ta",
+              "u_ids": [
+                17,
+                3
+              ],
+              "oos_bits": -0.02346
+            }
+          ],
+          "best_gloss_oos": -0.01889,
+          "rand40_mean": -0.02564,
+          "rand40_sd": 0.01117,
+          "z_vs_rand40": 0.6,
+          "p_emp": 0.225
+        }
+      }
+    },
+    "IT_Starred": {
+      "oror_stem": "r|or",
+      "v_oror": 149,
+      "sheey_stem": "S|ey",
+      "v_sheey": 12,
+      "tests": {
+        "enhg_krauterbuch": {
+          "base_unanchored": -0.08919,
+          "candidates": [
+            {
+              "pair": "val+sch",
+              "u_ids": [
+                48,
+                1
+              ],
+              "oos_bits": -0.08871
+            },
+            {
+              "pair": "so+nim",
+              "u_ids": [
+                0,
+                22
+              ],
+              "oos_bits": -0.09713
+            },
+            {
+              "pair": "nim+gaf",
+              "u_ids": [
+                22,
+                1
+              ],
+              "oos_bits": -0.08714
+            },
+            {
+              "pair": "gaf+mich",
+              "u_ids": [
+                1,
+                9
+              ],
+              "oos_bits": -0.07563
+            }
+          ],
+          "best_gloss_oos": -0.07563,
+          "rand40_mean": -0.08063,
+          "rand40_sd": 0.01547,
+          "z_vs_rand40": 0.32,
+          "p_emp": 0.45
+        },
+        "latin_platearius": {
+          "base_unanchored": -0.01224,
+          "candidates": [
+            {
+              "pair": "mul+tos",
+              "u_ids": [
+                17,
+                2
+              ],
+              "oos_bits": -0.00501
+            },
+            {
+              "pair": "por+tas",
+              "u_ids": [
+                32,
+                2
+              ],
+              "oos_bits": -0.0024
+            },
+            {
+              "pair": "ma+ria",
+              "u_ids": [
+                17,
+                9
+              ],
+              "oos_bits": -0.0136
+            },
+            {
+              "pair": "mul+ta",
+              "u_ids": [
+                17,
+                3
+              ],
+              "oos_bits": -0.01744
+            }
+          ],
+          "best_gloss_oos": -0.0024,
+          "rand40_mean": -0.02913,
+          "rand40_sd": 0.00998,
+          "z_vs_rand40": 2.68,
+          "p_emp": 0.0
+        }
+      }
+    }
+  },
+  "part13c_f66r_f57v_f17r": {
+    "f66r_15_words": [
+      {
+        "word": "rary",
+        "parts": {
+          "prefix": "-",
+          "core": "rar",
+          "ending": "y",
+          "core_skel": "rar",
+          "end_skel": "y",
+          "full_skel": "rar|y",
+          "gallows": null,
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 2
+      },
+      {
+        "word": "rals",
+        "parts": {
+          "prefix": "-",
+          "core": "rals",
+          "ending": "-",
+          "core_skel": "rals",
+          "end_skel": "-",
+          "full_skel": "rals",
+          "gallows": null,
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 0
+      },
+      {
+        "word": "qor",
+        "parts": {
+          "prefix": "qo",
+          "core": "-",
+          "ending": "r",
+          "core_skel": "-",
+          "end_skel": "r",
+          "full_skel": "r",
+          "gallows": null,
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 13
+      },
+      {
+        "word": "dary",
+        "parts": {
+          "prefix": "d",
+          "core": "ar",
+          "ending": "y",
+          "core_skel": "ar",
+          "end_skel": "y",
+          "full_skel": "ar|y",
+          "gallows": null,
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 11
+      },
+      {
+        "word": "ykeol",
+        "parts": {
+          "prefix": "y",
+          "core": "ke",
+          "ending": "ol",
+          "core_skel": "ke",
+          "end_skel": "ol",
+          "full_skel": "ke|ol",
+          "gallows": "k",
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 4
+      },
+      {
+        "word": "saly",
+        "parts": {
+          "prefix": "s",
+          "core": "al",
+          "ending": "y",
+          "core_skel": "al",
+          "end_skel": "y",
+          "full_skel": "al|y",
+          "gallows": null,
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 2
+      },
+      {
+        "word": "salf",
+        "parts": {
+          "prefix": "s",
+          "core": "alf",
+          "ending": "-",
+          "core_skel": "alf",
+          "end_skel": "-",
+          "full_skel": "alf",
+          "gallows": "f",
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 0
+      },
+      {
+        "word": "fary",
+        "parts": {
+          "prefix": "-",
+          "core": "far",
+          "ending": "y",
+          "core_skel": "far",
+          "end_skel": "y",
+          "full_skel": "far|y",
+          "gallows": "f",
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 0
+      },
+      {
+        "word": "qotesy",
+        "parts": {
+          "prefix": "qo",
+          "core": "tes",
+          "ending": "y",
+          "core_skel": "tes",
+          "end_skel": "y",
+          "full_skel": "tes|y",
+          "gallows": "t",
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 0
+      },
+      {
+        "word": "ykaly",
+        "parts": {
+          "prefix": "y",
+          "core": "kal",
+          "ending": "y",
+          "core_skel": "kal",
+          "end_skel": "y",
+          "full_skel": "kal|y",
+          "gallows": "k",
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 1
+      },
+      {
+        "word": "doly",
+        "parts": {
+          "prefix": "d",
+          "core": "ol",
+          "ending": "y",
+          "core_skel": "ol",
+          "end_skel": "y",
+          "full_skel": "ol|y",
+          "gallows": null,
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 2
+      },
+      {
+        "word": "saiin",
+        "parts": {
+          "prefix": "s",
+          "core": "-",
+          "ending": "aiin",
+          "core_skel": "-",
+          "end_skel": "aIn",
+          "full_skel": "aIn",
+          "gallows": null,
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 85
+      },
+      {
+        "word": "qokal",
+        "parts": {
+          "prefix": "qo",
+          "core": "k",
+          "ending": "al",
+          "core_skel": "k",
+          "end_skel": "al",
+          "full_skel": "k|al",
+          "gallows": "k",
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 170
+      },
+      {
+        "word": "qolsa",
+        "parts": {
+          "prefix": "qo",
+          "core": "lsa",
+          "ending": "-",
+          "core_skel": "lsa",
+          "end_skel": "-",
+          "full_skel": "lsa",
+          "gallows": null,
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 0
+      },
+      {
+        "word": "raral",
+        "parts": {
+          "prefix": "-",
+          "core": "rar",
+          "ending": "al",
+          "core_skel": "rar",
+          "end_skel": "al",
+          "full_skel": "rar|al",
+          "gallows": null,
+          "edge_stripped": "0"
+        },
+        "currierB_freq": 0
+      }
+    ],
+    "f66r_34_signs": [
+      "y",
+      "o",
+      "s",
+      "sh",
+      "y",
+      "d",
+      "o",
+      "f",
+      "@169;",
+      "x",
+      "air",
+      "d",
+      "sh",
+      "y",
+      "f",
+      "f",
+      "y",
+      "o",
+      "d",
+      "s",
+      "f",
+      "c",
+      "@172;",
+      "x",
+      "t",
+      "o",
+      "@195;",
+      "l",
+      "r",
+      "t",
+      "o",
+      "x",
+      "p",
+      "d"
+    ],
+    "f57v_ring_alignments": {
+      "f57v.2_@Cc": {
+        "len_ring": 54,
+        "len_f66r_col": 34,
+        "obs_cyclic_lcs": 12,
+        "best_rot": 11,
+        "best_dir": "rev",
+        "shuf1000_mean": 10.15,
+        "z_score": 2.42,
+        "p_emp": 0.031,
+        "shared_tokens": [
+          "d",
+          "f",
+          "l",
+          "o",
+          "r",
+          "s",
+          "sh",
+          "y"
+        ],
+        "ring_preview": [
+          "v",
+          "sal",
+          "y",
+          "soeos",
+          "vs",
+          "ar",
+          "okees",
+          "o",
+          "d",
+          "soefchees",
+          "l",
+          "g",
+          "sos",
+          "okey",
+          "defo",
+          "f",
+          "o",
+          "rkedam",
+          "sh",
+          "ofol",
+          "sar",
+          "ddal",
+          "yty",
+          "s",
+          "y",
+          "daiir",
+          "otey",
+          "dshdy",
+          "dkals",
+          "oty"
+        ]
+      },
+      "f57v.3_+Cc": {
+        "len_ring": 68,
+        "len_f66r_col": 34,
+        "obs_cyclic_lcs": 18,
+        "best_rot": 60,
+        "best_dir": "fwd",
+        "shuf1000_mean": 14.84,
+        "z_score": 3.12,
+        "p_emp": 0.007,
+        "shared_tokens": [
+          "@172;",
+          "c",
+          "d",
+          "f",
+          "l",
+          "o",
+          "p",
+          "r",
+          "t",
+          "x",
+          "y"
+        ],
+        "ring_preview": [
+          "o",
+          "l",
+          "d",
+          "r",
+          "v",
+          "x",
+          "k",
+          "m",
+          "f",
+          "@169;v",
+          "t",
+          "r",
+          "@170;",
+          "@171;",
+          "y",
+          "I",
+          "@172;",
+          "o",
+          "l",
+          "d",
+          "r",
+          "v",
+          "x",
+          "k",
+          "m",
+          "f",
+          "@169;v",
+          "t",
+          "r",
+          "@170;"
+        ]
+      },
+      "f57v.4_+Cc": {
+        "len_ring": 31,
+        "len_f66r_col": 34,
+        "obs_cyclic_lcs": 7,
+        "best_rot": 6,
+        "best_dir": "fwd",
+        "shuf1000_mean": 6.87,
+        "z_score": 0.22,
+        "p_emp": 0.758,
+        "shared_tokens": [
+          "@172;",
+          "d",
+          "l",
+          "o",
+          "s",
+          "x",
+          "y"
+        ],
+        "ring_preview": [
+          "daiin",
+          "otey",
+          "ofchey",
+          "shes",
+          "o",
+          "d",
+          "okeeod",
+          "l",
+          "o",
+          "lkeeol",
+          "dkedar",
+          "yf",
+          "aros",
+          "s",
+          "y",
+          "chedaiin",
+          "k",
+          "eeety",
+          "x",
+          "deeodal",
+          "vo",
+          "tchor",
+          "ch",
+          "kedar",
+          "dal",
+          "@172;",
+          "daiin",
+          "aiin",
+          "otal",
+          "daro"
+        ]
+      },
+      "f57v.5_+Cc": {
+        "len_ring": 35,
+        "len_f66r_col": 34,
+        "obs_cyclic_lcs": 12,
+        "best_rot": 21,
+        "best_dir": "rev",
+        "shuf1000_mean": 10.84,
+        "z_score": 1.42,
+        "p_emp": 0.185,
+        "shared_tokens": [
+          "c",
+          "d",
+          "f",
+          "l",
+          "o",
+          "r",
+          "s",
+          "t",
+          "x",
+          "y"
+        ],
+        "ring_preview": [
+          "o",
+          "v",
+          "l",
+          "r",
+          "m",
+          "aiin",
+          "d",
+          "@170;",
+          "c",
+          "f",
+          "s",
+          "y",
+          "l",
+          "k",
+          "x",
+          "l",
+          "r",
+          "@171;",
+          "ar",
+          "o",
+          "r",
+          "a",
+          "t",
+          "l",
+          "s",
+          "d",
+          "y",
+          "dar",
+          "teodar",
+          "otodal"
+        ]
+      },
+      "f57v.10_@Ro": {
+        "len_ring": 1,
+        "len_f66r_col": 34,
+        "obs_cyclic_lcs": 0,
+        "best_rot": 0,
+        "best_dir": "fwd",
+        "shuf1000_mean": 0,
+        "z_score": 0.0,
+        "p_emp": 1.0,
+        "shared_tokens": [],
+        "ring_preview": [
+          "arkaldy"
+        ]
+      },
+      "f57v.11_@Ro": {
+        "len_ring": 1,
+        "len_f66r_col": 34,
+        "obs_cyclic_lcs": 0,
+        "best_rot": 0,
+        "best_dir": "fwd",
+        "shuf1000_mean": 0,
+        "z_score": 0.0,
+        "p_emp": 1.0,
+        "shared_tokens": [],
+        "ring_preview": [
+          "ara?arar"
+        ]
+      },
+      "f57v.12_@Ro": {
+        "len_ring": 1,
+        "len_f66r_col": 34,
+        "obs_cyclic_lcs": 0,
+        "best_rot": 0,
+        "best_dir": "fwd",
+        "shuf1000_mean": 0,
+        "z_score": 0.0,
+        "p_emp": 1.0,
+        "shared_tokens": [],
+        "ring_preview": [
+          "okeely"
+        ]
+      },
+      "f57v.13_@Ro": {
+        "len_ring": 2,
+        "len_f66r_col": 34,
+        "obs_cyclic_lcs": 0,
+        "best_rot": 0,
+        "best_dir": "fwd",
+        "shuf1000_mean": 0,
+        "z_score": 0.0,
+        "p_emp": 1.0,
+        "shared_tokens": [],
+        "ring_preview": [
+          "ocfhor",
+          "okear"
+        ]
+      }
+    },
+    "f17r_lx_tokens": [
+      "oteeeon",
+      "oiil"
+    ],
+    "f17r_lx_in_f17r_para": []
+  }
+}

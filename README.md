@@ -6,12 +6,13 @@ Espace reproductible pour l'étude cryptographique et structurelle du manuscrit 
 
 ## Architecture et Documents Clés
 
-- **[docs/SYNTHESE_ENIGME.md](docs/SYNTHESE_ENIGME.md)** — **Synthèse générale (`exp01`–`exp10`)** : lois établies sur `ZL` et `IT`, réfutations, banc constructif `G1`–`G7` vs Naibbe 2025, crible HMM `40x4` + audit `exp08b`, ancres illustrées (`exp09`/`exp09b`) et frontière d'unicité (`exp10`).
+- **[docs/SYNTHESE_ENIGME.md](docs/SYNTHESE_ENIGME.md)** — **Synthèse générale (`exp01`–`exp14`)** : lois établies sur `ZL` et `IT`, réfutations, banc constructif `G1`–`G8` vs Naibbe 2025 & tables physiques, cribles GPU `40x4` / `25x2`, ancres illustrées (`exp09`/`exp09b`), recettes/stégo (`exp12`), marginalia `f116v`/`f66r`/`f57v` (`exp13`) et `12` corpus *verba ignota* (`exp14`).
 - [docs/prior_art_ledger.md](docs/prior_art_ledger.md) — Registre audité des invariants et du cimetière d'hypothèses des deux dépôts de référence.
 - [docs/discovery/2026-12-14-voynich-open-loop.md](docs/discovery/2026-12-14-voynich-open-loop.md) — Rapport `/open-loop-discovery` Cycle-1 (sondes brutes, sources XVe s., tournoi par paires).
 - [docs/discovery/2026-12-14-cycle2-synthesis.md](docs/discovery/2026-12-14-cycle2-synthesis.md) — Rapport `/open-loop-discovery` Cycle-2 (sur les résidus `exp01`–`exp03`).
 - [src/voynich_lib.py](src/voynich_lib.py) & [tests/test_voynich_lib.py](tests/test_voynich_lib.py) — Parseur unifié `ZL3b-n`/`IT2a-n`/`tokens.tsv`, pelage morphologique en 4 couches, distance d'édition rapide, étiquettes Zodiac `299` (`&Lz`) et chargeur `12` + `40` corpus.
 - [src/voynich_hmm.py](src/voynich_hmm.py) & [tests/test_voynich_hmm.py](tests/test_voynich_hmm.py) — Moteur HMM vectorisé par lots (Forward-Backward mis à l'échelle, Baum-Welch EM, Viterbi) vérifié contre énumération exacte (`< 1e-10`).
+- [src/voynich_gpu_solver.py](src/voynich_gpu_solver.py) & [tests/test_voynich_gpu_solver.py](tests/test_voynich_gpu_solver.py) — Solveur CUDA (RTX 5070 Ti) hybride PT-MCMC 3-gramme + Sinkhorn-EM à 2 étages (1er -> 2nd ordre `j`-vectorisé, Viterbi ordre 2), anti-effondrement (`H_ratio=1,000`, `96,9 %` sur `H=4`).
 
 ## Expériences reproductibles (`probes/` et `experiments/`)
 
@@ -29,12 +30,17 @@ Espace reproductible pour l'étude cryptographique et structurelle du manuscrit 
 | [experiments/exp08_homophonic_hmm_40corpora.py](experiments/exp08_homophonic_hmm_40corpora.py) + [exp08b](experiments/exp08b_survivor_key_audit.py) | Vague 6 : crible HMM `40x4` & audit fermé 32 états | `POS_CTRL_G7` passe (`lift_z=+4,58, z_fake=+7,85`) ; les `4` survivants (`armenian_heratsi`, `oldczech_herbar`, `latin_herbal`, `oldczech_hvezdarstvi`) restent strictement `<= NEG_CTRL_MARKOV_CORE` |
 | [experiments/exp09_rosetta_zodiac_and_cribs.py](experiments/exp09_rosetta_zodiac_and_cribs.py) + [exp09b](experiments/exp09b_astrolabe_audit.py) | Vague 6 : Rosette, Zodiaque `&Lz` & cribs botaniques | Rosette nulle (`p=0,46/0,68`) ; chaînes horaires `&Lz` à `lag=1` (`okalar->okal->okaly`), nulle sur `lag=7/10` ; `exp09b` réfute l'astrolabe (`p=0,62`) ; cribs plantes nuls (`POS_CTRL p=0,001`) |
 | [experiments/exp10_viterbi_readout_and_bounds.py](experiments/exp10_viterbi_readout_and_bounds.py) | Vague 7 : Viterbi vs apophénie & enveloppe `48` cellules | `REAL_VOYNICH` (`7–29 %`) indistinguable de `NEG_CTRL_G7_NULL` (`6–20 %`) ; `13/48` régimes détectables (`H >= 8–16` ou `null >= 25 %` sous seuil) |
+| [experiments/exp11_gpu_highorder_cracker.py](experiments/exp11_gpu_highorder_cracker.py) | Vague 8 : crible GPU 3-gramme `25` langues × `2` modes × `10` flux | `POS_G7` (`+0,154..+0,278`) > `NEG_MARKOV` (`+0,121`) > Voynich (`-0,010..+0,099`) ; `NEG_G7_NULL` donne `58,81 %` de faux mots latins sous Sinkhorn |
+| [experiments/exp12_recipe_templates_and_stego.py](experiments/exp12_recipe_templates_and_stego.py) | Vague 9 : recettes `$I=S` & `8` flux stégo Trithemius | `POS_CTRL_STEGO` (`+0,122/+0,131`) & `POS_CTRL_RECIPE` (`+0,226`) percent ; recettes `$I=S` (`-0,003/-0,010`) et `8` sous-flux (`S1..S8`) au niveau du nul |
+| [experiments/exp13_marginalia_gloss_cribs.py](experiments/exp13_marginalia_gloss_cribs.py) | Vague 9 : marginalia `f116v`, `f66r`, `f57v`, `f17r` | Paléographie `f116v` (`0–0,056 %` lexique) & glose `oror.sheey` nulles ; **alignement cyclique significatif `f66r.16..49` ↔ `f57v.3_+Cc` (`LCS=18 vs 14,84`, `z=+3,12`, `p=0,007`)** |
+| [experiments/exp14_g8_full_closure_vs_verba_ignota.py](experiments/exp14_g8_full_closure_vs_verba_ignota.py) | Vague 10 : clôture `G8` vs tables 2D vs `12` *verba ignota* | `G8_Cipher` (`12/17` B, `1,22–1,32 σ`) bat les tables physiques sans langage (`12×12 : 3,86 σ`, `24×24 : 2,50 σ`) et les `12` *verba ignota* (`2,96–6,62 σ`) |
 
 ## Reproduire
 
 ```powershell
 python D:/github/voynich/tests/test_voynich_lib.py
 python D:/github/voynich/tests/test_voynich_hmm.py
+python D:/github/voynich/tests/test_voynich_gpu_solver.py
 python D:/github/voynich/experiments/exp01_copyfit_seam.py
 python D:/github/voynich/experiments/exp02_rarity_and_boundaries.py
 python D:/github/voynich/experiments/exp03_layer_peeling_cryptanalysis.py
@@ -48,6 +54,10 @@ python D:/github/voynich/experiments/exp08b_survivor_key_audit.py
 python D:/github/voynich/experiments/exp09_rosetta_zodiac_and_cribs.py
 python D:/github/voynich/experiments/exp09b_astrolabe_audit.py
 python D:/github/voynich/experiments/exp10_viterbi_readout_and_bounds.py
+python D:/github/voynich/experiments/exp11_gpu_highorder_cracker.py
+python D:/github/voynich/experiments/exp12_recipe_templates_and_stego.py
+python D:/github/voynich/experiments/exp13_marginalia_gloss_cribs.py
+python D:/github/voynich/experiments/exp14_g8_full_closure_vs_verba_ignota.py
 ```
 
 *Attribution : les transcriptions `ZL3b-n.txt` (Zandbergen/Landini), `IT2a-n.txt` (Takahashi) et les corpus témoins conservent leurs licences d'origine (`external/voynich-research/NOTICE.md`).*
