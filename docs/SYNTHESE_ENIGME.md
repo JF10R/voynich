@@ -1,8 +1,8 @@
-# Synthèse de l'Enquête Voynich (`exp01`–`exp14`, Double Transcription `ZL` & `IT`)
+# Synthèse de l'Enquête Voynich (`exp01`–`exp17`, Double Transcription `ZL` & `IT`)
 
 Ce document rassemble l'ensemble des faits vérifiés, des hypothèses réfutées et des découvertes obtenues sur **Beinecke MS 408** à travers les deux transcriptions indépendantes (`ZL3b-n.txt` : `227` folios, `34 855` mots propres de paragraphes, `299` étiquettes Zodiac `$I=Z` ; `IT2a-n.txt` : `225` folios, `34 409` mots propres, `299` étiquettes `$I=Z`), la couche normalisée `tokens.tsv` (`34 390` lignes), `12` corpus témoins historiques, **`40` traités historiques ciblés** (`data/period/`) et **`12` corpus magiques / *verba ignota*** (`data/controls/magic/`).
 
-**Verdict global à l'issue des vagues `exp01`–`exp14` (avec solveur GPU 3-gramme PT-MCMC + Sinkhorn-EM) :** **aucun texte en clair n'est déchiffré ni validé.** Toutes les pistes cryptographiques, abréviatives, stéganographiques (`S1`–`S8`), formulaires (`$I=S`), iconographiques (`exp09`) et marginales (`f116v`, `f66r`, `f17r`) ont échoué face aux témoins négatifs stricts (`NEG_CTRL_G7_NULL` et `NEG_CTRL_MARKOV_CORE`), alors même que les témoins positifs plantés (`POS_G7_H3`, `POS_CTRL_STEGO`) percent nettement au-dessus des nuls. En revanche, l'alignement cyclique entre la colonne verticale `f66r.16..49` et l'anneau à 4 répétitions `f57v.3_+Cc` est confirmé statistiquement (`z = +3,12`, `p = 0,007`).
+**Verdict global à l'issue des vagues `exp01`–`exp17` (avec transducteur super-unicité GPU, grammaire `G9` sans langue et arbitrage causal orthogonal `C1`–`C4`) :** **aucun texte en clair n'est déchiffré (`strict_gate_passes = 0`), même au-delà de la frontière d'unicité `exp10`.** Surtout, l'arbitrage causal sur `4` invariants structurels non ciblés (`exp17`) montre que **le manuscrit est beaucoup plus proche d'une grammaire pseudo-linguistique intrinsèque sans langue (`G9`, `logBF = +4,02 à +4,52` en Currier B et `+1,44 à +4,48` en A) que d'un chiffrement homophonique super-unicité (`H = 8..16` + nuls/contractions ou Alberti à `4` registres, tous `logBF = -1,70 à -6,57`)**. En parallèle, l'alignement cyclique entre la colonne verticale `f66r.16..49` et l'anneau à `4` répétitions `f57v.3_+Cc` est confirmé statistiquement (`z = +3,12`, `p = 0,007`).
 
 ---
 
@@ -126,6 +126,44 @@ Pour éliminer l'effondrement sur un seul état (`"et et et"`) de `exp10`, `src/
 
 ---
 
-## 8. Conclusion finale sur l'énigme Voynich
-1. **Ce qui sépare le Voynich de tous les générateurs purement sans langage testés :** les tables physiques 2D sans langage (`12×12` et `24×24`, `2,50–3,86 σ`) comme les `12` corpus *verba ignota* historiques (`2,96–6,62 σ`) s'écartent nettement de la signature lexicale, entropique (`2,01` bits/car.) et scribale (`G7`/`G8`, `1,22–1,32 σ`, `14/17` union en `G7b`) du manuscrit.
-2. **Pourquoi aucun texte clair n'émerge malgré le solveur GPU 3-gramme, les recettes `$I=S`, les `8` flux Trithemius et les marginalia (`f116v`, `f66r`, `f17r`) :** soit le système chiffre un contenu réel au-delà de la frontière d'unicité de Shannon pour une attaque statistique à `~34 855` mots (homophonie contextuelle élevée >= `8–16` ou >= `25 %` de nuls/contractions non linéaires, avec des marginalia `f116v`/`f66r` indépendantes du corps principal malgré le lien structurel `f66r ↔ f57v`), soit la couche « cœur » résulte d'une grammaire constructive ou pseudo-linguistique sur-spécifique qu'aucune des `40` langues ni tables simples testées ne reproduit. Sans bilingue authentique supplémentaire (nouveau feuillet parallèle, lecture multispectrale complète de `f116v`), les attaques statistiques aveugles sur les transcriptions actuelles ont atteint leur plafond informationnel prouvé.
+## 8. Vagues 12–14 : Déchiffrage Super-Unicité (`exp15`), Grammaire Pseudo-Linguistique `G9` (`exp16`) & Arbitrage Causal (`exp17`)
+
+### A. Extension au-delà de la frontière d'unicité (`exp15`, `src/voynich_novel_algos.py`)
+Pour tester la **Probabilité 1** (chiffrement réel avec `H >= 8–16` homophones, `>= 25 %` de mots nuls, contractions à `2` syllabes, registres d'Alberti `{k,t,p,f}` ou volvelle à `17` phases), `src/voynich_novel_algos.py` associe géométrie spectrale Skip-PPMI + Gromov-Wasserstein, amorçage `Skip-PT-MCMC` sur CUDA, transducteur asynchrone `Skip-CT-EM` recuit en 2 phases normalisé exactement sur le vecteur stationnaire `q_stat`, et attache morphologique `28D` :
+- **Frontière synthétique `15A` (`18` cellules à `15k/15k` tokens, `M=24` disjoint)** : le solveur novateur perce **`12/18`** régimes (contre `8/18` en EM synchrone) — notamment **`9/9`** régimes homophoniques statiques jusqu'à `H=16 + 30 % nuls` (**`+0,0826` bit, `z = 41,8`** contre `-0,0004` bit, `z = 1,3` pour le synchrone), `H=16 + 30 % nuls + 20 % contractions` (`+0,0052` bit, `z = 19,8`), et `Alberti 4-reg` à `H=8..16` sans nuls (`+0,1332`, `+0,0407`, `+0,0126` bit).
+- **Vrai Voynich `15B` (`14` corpus historiques × `3` modes, `strict_gate_passes = 0`)** :
+  - **`Mode_GW_SkipCT`** : `POS_SUPER` détecte correctement `latin_herbal_egerton747` (`z_shuf = 13,64`, `lam = [0,18, 0,76, 0,06]`), mais tous les flux Voynich réels (`ZL_A = +0,0120` latin, `IT_A = +0,0144` hongrois, `ZL_B = +0,0309` basque, `IT_B = +0,0213` arménien) restent **strictement sous `NEG_CTRL_SKIP_MARKOV (+0,0803)`** et divergent entre `ZL` et `IT`.
+  - **`Mode_Alberti_Gallows4`** : `ZL_A = -0,0050`, `IT_A = -0,0012`, `ZL_B = +0,0011`, `IT_B = -0,0003` (sous `NEG_CTRL_SKIP_MARKOV = +0,0508`).
+  - **`Mode_Volvelle_Rotor17` (Currier B + Main 3)** : `ZL_B = +0,0119`, `IT_B = +0,0089`, `ZL_Hand3 = +0,0078`, `IT_Hand3 = +0,0102` (`seq = -0,070`), tous sous `NEG_CTRL_SKIP_MARKOV_H3 (+0,0267)` et discordants entre `ZL` et `IT`.
+
+### B. Induction de Grammaire Pseudo-Linguistique sans Langue (`exp16`)
+Pour tester la **Probabilité 2**, `exp16` combine un **automate morphologique MDL à `6` couches `L0..L5`** (Baum-Welch vectorisé sans règles manuelles) et **`G9_PseudoLing_HPYP_Automaton`** (HMM de cadence à `8` états sur cœurs pelés + lexique entier cristallisé + queue productive issue de l'automate `6` couches, sans aucune langue externe et avec correction du double-comptage `-m` de `exp14`) :
+- **Complexité MDL & surprise sur hapax inédits (`16A`, `24` corpus)** :
+  - Toutes les **`12` langues humaines historiques** exigent **`547–847` paramètres MDL**, coûtent `3,70–4,54` bits/car. et présentent un **écart OOV quasi nul (`-0,113 à +0,127` bit/car.)** sur leurs hapax inédits.
+  - Le **Voynich (`ZL`/`IT` A et B)** se compresse en seulement **`464–491` paramètres** (`2,51–2,57` bits/car. sur types déjà vus) avec un **saut de coût OOV très marqué (`+0,335 à +0,372` bit/car.)** — un profil similaire aux tables rituelles structurées (*Lemegeton* `+0,408`, *Steganographia* `+0,381`) et aux simulations `G8b`/`G9` (`+0,207/+0,248`).
+- **Banc `17` métriques (`16B`, `25` tirages impairs)** : **`G9_PseudoLing_HPYP_Automaton`** (`6/17` plage, `10/17` tol20, **`11/17` union** en B ; `9/17` en A ; `dist_to_ZL_B_z = 2,453`) égale quasiment les meilleurs chiffrements homophoniques **`G8b_StatefulCipher_NorthIt`** (`11/17` B, `2,481 σ`) et **`G8b_StatefulCipher_Latin`** (`12/17` B, `2,258 σ`), loin devant `G8_NullScribe_iID` (`8/17`, `2,748 σ`) et `G8_MultiScaleTable` (`8/17`, `2,733 σ`).
+
+### C. Arbitrage Causal Orthogonal `C1`–`C4` & Facteur de Bayes (`exp17`)
+Évalué sur `4` axes **jamais ciblés lors de l'entraînement** (`C1` continuité inter-lignes intra-paragraphe vs `500` permutations intra-folio, `C2` matrice MI `4×4` des sous-morphèmes et part lexicale profonde, `C3` écart OOV MDL, `C4` rang spectral effectif Skip-PPMI `k_sig_99` & perte Kneser-Ney/Witten-Bell sous mélange de lignes intra-paragraphe) :
+
+| Système / Modèle | `C1` inter-lignes (`z`) | `C2` part cœur→cœur | `C3` écart OOV | `C4` rang `k_sig_99` | `C4` perte mélange lignes | `dist_ZL_B` | `logBF(G9 / SuperCipher)` |
+|---|---|---|---|---|---|---|---|
+| **`VOYNICH_ZL_B`** | `-0,0258` (`z = -1,2`) | `0,102` | `+0,324` | **`20`** | `-0,0016` | `0,000 σ` | **`+4,520`** |
+| **`VOYNICH_IT_B`** | `-0,0051` (`z = -0,2`) | `0,112` | `+0,349` | **`20`** | `-0,0009` | `0,715 σ` | **`+4,021`** |
+| **`VOYNICH_ZL_A` / `IT_A`** | `+0,0446` (`+1,4`) / `+0,0229` (`+0,8`) | `0,096` / `0,100` | `+0,329` / `+0,330` | `12` / `8` | `-0,0078` / `-0,0019` | `2,682 / 2,029 σ` | **`+4,480` / `+1,444`** |
+| **`G9_PseudoLing_LineReset`** | `+0,0424` (`z = +1,8`) | `0,127` | `+0,178` | **`19`** | `-0,0018` | **`2,620 σ`** | `+2,824` |
+| **`G9_PseudoLing_ParaCont`** | `+0,0017` (`z = +0,1`) | `0,135` | `+0,204` | **`18`** | `-0,0133` | `3,086 σ` | `+6,398` |
+| **`G8b_Super_H8_N30` (Latin)** | `+0,0499` (`z = +2,0`) | **`0,265`** | `+0,145` | **`0`** | `-0,0002` | `4,930 σ` | `-6,574` |
+| **`G8b_Super_H12_N30_C20`** | `+0,0058` (`z = +0,2`) | **`0,184`** | `+0,145` | **`0`** | **`+0,0039`** | `3,769 σ` | `-5,563` |
+| **`G8b_Super_H16_N30_C20`** | `+0,0214` (`z = +0,9`) | **`0,168`** | `+0,178` | **`0`** | `-0,0061` | `3,557 σ` | `-1,697` |
+| **`G8b_Alberti_4Reg`** | `-0,0442` (`z = -2,1`) | `0,092` | `+0,056` | `1` | `+0,0015` | `3,772 σ` | `-2,138` |
+| **`G8_MultiScaleTable_24x24`** | `-0,0532` (`z = -2,3`) | `0,079` | `+0,186` | `2` | `-0,0035` | `2,786 σ` | `+0,667` |
+
+- **Interprétation causale :** Dans les chiffrements homophoniques super-unicité (`H = 8..16`), la dispersion homophonique effondre le rang spectral Skip-PPMI (`k_sig_99 = 0`) tout en maintenant une part d'information cœur-à-cœur plus élevée (`0,168–0,265`). À l'inverse, le vrai Voynich combine **zéro continuité séquentielle inter-lignes** (`C1 ≈ 0`, perte de mélange des lignes `<= 0`), une **corrélation adjacente dominée à `~90 %` par les coutures préfixe/potence/terminaison** (`C2_lex = 0,096–0,112`), un **saut OOV élevé (`+0,33` bit)** et un **sous-espace spectral cristallisé de dimension `~20`** (`C4_k_sig_99 = 20` en B sur `ZL` et `IT`) — exactement comme `G9_PseudoLing` (`k_sig_99 = 18–19`).
+
+---
+
+## 9. Conclusion finale sur l'énigme Voynich
+1. **Résultat de l'arbitrage entre les deux hypothèses finales :** entre un chiffrement réel opérant au-delà de la frontière d'unicité de Shannon et une grammaire pseudo-linguistique propre, les données orthogonales (`exp15`–`exp17`) **tranchent nettement en faveur d'une grammaire pseudo-linguistique ou systémique cristallisée** (`logBF(G9 / SuperCipher) = +4,02 à +4,52` en Currier B sur `ZL` et `IT`).
+2. **Ce qui sépare malgré tout le Voynich de nos générateurs naïfs sans langue :** les tables 2D simples (`12×12` et `24×24`, `k_sig_99 = 2`) et les `12` corpus *verba ignota* historiques (`2,96–6,62 σ`, `3,7–4,8` bits/car. MDL) échouent ; seule une grammaire à deux régimes (cœur cristallisé réutilisé de rang `~20` + automate morphologique à `6` couches générant les hapax périphériques + règles de couture/bord ligne par ligne sans continuité inter-lignes) reproduit à la fois l'entropie (`2,01` bits/car.), les lois de bord et l'empreinte spectrale du manuscrit.
+3. **Ce qui demeure ouvert :** ces preuves réfutent les codes homophoniques ou polyalphabétiques classiques et super-unicité sur `40` corpus, mais **ne peuvent exclure mathématiquement** un encodage artificiel conçu précisément autour d'un vocabulaire cristallisé ligne-par-ligne ou une clé extra-textuelle hors corpus (p. ex. lecture multispectrale complète de `f116v` ou bilingue physique inédit).

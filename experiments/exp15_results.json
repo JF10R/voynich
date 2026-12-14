@@ -1,0 +1,1021 @@
+{
+  "runtime_sec": 3192.42,
+  "device": "cuda",
+  "part15a_frontier_18cells": [
+    {
+      "H": 8,
+      "V": 192,
+      "null_frac": 0.0,
+      "contract_frac": 0.0,
+      "cipher_family": "Static_MorphoTied",
+      "legacy_sync_gain": 0.80993,
+      "legacy_sync_z": 131.68,
+      "legacy_detectable": true,
+      "novel_super_gain": 0.84142,
+      "novel_super_z": 168.97,
+      "novel_detectable": true,
+      "lam_fit": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "H": 8,
+      "V": 192,
+      "null_frac": 0.0,
+      "contract_frac": 0.0,
+      "cipher_family": "Alberti_4Reg_Gallows",
+      "legacy_sync_gain": 0.03135,
+      "legacy_sync_z": 23.48,
+      "legacy_detectable": true,
+      "novel_super_gain": 0.13317,
+      "novel_super_z": 50.33,
+      "novel_detectable": true,
+      "lam_fit": [
+        0.0,
+        0.94,
+        0.06
+      ]
+    },
+    {
+      "H": 8,
+      "V": 192,
+      "null_frac": 0.3,
+      "contract_frac": 0.0,
+      "cipher_family": "Static_MorphoTied",
+      "legacy_sync_gain": 0.04284,
+      "legacy_sync_z": 30.48,
+      "legacy_detectable": true,
+      "novel_super_gain": 0.08253,
+      "novel_super_z": 49.4,
+      "novel_detectable": true,
+      "lam_fit": [
+        0.18,
+        0.82,
+        0.0
+      ]
+    },
+    {
+      "H": 8,
+      "V": 192,
+      "null_frac": 0.3,
+      "contract_frac": 0.0,
+      "cipher_family": "Alberti_4Reg_Gallows",
+      "legacy_sync_gain": -0.0011,
+      "legacy_sync_z": -0.76,
+      "legacy_detectable": false,
+      "novel_super_gain": 0.00097,
+      "novel_super_z": 8.77,
+      "novel_detectable": false,
+      "lam_fit": [
+        0.28,
+        0.62,
+        0.1
+      ]
+    },
+    {
+      "H": 8,
+      "V": 192,
+      "null_frac": 0.3,
+      "contract_frac": 0.2,
+      "cipher_family": "Static_MorphoTied",
+      "legacy_sync_gain": 0.00885,
+      "legacy_sync_z": 11.71,
+      "legacy_detectable": true,
+      "novel_super_gain": 0.04223,
+      "novel_super_z": 49.13,
+      "novel_detectable": true,
+      "lam_fit": [
+        0.18,
+        0.82,
+        0.0
+      ]
+    },
+    {
+      "H": 8,
+      "V": 192,
+      "null_frac": 0.3,
+      "contract_frac": 0.2,
+      "cipher_family": "Alberti_4Reg_Gallows",
+      "legacy_sync_gain": -0.00071,
+      "legacy_sync_z": 1.89,
+      "legacy_detectable": false,
+      "novel_super_gain": -0.0008,
+      "novel_super_z": 4.51,
+      "novel_detectable": false,
+      "lam_fit": [
+        0.18,
+        0.62,
+        0.2
+      ]
+    },
+    {
+      "H": 12,
+      "V": 288,
+      "null_frac": 0.0,
+      "contract_frac": 0.0,
+      "cipher_family": "Static_MorphoTied",
+      "legacy_sync_gain": 0.65571,
+      "legacy_sync_z": 196.66,
+      "legacy_detectable": true,
+      "novel_super_gain": 0.83914,
+      "novel_super_z": 195.04,
+      "novel_detectable": true,
+      "lam_fit": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "H": 12,
+      "V": 288,
+      "null_frac": 0.0,
+      "contract_frac": 0.0,
+      "cipher_family": "Alberti_4Reg_Gallows",
+      "legacy_sync_gain": 0.00403,
+      "legacy_sync_z": 10.47,
+      "legacy_detectable": false,
+      "novel_super_gain": 0.0407,
+      "novel_super_z": 23.95,
+      "novel_detectable": true,
+      "lam_fit": [
+        0.12,
+        0.88,
+        0.0
+      ]
+    },
+    {
+      "H": 12,
+      "V": 288,
+      "null_frac": 0.3,
+      "contract_frac": 0.0,
+      "cipher_family": "Static_MorphoTied",
+      "legacy_sync_gain": 0.02105,
+      "legacy_sync_z": 22.28,
+      "legacy_detectable": true,
+      "novel_super_gain": 0.19879,
+      "novel_super_z": 79.27,
+      "novel_detectable": true,
+      "lam_fit": [
+        0.18,
+        0.82,
+        0.0
+      ]
+    },
+    {
+      "H": 12,
+      "V": 288,
+      "null_frac": 0.3,
+      "contract_frac": 0.0,
+      "cipher_family": "Alberti_4Reg_Gallows",
+      "legacy_sync_gain": -0.00167,
+      "legacy_sync_z": -0.1,
+      "legacy_detectable": false,
+      "novel_super_gain": -0.00138,
+      "novel_super_z": -0.02,
+      "novel_detectable": false,
+      "lam_fit": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "H": 12,
+      "V": 288,
+      "null_frac": 0.3,
+      "contract_frac": 0.2,
+      "cipher_family": "Static_MorphoTied",
+      "legacy_sync_gain": 0.01172,
+      "legacy_sync_z": 20.99,
+      "legacy_detectable": true,
+      "novel_super_gain": 0.01662,
+      "novel_super_z": 14.55,
+      "novel_detectable": true,
+      "lam_fit": [
+        0.28,
+        0.6,
+        0.12
+      ]
+    },
+    {
+      "H": 12,
+      "V": 288,
+      "null_frac": 0.3,
+      "contract_frac": 0.2,
+      "cipher_family": "Alberti_4Reg_Gallows",
+      "legacy_sync_gain": -0.00229,
+      "legacy_sync_z": 0.38,
+      "legacy_detectable": false,
+      "novel_super_gain": -0.00495,
+      "novel_super_z": 0.97,
+      "novel_detectable": false,
+      "lam_fit": [
+        0.28,
+        0.52,
+        0.2
+      ]
+    },
+    {
+      "H": 16,
+      "V": 384,
+      "null_frac": 0.0,
+      "contract_frac": 0.0,
+      "cipher_family": "Static_MorphoTied",
+      "legacy_sync_gain": 0.26537,
+      "legacy_sync_z": 96.62,
+      "legacy_detectable": true,
+      "novel_super_gain": 0.82413,
+      "novel_super_z": 200.81,
+      "novel_detectable": true,
+      "lam_fit": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "H": 16,
+      "V": 384,
+      "null_frac": 0.0,
+      "contract_frac": 0.0,
+      "cipher_family": "Alberti_4Reg_Gallows",
+      "legacy_sync_gain": -0.00118,
+      "legacy_sync_z": 7.79,
+      "legacy_detectable": false,
+      "novel_super_gain": 0.0126,
+      "novel_super_z": 20.64,
+      "novel_detectable": true,
+      "lam_fit": [
+        0.12,
+        0.88,
+        0.0
+      ]
+    },
+    {
+      "H": 16,
+      "V": 384,
+      "null_frac": 0.3,
+      "contract_frac": 0.0,
+      "cipher_family": "Static_MorphoTied",
+      "legacy_sync_gain": -0.00044,
+      "legacy_sync_z": 1.3,
+      "legacy_detectable": false,
+      "novel_super_gain": 0.08259,
+      "novel_super_z": 41.79,
+      "novel_detectable": true,
+      "lam_fit": [
+        0.28,
+        0.72,
+        0.0
+      ]
+    },
+    {
+      "H": 16,
+      "V": 384,
+      "null_frac": 0.3,
+      "contract_frac": 0.0,
+      "cipher_family": "Alberti_4Reg_Gallows",
+      "legacy_sync_gain": -0.00104,
+      "legacy_sync_z": 1.74,
+      "legacy_detectable": false,
+      "novel_super_gain": -0.0016,
+      "novel_super_z": -0.44,
+      "novel_detectable": false,
+      "lam_fit": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "H": 16,
+      "V": 384,
+      "null_frac": 0.3,
+      "contract_frac": 0.2,
+      "cipher_family": "Static_MorphoTied",
+      "legacy_sync_gain": -0.00109,
+      "legacy_sync_z": 2.01,
+      "legacy_detectable": false,
+      "novel_super_gain": 0.00517,
+      "novel_super_z": 19.84,
+      "novel_detectable": true,
+      "lam_fit": [
+        0.28,
+        0.72,
+        0.0
+      ]
+    },
+    {
+      "H": 16,
+      "V": 384,
+      "null_frac": 0.3,
+      "contract_frac": 0.2,
+      "cipher_family": "Alberti_4Reg_Gallows",
+      "legacy_sync_gain": -0.00146,
+      "legacy_sync_z": -0.11,
+      "legacy_detectable": false,
+      "novel_super_gain": -0.0012,
+      "novel_super_z": 1.18,
+      "novel_detectable": false,
+      "lam_fit": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "part15b_real_voynich": {
+    "modes": {
+      "Mode_GW_SkipCT": {
+        "POS_SUPER_H10_N30_C15_LATIN": {
+          "cov_train": 0.998,
+          "cov_eval": 0.995,
+          "best_screen_gain": 0.00515,
+          "best_screen_corpus": "latin_herbal_egerton747",
+          "top3_deep": [
+            {
+              "corpus": "latin_herbal_egerton747",
+              "fwd_oos_gain": 0.00515,
+              "rev_oos_gain": 0.00866,
+              "delta_fwd_rev": -0.00351,
+              "z_shuf": 13.64,
+              "lam": [
+                0.18,
+                0.76,
+                0.06
+              ]
+            },
+            {
+              "corpus": "northit_bologna_ricettario",
+              "fwd_oos_gain": 0.00468,
+              "rev_oos_gain": -0.00323,
+              "delta_fwd_rev": 0.00791,
+              "z_shuf": 13.7,
+              "lam": [
+                0.28,
+                0.52,
+                0.2
+              ]
+            },
+            {
+              "corpus": "latin_platearius",
+              "fwd_oos_gain": 0.00447,
+              "rev_oos_gain": 0.00247,
+              "delta_fwd_rev": 0.00201,
+              "z_shuf": 12.49,
+              "lam": [
+                0.18,
+                0.62,
+                0.2
+              ]
+            }
+          ]
+        },
+        "NEG_CTRL_G8_NULL": {
+          "cov_train": 0.797,
+          "cov_eval": 0.777,
+          "best_screen_gain": 0.00148,
+          "best_screen_corpus": "italian_herbal_crescenzi",
+          "top3_deep": [
+            {
+              "corpus": "italian_herbal_crescenzi",
+              "fwd_oos_gain": 0.00148,
+              "rev_oos_gain": -0.00999,
+              "delta_fwd_rev": 0.01147,
+              "z_shuf": 9.23,
+              "lam": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "corpus": "latin_platearius",
+              "fwd_oos_gain": -0.00028,
+              "rev_oos_gain": 0.00087,
+              "delta_fwd_rev": -0.00114,
+              "z_shuf": 5.06,
+              "lam": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "corpus": "hungarian_muncheni",
+              "fwd_oos_gain": 0.00075,
+              "rev_oos_gain": 0.00055,
+              "delta_fwd_rev": 0.0002,
+              "z_shuf": 5.45,
+              "lam": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        "NEG_CTRL_SKIP_MARKOV": {
+          "cov_train": 0.822,
+          "cov_eval": 0.798,
+          "best_screen_gain": 0.08378,
+          "best_screen_corpus": "castilian_lapidario_astro",
+          "top3_deep": [
+            {
+              "corpus": "castilian_lapidario_astro",
+              "fwd_oos_gain": 0.08027,
+              "rev_oos_gain": 0.08372,
+              "delta_fwd_rev": -0.00345,
+              "z_shuf": 39.53,
+              "lam": [
+                0.0,
+                0.88,
+                0.12
+              ]
+            },
+            {
+              "corpus": "northit_bologna_ricettario",
+              "fwd_oos_gain": 0.06963,
+              "rev_oos_gain": 0.07542,
+              "delta_fwd_rev": -0.00579,
+              "z_shuf": 41.32,
+              "lam": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "corpus": "oldczech_herbar",
+              "fwd_oos_gain": 0.06032,
+              "rev_oos_gain": 0.08271,
+              "delta_fwd_rev": -0.02239,
+              "z_shuf": 31.78,
+              "lam": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        "ZL_CurrierA": {
+          "cov_train": 0.782,
+          "cov_eval": 0.769,
+          "best_screen_gain": 0.01195,
+          "best_screen_corpus": "latin_platearius",
+          "top3_deep": [
+            {
+              "corpus": "latin_platearius",
+              "fwd_oos_gain": 0.01195,
+              "rev_oos_gain": -0.0226,
+              "delta_fwd_rev": 0.03456,
+              "z_shuf": 9.9,
+              "lam": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "corpus": "hebrew_maimonides_astro",
+              "fwd_oos_gain": 0.00991,
+              "rev_oos_gain": -0.0005,
+              "delta_fwd_rev": 0.01041,
+              "z_shuf": 8.76,
+              "lam": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "corpus": "greek_dioscorides",
+              "fwd_oos_gain": 0.00864,
+              "rev_oos_gain": -0.00135,
+              "delta_fwd_rev": 0.00999,
+              "z_shuf": 7.26,
+              "lam": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        "IT_CurrierA": {
+          "cov_train": 0.779,
+          "cov_eval": 0.766,
+          "best_screen_gain": 0.01437,
+          "best_screen_corpus": "hungarian_muncheni",
+          "top3_deep": [
+            {
+              "corpus": "hungarian_muncheni",
+              "fwd_oos_gain": 0.01437,
+              "rev_oos_gain": -0.00037,
+              "delta_fwd_rev": 0.01474,
+              "z_shuf": 11.09,
+              "lam": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "corpus": "enhg_hortus_sanitatis",
+              "fwd_oos_gain": 0.01245,
+              "rev_oos_gain": -0.00013,
+              "delta_fwd_rev": 0.01258,
+              "z_shuf": 12.15,
+              "lam": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "corpus": "latin_platearius",
+              "fwd_oos_gain": 0.00679,
+              "rev_oos_gain": -0.02407,
+              "delta_fwd_rev": 0.03086,
+              "z_shuf": 7.5,
+              "lam": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        "ZL_CurrierB": {
+          "cov_train": 0.809,
+          "cov_eval": 0.804,
+          "best_screen_gain": 0.03091,
+          "best_screen_corpus": "basque_gero",
+          "top3_deep": [
+            {
+              "corpus": "basque_gero",
+              "fwd_oos_gain": 0.03091,
+              "rev_oos_gain": 0.01754,
+              "delta_fwd_rev": 0.01338,
+              "z_shuf": 21.67,
+              "lam": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "corpus": "armenian_heratsi_fevers",
+              "fwd_oos_gain": 0.01225,
+              "rev_oos_gain": 0.02528,
+              "delta_fwd_rev": -0.01303,
+              "z_shuf": 29.71,
+              "lam": [
+                0.18,
+                0.82,
+                0.0
+              ]
+            },
+            {
+              "corpus": "hebrew_maimonides_astro",
+              "fwd_oos_gain": 0.02026,
+              "rev_oos_gain": 0.00335,
+              "delta_fwd_rev": 0.01691,
+              "z_shuf": 15.22,
+              "lam": [
+                0.0,
+                0.94,
+                0.06
+              ]
+            }
+          ]
+        },
+        "IT_CurrierB": {
+          "cov_train": 0.811,
+          "cov_eval": 0.793,
+          "best_screen_gain": 0.02131,
+          "best_screen_corpus": "armenian_heratsi_fevers",
+          "top3_deep": [
+            {
+              "corpus": "armenian_heratsi_fevers",
+              "fwd_oos_gain": 0.02131,
+              "rev_oos_gain": 0.01594,
+              "delta_fwd_rev": 0.00537,
+              "z_shuf": 17.62,
+              "lam": [
+                0.28,
+                0.72,
+                0.0
+              ]
+            },
+            {
+              "corpus": "latin_herbal_egerton747",
+              "fwd_oos_gain": 0.01732,
+              "rev_oos_gain": -0.00542,
+              "delta_fwd_rev": 0.02274,
+              "z_shuf": 17.42,
+              "lam": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "corpus": "northit_bologna_ricettario",
+              "fwd_oos_gain": 0.01602,
+              "rev_oos_gain": -0.00292,
+              "delta_fwd_rev": 0.01894,
+              "z_shuf": 15.1,
+              "lam": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            }
+          ]
+        }
+      },
+      "Mode_Alberti_Gallows4": {
+        "POS_ALBERTI4_NORTHIT": {
+          "top3_deep": [
+            {
+              "corpus": "northit_bologna_ricettario",
+              "fwd_oos_gain": -0.07914,
+              "rev_oos_gain": -0.08063,
+              "delta_fwd_rev": 0.00148,
+              "z_shuf": 0.01
+            },
+            {
+              "corpus": "latin_herbal_egerton747",
+              "fwd_oos_gain": -0.08802,
+              "rev_oos_gain": -0.0594,
+              "delta_fwd_rev": -0.02862,
+              "z_shuf": -1.29
+            },
+            {
+              "corpus": "italian_herbal_crescenzi",
+              "fwd_oos_gain": -0.09093,
+              "rev_oos_gain": -0.07596,
+              "delta_fwd_rev": -0.01497,
+              "z_shuf": 0.21
+            }
+          ]
+        },
+        "NEG_CTRL_G8_NULL": {
+          "top3_deep": [
+            {
+              "corpus": "latin_platearius",
+              "fwd_oos_gain": -0.00046,
+              "rev_oos_gain": 0.00124,
+              "delta_fwd_rev": -0.0017,
+              "z_shuf": 1.35
+            },
+            {
+              "corpus": "italian_herbal_crescenzi",
+              "fwd_oos_gain": -0.00134,
+              "rev_oos_gain": -0.00316,
+              "delta_fwd_rev": 0.00182,
+              "z_shuf": 0.09
+            },
+            {
+              "corpus": "northit_bologna_ricettario",
+              "fwd_oos_gain": -0.00051,
+              "rev_oos_gain": -0.00213,
+              "delta_fwd_rev": 0.00161,
+              "z_shuf": 2.26
+            }
+          ]
+        },
+        "NEG_CTRL_SKIP_MARKOV": {
+          "top3_deep": [
+            {
+              "corpus": "latin_herbal_egerton747",
+              "fwd_oos_gain": 0.05078,
+              "rev_oos_gain": 0.05496,
+              "delta_fwd_rev": -0.00417,
+              "z_shuf": 33.87
+            },
+            {
+              "corpus": "italian_herbal_crescenzi",
+              "fwd_oos_gain": 0.0489,
+              "rev_oos_gain": 0.05265,
+              "delta_fwd_rev": -0.00376,
+              "z_shuf": 38.26
+            },
+            {
+              "corpus": "latin_platearius",
+              "fwd_oos_gain": 0.05827,
+              "rev_oos_gain": 0.05045,
+              "delta_fwd_rev": 0.00782,
+              "z_shuf": 28.27
+            }
+          ]
+        },
+        "ZL_CurrierA": {
+          "top3_deep": [
+            {
+              "corpus": "oldczech_herbar",
+              "fwd_oos_gain": -0.00496,
+              "rev_oos_gain": -0.00219,
+              "delta_fwd_rev": -0.00277,
+              "z_shuf": 0.14
+            },
+            {
+              "corpus": "enhg_hortus_sanitatis",
+              "fwd_oos_gain": -0.00081,
+              "rev_oos_gain": -0.00012,
+              "delta_fwd_rev": -0.00069,
+              "z_shuf": 0.95
+            },
+            {
+              "corpus": "northit_bologna_ricettario",
+              "fwd_oos_gain": -0.003,
+              "rev_oos_gain": -0.00137,
+              "delta_fwd_rev": -0.00163,
+              "z_shuf": 0.78
+            }
+          ]
+        },
+        "IT_CurrierA": {
+          "top3_deep": [
+            {
+              "corpus": "castilian_lapidario_astro",
+              "fwd_oos_gain": -0.00119,
+              "rev_oos_gain": -0.00379,
+              "delta_fwd_rev": 0.00259,
+              "z_shuf": -0.03
+            },
+            {
+              "corpus": "armenian_heratsi_fevers",
+              "fwd_oos_gain": -0.00016,
+              "rev_oos_gain": -0.00395,
+              "delta_fwd_rev": 0.00379,
+              "z_shuf": 1.16
+            },
+            {
+              "corpus": "occitan_thesaur_pauvres",
+              "fwd_oos_gain": 2e-05,
+              "rev_oos_gain": -0.01519,
+              "delta_fwd_rev": 0.01521,
+              "z_shuf": 1.87
+            }
+          ]
+        },
+        "ZL_CurrierB": {
+          "top3_deep": [
+            {
+              "corpus": "basque_gero",
+              "fwd_oos_gain": 0.00111,
+              "rev_oos_gain": -0.00489,
+              "delta_fwd_rev": 0.006,
+              "z_shuf": 6.71
+            },
+            {
+              "corpus": "castilian_lapidario_astro",
+              "fwd_oos_gain": 0.00221,
+              "rev_oos_gain": 0.00278,
+              "delta_fwd_rev": -0.00057,
+              "z_shuf": 6.25
+            },
+            {
+              "corpus": "enhg_hortus_sanitatis",
+              "fwd_oos_gain": 7e-05,
+              "rev_oos_gain": 0.00117,
+              "delta_fwd_rev": -0.00109,
+              "z_shuf": 4.75
+            }
+          ]
+        },
+        "IT_CurrierB": {
+          "top3_deep": [
+            {
+              "corpus": "castilian_lapidario_astro",
+              "fwd_oos_gain": -0.00034,
+              "rev_oos_gain": -0.00079,
+              "delta_fwd_rev": 0.00045,
+              "z_shuf": 5.49
+            },
+            {
+              "corpus": "basque_gero",
+              "fwd_oos_gain": 0.0044,
+              "rev_oos_gain": 0.00186,
+              "delta_fwd_rev": 0.00254,
+              "z_shuf": 7.85
+            },
+            {
+              "corpus": "enhg_hortus_sanitatis",
+              "fwd_oos_gain": 0.00285,
+              "rev_oos_gain": -0.00082,
+              "delta_fwd_rev": 0.00368,
+              "z_shuf": 7.28
+            }
+          ]
+        }
+      },
+      "Mode_Volvelle_Rotor17": {
+        "POS_ROTOR17_H3_LATIN": {
+          "top3_deep": [
+            {
+              "corpus": "enhg_hortus_sanitatis",
+              "mix_oos_gain": 0.00086,
+              "seq_oos_gain": -0.00707,
+              "rev_best_gain": 0.00045,
+              "delta_fwd_rev": 0.00041,
+              "n_tokens": 5739
+            },
+            {
+              "corpus": "northit_bologna_ricettario",
+              "mix_oos_gain": 0.00055,
+              "seq_oos_gain": -0.00509,
+              "rev_best_gain": 0.00041,
+              "delta_fwd_rev": 0.00014,
+              "n_tokens": 5739
+            },
+            {
+              "corpus": "arabic_avicenna_qanun",
+              "mix_oos_gain": 0.00048,
+              "seq_oos_gain": -0.00489,
+              "rev_best_gain": 0.00042,
+              "delta_fwd_rev": 6e-05,
+              "n_tokens": 5739
+            }
+          ]
+        },
+        "NEG_CTRL_G8_NULL_H3": {
+          "top3_deep": [
+            {
+              "corpus": "basque_gero",
+              "mix_oos_gain": 0.00934,
+              "seq_oos_gain": -0.08767,
+              "rev_best_gain": 0.00967,
+              "delta_fwd_rev": -0.00033,
+              "n_tokens": 3991
+            },
+            {
+              "corpus": "oldczech_herbar",
+              "mix_oos_gain": 0.00926,
+              "seq_oos_gain": -0.08788,
+              "rev_best_gain": 0.00854,
+              "delta_fwd_rev": 0.00072,
+              "n_tokens": 3991
+            },
+            {
+              "corpus": "italian_herbal_crescenzi",
+              "mix_oos_gain": 0.0091,
+              "seq_oos_gain": -0.08579,
+              "rev_best_gain": 0.00918,
+              "delta_fwd_rev": -8e-05,
+              "n_tokens": 3991
+            }
+          ]
+        },
+        "NEG_CTRL_SKIP_MARKOV_H3": {
+          "top3_deep": [
+            {
+              "corpus": "castilian_lapidario_astro",
+              "mix_oos_gain": 0.0267,
+              "seq_oos_gain": -0.06315,
+              "rev_best_gain": 0.02116,
+              "delta_fwd_rev": 0.00554,
+              "n_tokens": 4331
+            },
+            {
+              "corpus": "enhg_hortus_sanitatis",
+              "mix_oos_gain": 0.02503,
+              "seq_oos_gain": -0.06899,
+              "rev_best_gain": 0.03191,
+              "delta_fwd_rev": -0.00688,
+              "n_tokens": 4331
+            },
+            {
+              "corpus": "armenian_heratsi_fevers",
+              "mix_oos_gain": 0.02333,
+              "seq_oos_gain": -0.08464,
+              "rev_best_gain": 0.02129,
+              "delta_fwd_rev": 0.00205,
+              "n_tokens": 4331
+            }
+          ]
+        },
+        "ZL_CurrierB": {
+          "top3_deep": [
+            {
+              "corpus": "armenian_heratsi_fevers",
+              "mix_oos_gain": 0.01191,
+              "seq_oos_gain": -0.0695,
+              "rev_best_gain": 0.01255,
+              "delta_fwd_rev": -0.00064,
+              "n_tokens": 8869
+            },
+            {
+              "corpus": "enhg_hortus_sanitatis",
+              "mix_oos_gain": 0.01178,
+              "seq_oos_gain": -0.06904,
+              "rev_best_gain": 0.012,
+              "delta_fwd_rev": -0.00022,
+              "n_tokens": 8869
+            },
+            {
+              "corpus": "greek_dioscorides",
+              "mix_oos_gain": 0.01175,
+              "seq_oos_gain": -0.068,
+              "rev_best_gain": 0.01157,
+              "delta_fwd_rev": 0.00018,
+              "n_tokens": 8869
+            }
+          ]
+        },
+        "IT_CurrierB": {
+          "top3_deep": [
+            {
+              "corpus": "armenian_heratsi_fevers",
+              "mix_oos_gain": 0.00888,
+              "seq_oos_gain": -0.07299,
+              "rev_best_gain": 0.00912,
+              "delta_fwd_rev": -0.00024,
+              "n_tokens": 8814
+            },
+            {
+              "corpus": "enhg_hortus_sanitatis",
+              "mix_oos_gain": 0.00876,
+              "seq_oos_gain": -0.07303,
+              "rev_best_gain": 0.00847,
+              "delta_fwd_rev": 0.00029,
+              "n_tokens": 8814
+            },
+            {
+              "corpus": "arabic_avicenna_qanun",
+              "mix_oos_gain": 0.00859,
+              "seq_oos_gain": -0.07278,
+              "rev_best_gain": 0.00834,
+              "delta_fwd_rev": 0.00025,
+              "n_tokens": 8814
+            }
+          ]
+        },
+        "ZL_Hand3": {
+          "top3_deep": [
+            {
+              "corpus": "latin_herbal_egerton747",
+              "mix_oos_gain": 0.0078,
+              "seq_oos_gain": -0.0697,
+              "rev_best_gain": 0.00724,
+              "delta_fwd_rev": 0.00056,
+              "n_tokens": 3951
+            },
+            {
+              "corpus": "castilian_lapidario_astro",
+              "mix_oos_gain": 0.00768,
+              "seq_oos_gain": -0.07323,
+              "rev_best_gain": 0.00753,
+              "delta_fwd_rev": 0.00014,
+              "n_tokens": 3951
+            },
+            {
+              "corpus": "oldczech_herbar",
+              "mix_oos_gain": 0.00762,
+              "seq_oos_gain": -0.07079,
+              "rev_best_gain": 0.00814,
+              "delta_fwd_rev": -0.00052,
+              "n_tokens": 3951
+            }
+          ]
+        },
+        "IT_Hand3": {
+          "top3_deep": [
+            {
+              "corpus": "occitan_thesaur_pauvres",
+              "mix_oos_gain": 0.01024,
+              "seq_oos_gain": -0.07407,
+              "rev_best_gain": 0.00841,
+              "delta_fwd_rev": 0.00183,
+              "n_tokens": 3840
+            },
+            {
+              "corpus": "latin_herbal_egerton747",
+              "mix_oos_gain": 0.00985,
+              "seq_oos_gain": -0.07058,
+              "rev_best_gain": 0.00927,
+              "delta_fwd_rev": 0.00058,
+              "n_tokens": 3840
+            },
+            {
+              "corpus": "northit_bologna_ricettario",
+              "mix_oos_gain": 0.00967,
+              "seq_oos_gain": -0.07338,
+              "rev_best_gain": 0.00973,
+              "delta_fwd_rev": -6e-05,
+              "n_tokens": 3840
+            }
+          ]
+        }
+      }
+    },
+    "strict_gate_passes": [],
+    "decipherment_achieved": false
+  }
+}

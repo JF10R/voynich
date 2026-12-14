@@ -6,13 +6,14 @@ Espace reproductible pour l'étude cryptographique et structurelle du manuscrit 
 
 ## Architecture et Documents Clés
 
-- **[docs/SYNTHESE_ENIGME.md](docs/SYNTHESE_ENIGME.md)** — **Synthèse générale (`exp01`–`exp14`)** : lois établies sur `ZL` et `IT`, réfutations, banc constructif `G1`–`G8` vs Naibbe 2025 & tables physiques, cribles GPU `40x4` / `25x2`, ancres illustrées (`exp09`/`exp09b`), recettes/stégo (`exp12`), marginalia `f116v`/`f66r`/`f57v` (`exp13`) et `12` corpus *verba ignota* (`exp14`).
+- **[docs/SYNTHESE_ENIGME.md](docs/SYNTHESE_ENIGME.md)** — **Synthèse générale (`exp01`–`exp17`)** : lois établies sur `ZL` et `IT`, réfutations, banc constructif `G1`–`G9` vs Naibbe 2025 & tables physiques, cribles GPU `40x4` / `25x2`, super-unicité `Skip-CT` / `Alberti` / `Rotor-17`, automate MDL `6` couches & arbitrage causal `C1`–`C4`.
 - [docs/prior_art_ledger.md](docs/prior_art_ledger.md) — Registre audité des invariants et du cimetière d'hypothèses des deux dépôts de référence.
 - [docs/discovery/2026-12-14-voynich-open-loop.md](docs/discovery/2026-12-14-voynich-open-loop.md) — Rapport `/open-loop-discovery` Cycle-1 (sondes brutes, sources XVe s., tournoi par paires).
 - [docs/discovery/2026-12-14-cycle2-synthesis.md](docs/discovery/2026-12-14-cycle2-synthesis.md) — Rapport `/open-loop-discovery` Cycle-2 (sur les résidus `exp01`–`exp03`).
 - [src/voynich_lib.py](src/voynich_lib.py) & [tests/test_voynich_lib.py](tests/test_voynich_lib.py) — Parseur unifié `ZL3b-n`/`IT2a-n`/`tokens.tsv`, pelage morphologique en 4 couches, distance d'édition rapide, étiquettes Zodiac `299` (`&Lz`) et chargeur `12` + `40` corpus.
 - [src/voynich_hmm.py](src/voynich_hmm.py) & [tests/test_voynich_hmm.py](tests/test_voynich_hmm.py) — Moteur HMM vectorisé par lots (Forward-Backward mis à l'échelle, Baum-Welch EM, Viterbi) vérifié contre énumération exacte (`< 1e-10`).
 - [src/voynich_gpu_solver.py](src/voynich_gpu_solver.py) & [tests/test_voynich_gpu_solver.py](tests/test_voynich_gpu_solver.py) — Solveur CUDA (RTX 5070 Ti) hybride PT-MCMC 3-gramme + Sinkhorn-EM à 2 étages (1er -> 2nd ordre `j`-vectorisé, Viterbi ordre 2), anti-effondrement (`H_ratio=1,000`, `96,9 %` sur `H=4`).
+- [src/voynich_novel_algos.py](src/voynich_novel_algos.py) & [tests/test_voynich_novel_algos.py](tests/test_voynich_novel_algos.py) — Solveurs super-unicité (Skip-PPMI + GW-OT, Skip-PT-MCMC + Skip-CT-EM recuit 2 phases, Alberti 4-reg, Rotor-17), automate MDL 6 couches vectorisé & générateur `G9_PseudoLing_HPYP_Automaton`.
 
 ## Expériences reproductibles (`probes/` et `experiments/`)
 
@@ -34,6 +35,9 @@ Espace reproductible pour l'étude cryptographique et structurelle du manuscrit 
 | [experiments/exp12_recipe_templates_and_stego.py](experiments/exp12_recipe_templates_and_stego.py) | Vague 9 : recettes `$I=S` & `8` flux stégo Trithemius | `POS_CTRL_STEGO` (`+0,122/+0,131`) & `POS_CTRL_RECIPE` (`+0,226`) percent ; recettes `$I=S` (`-0,003/-0,010`) et `8` sous-flux (`S1..S8`) au niveau du nul |
 | [experiments/exp13_marginalia_gloss_cribs.py](experiments/exp13_marginalia_gloss_cribs.py) | Vague 9 : marginalia `f116v`, `f66r`, `f57v`, `f17r` | Paléographie `f116v` (`0–0,056 %` lexique) & glose `oror.sheey` nulles ; **alignement cyclique significatif `f66r.16..49` ↔ `f57v.3_+Cc` (`LCS=18 vs 14,84`, `z=+3,12`, `p=0,007`)** |
 | [experiments/exp14_g8_full_closure_vs_verba_ignota.py](experiments/exp14_g8_full_closure_vs_verba_ignota.py) | Vague 10 : clôture `G8` vs tables 2D vs `12` *verba ignota* | `G8_Cipher` (`12/17` B, `1,22–1,32 σ`) bat les tables physiques sans langage (`12×12 : 3,86 σ`, `24×24 : 2,50 σ`) et les `12` *verba ignota* (`2,96–6,62 σ`) |
+| [experiments/exp15_super_unicity_transducer.py](experiments/exp15_super_unicity_transducer.py) | Vague 12 : frontière super-unicité (`18` cellules) & `14` corpus × `3` modes | Perce `12/18` régimes (`H=16 + 30% nuls : +0,0826, z=41,8` vs `-0,0004`) ; `strict_gate_passes = 0` sur Voynich (`Mode_GW_SkipCT`, `Alberti4`, `Rotor17`) |
+| [experiments/exp16_pseudo_linguistic_grammar_induction.py](experiments/exp16_pseudo_linguistic_grammar_induction.py) | Vague 13 : automate MDL `6` couches (`24` corpus) & `G9` vs `G8b` | Voynich : `464–491` params, saut OOV `+0,34..+0,37` bit/car. (langues `-0,11..+0,13`) ; `G9` (`11/17` B, `2,45 σ`) rejoint `G8b_NorthIt` (`11/17`, `2,48 σ`) |
+| [experiments/exp17_causal_bayes_discriminator.py](experiments/exp17_causal_bayes_discriminator.py) | Vague 14 : arbitrage causal orthogonal `C1`–`C4` & Bayes factor | Tranche pour la grammaire intrinsèque `G9` (`logBF = +4,52` ZL B / `+4,02` IT B ; `k_sig_99 = 20`, `C1 ≈ 0`) contre les codes super-unicité (`k_sig_99 = 0`, `logBF = -1,7..-6,6`) |
 
 ## Reproduire
 
@@ -41,6 +45,7 @@ Espace reproductible pour l'étude cryptographique et structurelle du manuscrit 
 python D:/github/voynich/tests/test_voynich_lib.py
 python D:/github/voynich/tests/test_voynich_hmm.py
 python D:/github/voynich/tests/test_voynich_gpu_solver.py
+python D:/github/voynich/tests/test_voynich_novel_algos.py
 python D:/github/voynich/experiments/exp01_copyfit_seam.py
 python D:/github/voynich/experiments/exp02_rarity_and_boundaries.py
 python D:/github/voynich/experiments/exp03_layer_peeling_cryptanalysis.py
@@ -58,6 +63,9 @@ python D:/github/voynich/experiments/exp11_gpu_highorder_cracker.py
 python D:/github/voynich/experiments/exp12_recipe_templates_and_stego.py
 python D:/github/voynich/experiments/exp13_marginalia_gloss_cribs.py
 python D:/github/voynich/experiments/exp14_g8_full_closure_vs_verba_ignota.py
+python D:/github/voynich/experiments/exp15_super_unicity_transducer.py
+python D:/github/voynich/experiments/exp16_pseudo_linguistic_grammar_induction.py
+python D:/github/voynich/experiments/exp17_causal_bayes_discriminator.py
 ```
 
 *Attribution : les transcriptions `ZL3b-n.txt` (Zandbergen/Landini), `IT2a-n.txt` (Takahashi) et les corpus témoins conservent leurs licences d'origine (`external/voynich-research/NOTICE.md`).*
