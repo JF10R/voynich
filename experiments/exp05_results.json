@@ -1,0 +1,669 @@
+{
+  "runtime_sec": 20.1,
+  "syllable_fingerprints": {
+    "latin": {
+      "n_syls": 25000,
+      "unique_syls": 1059,
+      "mean_syl_per_word": 2.3,
+      "bits_per_syl": 8.248,
+      "top256_cov": 0.8625,
+      "imm_rep_rate": 0.00264,
+      "imm_rep_ratio": 0.371,
+      "k32_lag1_mi": 0.22442
+    },
+    "italian": {
+      "n_syls": 25000,
+      "unique_syls": 982,
+      "mean_syl_per_word": 2.07,
+      "bits_per_syl": 7.728,
+      "top256_cov": 0.9007,
+      "imm_rep_rate": 0.00244,
+      "imm_rep_ratio": 0.238,
+      "k32_lag1_mi": 0.2586
+    },
+    "occitan": {
+      "n_syls": 25000,
+      "unique_syls": 2336,
+      "mean_syl_per_word": 1.87,
+      "bits_per_syl": 8.597,
+      "top256_cov": 0.7747,
+      "imm_rep_rate": 0.0026,
+      "imm_rep_ratio": 0.255,
+      "k32_lag1_mi": 0.22699
+    },
+    "catalan": {
+      "n_syls": 25000,
+      "unique_syls": 2198,
+      "mean_syl_per_word": 1.82,
+      "bits_per_syl": 8.603,
+      "top256_cov": 0.7819,
+      "imm_rep_rate": 0.0018,
+      "imm_rep_ratio": 0.209,
+      "k32_lag1_mi": 0.24732
+    },
+    "spanish": {
+      "n_syls": 25000,
+      "unique_syls": 1134,
+      "mean_syl_per_word": 1.75,
+      "bits_per_syl": 7.865,
+      "top256_cov": 0.8794,
+      "imm_rep_rate": 0.00212,
+      "imm_rep_ratio": 0.168,
+      "k32_lag1_mi": 0.25501
+    },
+    "german": {
+      "n_syls": 16941,
+      "unique_syls": 2287,
+      "mean_syl_per_word": 1.57,
+      "bits_per_syl": 8.994,
+      "top256_cov": 0.7373,
+      "imm_rep_rate": 0.00153,
+      "imm_rep_ratio": 0.215,
+      "k32_lag1_mi": 0.18109
+    },
+    "czech": {
+      "n_syls": 25000,
+      "unique_syls": 1948,
+      "mean_syl_per_word": 1.79,
+      "bits_per_syl": 8.762,
+      "top256_cov": 0.7704,
+      "imm_rep_rate": 0.00216,
+      "imm_rep_ratio": 0.282,
+      "k32_lag1_mi": 0.18478
+    },
+    "arabic": {
+      "n_syls": 25000,
+      "unique_syls": 1495,
+      "mean_syl_per_word": 2.47,
+      "bits_per_syl": 8.422,
+      "top256_cov": 0.7766,
+      "imm_rep_rate": 0.0026,
+      "imm_rep_ratio": 0.179,
+      "k32_lag1_mi": 0.18081
+    },
+    "hebrew": {
+      "n_syls": 25000,
+      "unique_syls": 1311,
+      "mean_syl_per_word": 2.34,
+      "bits_per_syl": 8.533,
+      "top256_cov": 0.8154,
+      "imm_rep_rate": 0.00156,
+      "imm_rep_ratio": 0.24,
+      "k32_lag1_mi": 0.16273
+    },
+    "basque": {
+      "n_syls": 25000,
+      "unique_syls": 1293,
+      "mean_syl_per_word": 2.49,
+      "bits_per_syl": 7.972,
+      "top256_cov": 0.8596,
+      "imm_rep_rate": 0.00148,
+      "imm_rep_ratio": 0.123,
+      "k32_lag1_mi": 0.44097
+    },
+    "hungarian": {
+      "n_syls": 25000,
+      "unique_syls": 2484,
+      "mean_syl_per_word": 2.47,
+      "bits_per_syl": 9.309,
+      "top256_cov": 0.673,
+      "imm_rep_rate": 0.00048,
+      "imm_rep_ratio": 0.088,
+      "k32_lag1_mi": 0.17074
+    },
+    "finnish": {
+      "n_syls": 25000,
+      "unique_syls": 1441,
+      "mean_syl_per_word": 2.24,
+      "bits_per_syl": 8.493,
+      "top256_cov": 0.7944,
+      "imm_rep_rate": 0.00324,
+      "imm_rep_ratio": 0.414,
+      "k32_lag1_mi": 0.26244
+    }
+  },
+  "planted_positive_gates": {
+    "latin": {
+      "planted_oos_bit_gain": 0.22434,
+      "planted_exact_top32_recovered": 14,
+      "planted_shared_top32": 28,
+      "planted_null_mean": 0.05001,
+      "planted_z_vs_shuf": 5.02,
+      "gate_passed": true
+    },
+    "italian": {
+      "planted_oos_bit_gain": 0.13709,
+      "planted_exact_top32_recovered": 7,
+      "planted_shared_top32": 28,
+      "planted_null_mean": 0.04046,
+      "planted_z_vs_shuf": 5.39,
+      "gate_passed": true
+    },
+    "occitan": {
+      "planted_oos_bit_gain": 0.01993,
+      "planted_exact_top32_recovered": 5,
+      "planted_shared_top32": 29,
+      "planted_null_mean": 0.06224,
+      "planted_z_vs_shuf": -1.76,
+      "gate_passed": false
+    },
+    "catalan": {
+      "planted_oos_bit_gain": 0.61701,
+      "planted_exact_top32_recovered": 22,
+      "planted_shared_top32": 29,
+      "planted_null_mean": 0.11333,
+      "planted_z_vs_shuf": 22.97,
+      "gate_passed": true
+    },
+    "spanish": {
+      "planted_oos_bit_gain": 0.08512,
+      "planted_exact_top32_recovered": 13,
+      "planted_shared_top32": 26,
+      "planted_null_mean": 0.04263,
+      "planted_z_vs_shuf": 1.83,
+      "gate_passed": false
+    },
+    "german": {
+      "planted_oos_bit_gain": 0.1771,
+      "planted_exact_top32_recovered": 4,
+      "planted_shared_top32": 25,
+      "planted_null_mean": -0.03424,
+      "planted_z_vs_shuf": 9.29,
+      "gate_passed": true
+    },
+    "czech": {
+      "planted_oos_bit_gain": 0.34779,
+      "planted_exact_top32_recovered": 6,
+      "planted_shared_top32": 29,
+      "planted_null_mean": 0.10311,
+      "planted_z_vs_shuf": 4.99,
+      "gate_passed": true
+    },
+    "arabic": {
+      "planted_oos_bit_gain": 0.89965,
+      "planted_exact_top32_recovered": 13,
+      "planted_shared_top32": 26,
+      "planted_null_mean": -0.00365,
+      "planted_z_vs_shuf": 22.82,
+      "gate_passed": true
+    },
+    "hebrew": {
+      "planted_oos_bit_gain": 0.54536,
+      "planted_exact_top32_recovered": 6,
+      "planted_shared_top32": 25,
+      "planted_null_mean": 0.06429,
+      "planted_z_vs_shuf": 26.34,
+      "gate_passed": true
+    },
+    "basque": {
+      "planted_oos_bit_gain": 0.69397,
+      "planted_exact_top32_recovered": 11,
+      "planted_shared_top32": 30,
+      "planted_null_mean": 0.19986,
+      "planted_z_vs_shuf": 8.12,
+      "gate_passed": true
+    },
+    "hungarian": {
+      "planted_oos_bit_gain": 0.895,
+      "planted_exact_top32_recovered": 11,
+      "planted_shared_top32": 25,
+      "planted_null_mean": 0.15914,
+      "planted_z_vs_shuf": 10.25,
+      "gate_passed": true
+    },
+    "finnish": {
+      "planted_oos_bit_gain": 0.27581,
+      "planted_exact_top32_recovered": 1,
+      "planted_shared_top32": 26,
+      "planted_null_mean": 0.12416,
+      "planted_z_vs_shuf": 3.43,
+      "gate_passed": false
+    }
+  },
+  "voynich_vs_12_languages": {
+    "ZL_H2": {
+      "latin": {
+        "oos_bit_gain": -0.54122,
+        "null_mean": -0.05761,
+        "z_vs_shuf": -23.58,
+        "passed": false
+      },
+      "italian": {
+        "oos_bit_gain": -0.33472,
+        "null_mean": -0.02466,
+        "z_vs_shuf": -21.96,
+        "passed": false
+      },
+      "occitan": {
+        "oos_bit_gain": -0.47928,
+        "null_mean": -0.06349,
+        "z_vs_shuf": -29.03,
+        "passed": false
+      },
+      "catalan": {
+        "oos_bit_gain": -0.4269,
+        "null_mean": -0.07161,
+        "z_vs_shuf": -11.77,
+        "passed": false
+      },
+      "spanish": {
+        "oos_bit_gain": -0.35915,
+        "null_mean": -0.0429,
+        "z_vs_shuf": -18.33,
+        "passed": false
+      },
+      "german": {
+        "oos_bit_gain": -0.08932,
+        "null_mean": -0.09338,
+        "z_vs_shuf": 0.14,
+        "passed": false
+      },
+      "czech": {
+        "oos_bit_gain": -0.13674,
+        "null_mean": -0.07225,
+        "z_vs_shuf": -3.34,
+        "passed": false
+      },
+      "arabic": {
+        "oos_bit_gain": -0.55328,
+        "null_mean": -0.09279,
+        "z_vs_shuf": -13.06,
+        "passed": false
+      },
+      "hebrew": {
+        "oos_bit_gain": -0.29509,
+        "null_mean": -0.09663,
+        "z_vs_shuf": -10.85,
+        "passed": false
+      },
+      "basque": {
+        "oos_bit_gain": -0.68319,
+        "null_mean": -0.05304,
+        "z_vs_shuf": -42.81,
+        "passed": false
+      },
+      "hungarian": {
+        "oos_bit_gain": -0.04764,
+        "null_mean": -0.10122,
+        "z_vs_shuf": 1.47,
+        "passed": false
+      },
+      "finnish": {
+        "oos_bit_gain": -0.28107,
+        "null_mean": -0.05514,
+        "z_vs_shuf": -16.38,
+        "passed": false
+      }
+    },
+    "ZL_H3": {
+      "latin": {
+        "oos_bit_gain": -0.58431,
+        "null_mean": -0.057,
+        "z_vs_shuf": -20.4,
+        "passed": false
+      },
+      "italian": {
+        "oos_bit_gain": -0.1827,
+        "null_mean": -0.02137,
+        "z_vs_shuf": -8.35,
+        "passed": false
+      },
+      "occitan": {
+        "oos_bit_gain": -0.44517,
+        "null_mean": -0.06291,
+        "z_vs_shuf": -10.09,
+        "passed": false
+      },
+      "catalan": {
+        "oos_bit_gain": -0.37185,
+        "null_mean": -0.0699,
+        "z_vs_shuf": -21.49,
+        "passed": false
+      },
+      "spanish": {
+        "oos_bit_gain": -0.64466,
+        "null_mean": -0.05714,
+        "z_vs_shuf": -20.18,
+        "passed": false
+      },
+      "german": {
+        "oos_bit_gain": -0.05178,
+        "null_mean": -0.10456,
+        "z_vs_shuf": 1.99,
+        "passed": false
+      },
+      "czech": {
+        "oos_bit_gain": 0.07468,
+        "null_mean": -0.07552,
+        "z_vs_shuf": 6.22,
+        "passed": true
+      },
+      "arabic": {
+        "oos_bit_gain": -0.49075,
+        "null_mean": -0.11755,
+        "z_vs_shuf": -12.86,
+        "passed": false
+      },
+      "hebrew": {
+        "oos_bit_gain": -0.25499,
+        "null_mean": -0.10072,
+        "z_vs_shuf": -4.98,
+        "passed": false
+      },
+      "basque": {
+        "oos_bit_gain": -0.77701,
+        "null_mean": -0.05677,
+        "z_vs_shuf": -43.22,
+        "passed": false
+      },
+      "hungarian": {
+        "oos_bit_gain": 0.03103,
+        "null_mean": -0.10539,
+        "z_vs_shuf": 8.7,
+        "passed": true
+      },
+      "finnish": {
+        "oos_bit_gain": -0.34967,
+        "null_mean": -0.08865,
+        "z_vs_shuf": -12.67,
+        "passed": false
+      }
+    },
+    "IT_H2": {
+      "latin": {
+        "oos_bit_gain": -0.50038,
+        "null_mean": -0.05155,
+        "z_vs_shuf": -17.15,
+        "passed": false
+      },
+      "italian": {
+        "oos_bit_gain": -0.34854,
+        "null_mean": -0.02132,
+        "z_vs_shuf": -17.94,
+        "passed": false
+      },
+      "occitan": {
+        "oos_bit_gain": -0.56553,
+        "null_mean": -0.06024,
+        "z_vs_shuf": -32.03,
+        "passed": false
+      },
+      "catalan": {
+        "oos_bit_gain": -0.43221,
+        "null_mean": -0.04707,
+        "z_vs_shuf": -14.5,
+        "passed": false
+      },
+      "spanish": {
+        "oos_bit_gain": -0.46196,
+        "null_mean": -0.05525,
+        "z_vs_shuf": -17.42,
+        "passed": false
+      },
+      "german": {
+        "oos_bit_gain": -0.13881,
+        "null_mean": -0.09799,
+        "z_vs_shuf": -0.78,
+        "passed": false
+      },
+      "czech": {
+        "oos_bit_gain": -0.05477,
+        "null_mean": -0.08384,
+        "z_vs_shuf": 1.01,
+        "passed": false
+      },
+      "arabic": {
+        "oos_bit_gain": -0.54846,
+        "null_mean": -0.09212,
+        "z_vs_shuf": -16.91,
+        "passed": false
+      },
+      "hebrew": {
+        "oos_bit_gain": -0.14451,
+        "null_mean": -0.10152,
+        "z_vs_shuf": -1.09,
+        "passed": false
+      },
+      "basque": {
+        "oos_bit_gain": -0.74689,
+        "null_mean": -0.04996,
+        "z_vs_shuf": -26.69,
+        "passed": false
+      },
+      "hungarian": {
+        "oos_bit_gain": -0.13127,
+        "null_mean": -0.08936,
+        "z_vs_shuf": -1.7,
+        "passed": false
+      },
+      "finnish": {
+        "oos_bit_gain": -0.24301,
+        "null_mean": -0.06226,
+        "z_vs_shuf": -8.2,
+        "passed": false
+      }
+    },
+    "IT_H3": {
+      "latin": {
+        "oos_bit_gain": -0.45234,
+        "null_mean": -0.07651,
+        "z_vs_shuf": -23.81,
+        "passed": false
+      },
+      "italian": {
+        "oos_bit_gain": -0.43816,
+        "null_mean": -0.04099,
+        "z_vs_shuf": -23.33,
+        "passed": false
+      },
+      "occitan": {
+        "oos_bit_gain": -0.39726,
+        "null_mean": -0.06629,
+        "z_vs_shuf": -11.65,
+        "passed": false
+      },
+      "catalan": {
+        "oos_bit_gain": -0.48038,
+        "null_mean": -0.08915,
+        "z_vs_shuf": -14.13,
+        "passed": false
+      },
+      "spanish": {
+        "oos_bit_gain": -0.47634,
+        "null_mean": -0.04769,
+        "z_vs_shuf": -33.31,
+        "passed": false
+      },
+      "german": {
+        "oos_bit_gain": -0.21247,
+        "null_mean": -0.09661,
+        "z_vs_shuf": -4.83,
+        "passed": false
+      },
+      "czech": {
+        "oos_bit_gain": -0.05696,
+        "null_mean": -0.07982,
+        "z_vs_shuf": 1.0,
+        "passed": false
+      },
+      "arabic": {
+        "oos_bit_gain": -0.69279,
+        "null_mean": -0.0794,
+        "z_vs_shuf": -20.52,
+        "passed": false
+      },
+      "hebrew": {
+        "oos_bit_gain": -0.217,
+        "null_mean": -0.10829,
+        "z_vs_shuf": -2.87,
+        "passed": false
+      },
+      "basque": {
+        "oos_bit_gain": -0.88796,
+        "null_mean": -0.05464,
+        "z_vs_shuf": -40.5,
+        "passed": false
+      },
+      "hungarian": {
+        "oos_bit_gain": -0.21435,
+        "null_mean": -0.10361,
+        "z_vs_shuf": -5.28,
+        "passed": false
+      },
+      "finnish": {
+        "oos_bit_gain": -0.43969,
+        "null_mean": -0.06441,
+        "z_vs_shuf": -12.26,
+        "passed": false
+      }
+    },
+    "TSV_H2": {
+      "latin": {
+        "oos_bit_gain": -0.58532,
+        "null_mean": -0.05595,
+        "z_vs_shuf": -25.35,
+        "passed": false
+      },
+      "italian": {
+        "oos_bit_gain": -0.42195,
+        "null_mean": -0.02246,
+        "z_vs_shuf": -34.69,
+        "passed": false
+      },
+      "occitan": {
+        "oos_bit_gain": -0.4134,
+        "null_mean": -0.06717,
+        "z_vs_shuf": -22.95,
+        "passed": false
+      },
+      "catalan": {
+        "oos_bit_gain": -0.37201,
+        "null_mean": -0.06305,
+        "z_vs_shuf": -16.31,
+        "passed": false
+      },
+      "spanish": {
+        "oos_bit_gain": -0.56857,
+        "null_mean": -0.03669,
+        "z_vs_shuf": -29.97,
+        "passed": false
+      },
+      "german": {
+        "oos_bit_gain": -0.16681,
+        "null_mean": -0.09973,
+        "z_vs_shuf": -1.73,
+        "passed": false
+      },
+      "czech": {
+        "oos_bit_gain": -0.08521,
+        "null_mean": -0.09124,
+        "z_vs_shuf": 0.22,
+        "passed": false
+      },
+      "arabic": {
+        "oos_bit_gain": -0.62001,
+        "null_mean": -0.09054,
+        "z_vs_shuf": -21.39,
+        "passed": false
+      },
+      "hebrew": {
+        "oos_bit_gain": -0.28446,
+        "null_mean": -0.10686,
+        "z_vs_shuf": -9.14,
+        "passed": false
+      },
+      "basque": {
+        "oos_bit_gain": -0.67772,
+        "null_mean": -0.06482,
+        "z_vs_shuf": -31.47,
+        "passed": false
+      },
+      "hungarian": {
+        "oos_bit_gain": -0.0998,
+        "null_mean": -0.0986,
+        "z_vs_shuf": -0.07,
+        "passed": false
+      },
+      "finnish": {
+        "oos_bit_gain": -0.21652,
+        "null_mean": -0.06637,
+        "z_vs_shuf": -4.97,
+        "passed": false
+      }
+    },
+    "TSV_H3": {
+      "latin": {
+        "oos_bit_gain": -0.47666,
+        "null_mean": -0.08061,
+        "z_vs_shuf": -11.65,
+        "passed": false
+      },
+      "italian": {
+        "oos_bit_gain": -0.41056,
+        "null_mean": -0.0232,
+        "z_vs_shuf": -19.36,
+        "passed": false
+      },
+      "occitan": {
+        "oos_bit_gain": -0.4284,
+        "null_mean": -0.0622,
+        "z_vs_shuf": -12.44,
+        "passed": false
+      },
+      "catalan": {
+        "oos_bit_gain": -0.45578,
+        "null_mean": -0.06176,
+        "z_vs_shuf": -20.63,
+        "passed": false
+      },
+      "spanish": {
+        "oos_bit_gain": -0.32681,
+        "null_mean": -0.04638,
+        "z_vs_shuf": -16.53,
+        "passed": false
+      },
+      "german": {
+        "oos_bit_gain": -0.11586,
+        "null_mean": -0.10366,
+        "z_vs_shuf": -0.43,
+        "passed": false
+      },
+      "czech": {
+        "oos_bit_gain": -0.11155,
+        "null_mean": -0.08501,
+        "z_vs_shuf": -1.37,
+        "passed": false
+      },
+      "arabic": {
+        "oos_bit_gain": -0.54311,
+        "null_mean": -0.09222,
+        "z_vs_shuf": -16.12,
+        "passed": false
+      },
+      "hebrew": {
+        "oos_bit_gain": -0.37255,
+        "null_mean": -0.08511,
+        "z_vs_shuf": -9.55,
+        "passed": false
+      },
+      "basque": {
+        "oos_bit_gain": -0.75588,
+        "null_mean": -0.0268,
+        "z_vs_shuf": -29.12,
+        "passed": false
+      },
+      "hungarian": {
+        "oos_bit_gain": -0.1947,
+        "null_mean": -0.07162,
+        "z_vs_shuf": -5.05,
+        "passed": false
+      },
+      "finnish": {
+        "oos_bit_gain": -0.2436,
+        "null_mean": -0.05922,
+        "z_vs_shuf": -9.52,
+        "passed": false
+      }
+    }
+  }
+}
