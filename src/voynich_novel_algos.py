@@ -1827,6 +1827,24 @@ def train_g9_pseudoling_even(
             if len(cur_ce) >= 2:
                 ce_segs.append(cur_ce)
 
+    # Neighbour (seam) ratio P(first | prev last) / P(first), same-segment pairs, add-0.5 smoothed
+    pair_cnt: Counter[tuple[str, str]] = Counter()
+    for pg in even_pgs:
+        for ln in pg["lines"]:
+            bset = set(ln["break_after"])
+            for i in range(len(ln["words"]) - 1):
+                if i not in bset:
+                    pair_cnt[(ln["words"][i][-1], ln["words"][i + 1][0])] += 1
+    n_pair = sum(pair_cnt.values())
+    last_cnt, first_cnt = Counter(), Counter()
+    for (a, b), c in pair_cnt.items():
+        last_cnt[a] += c
+        first_cnt[b] += c
+    seam_ratio = {
+        a: {b: ((pair_cnt[(a, b)] + 0.5 * first_cnt[b] / n_pair) / (last_cnt[a] + 0.5)) / (first_cnt[b] / n_pair) for b in first_cnt}
+        for a in last_cnt
+    }
+
     # Unsupervised 8-state cadence HMM over top-192 (core_skel, end_skel) + 1 rare bin
     ce_cnt = Counter(ce for seg in ce_segs for ce in seg)
     top_ce = [ce for ce, _ in ce_cnt.most_common(192)]
@@ -1884,6 +1902,7 @@ def train_g9_pseudoling_even(
         "p_innov": p_innov,
         "slot_automaton": slot_auto,
         "macro_class_fn": macro_class,
+        "seam_ratio": seam_ratio,
     }
 
 
@@ -1901,8 +1920,14 @@ def simulate_g9_pseudoling(
     g9_model: dict,
     rng: random.Random,
     reset_each_line: bool = True,
+    seam_beta: float = 0.0,
+    seam_tries: int = 12,
 ) -> list[dict]:
-    """Generate held-out Odd pages via zero-language G9_PseudoLing_HPYP_Automaton."""
+    """Generate held-out Odd pages via zero-language G9_PseudoLing_HPYP_Automaton.
+
+    seam_beta > 0: each non-initial word is redrawn (up to seam_tries) until accepted with
+    probability (P(first|prev last)/P(first))**beta / max; 0 keeps the original generator exactly.
+    """
     from experiments.exp04_bimodal_scribe_benchmark import sample_one
     from experiments.exp07_g7_stateful_cipher_closure import _apply_glue
     from experiments.exp14_g8_full_closure_vs_verba_ignota import realize_g8_word
@@ -1944,128 +1969,140 @@ def simulate_g9_pseudoling(
             rare_prev: str | None = None
 
             for i in range(n_toks):
-                is_first = i == 0
-                is_after_b = (i - 1) in bset
-                is_pre_b = i in bset
-                is_full_last = (i == n_toks - 1) and (not ln["is_para_end"]) and n_toks >= 4
-                is_edge_clip = is_pre_b or (i == n_toks - 1 and not ln["is_para_end"])
-                is_boundary = is_first or is_after_b or is_pre_b or (i == n_toks - 1)
-                pos_key = "start" if (is_first or is_after_b) else ("end" if is_boundary else "mid")
+                snap = (cur_state, sticky_g, prev_cs, rare_prev, len(folio_cache))
+                use_seam = seam_beta > 0 and i > 0 and (i - 1) not in set(ln["break_after"])
+                for attempt in range((seam_tries if use_seam else 1) + 1):
+                    if len(ws) > i:
+                        if not use_seam or attempt == seam_tries:
+                            break
+                        row = g9_model["seam_ratio"].get(ws[i - 1][-1])
+                        if not row or rng.random() < (row.get(ws[i][0], 1.0) / max(row.values())) ** seam_beta:
+                            break
+                        ws.pop()
+                        cur_state, sticky_g, prev_cs, rare_prev = snap[:4]
+                        del folio_cache[snap[4]:]
+                    is_first = i == 0
+                    is_after_b = (i - 1) in bset
+                    is_pre_b = i in bset
+                    is_full_last = (i == n_toks - 1) and (not ln["is_para_end"]) and n_toks >= 4
+                    is_edge_clip = is_pre_b or (i == n_toks - 1 and not ln["is_para_end"])
+                    is_boundary = is_first or is_after_b or is_pre_b or (i == n_toks - 1)
+                    pos_key = "start" if (is_first or is_after_b) else ("end" if is_boundary else "mid")
 
-                if is_first or is_after_b:
-                    sticky_g = None
-                    prev_cs = None
-                    rare_prev = None
+                    if is_first or is_after_b:
+                        sticky_g = None
+                        prev_cs = None
+                        rare_prev = None
 
-                # Advance 8-state latent cadence HMM
-                t_wts = (A_cad[cur_state] * (0.45 + 0.55 * folio_tilt)).tolist()
-                cur_state = int(rng.choices(range(8), weights=t_wts)[0])
+                    # Advance 8-state latent cadence HMM
+                    t_wts = (A_cad[cur_state] * (0.45 + 0.55 * folio_tilt)).tolist()
+                    cur_state = int(rng.choices(range(8), weights=t_wts)[0])
 
-                # Boundary or exact rare-echo branch
-                if is_full_last:
-                    prev_c = ws[-1][-1] if (ws and i > 0 and (i - 1) not in bset) else ""
-                    smp_fl = g9_model["full_last_by_prev_end"].get(prev_c) or g9_model["full_last_words_smp"]
-                    w = sample_one(*smp_fl, rng)
-                    if rng.random() < p_innov["end"]:
-                        w = _mutate_slot_novel_word(sample_auto(rng), rng, "end")
-                        if rng.random() < 0.21 and not w.endswith("m"):
-                            w = (w[:-1] if len(w) >= 3 and w[-1] in ("y", "n", "r", "l") else w) + "am"
-                    ws.append(w)
-                    continue
+                    # Boundary or exact rare-echo branch
+                    if is_full_last:
+                        prev_c = ws[-1][-1] if (ws and i > 0 and (i - 1) not in bset) else ""
+                        smp_fl = g9_model["full_last_by_prev_end"].get(prev_c) or g9_model["full_last_words_smp"]
+                        w = sample_one(*smp_fl, rng)
+                        if rng.random() < p_innov["end"]:
+                            w = _mutate_slot_novel_word(sample_auto(rng), rng, "end")
+                            if rng.random() < 0.21 and not w.endswith("m"):
+                                w = (w[:-1] if len(w) >= 3 and w[-1] in ("y", "n", "r", "l") else w) + "am"
+                        ws.append(w)
+                        continue
 
-                if not is_boundary and rare_prev is not None and rng.random() < g9_model["rare_echo_prob"] * 1.15:
-                    ws.append(rare_prev)
-                    rare_prev = None
-                    continue
+                    if not is_boundary and rare_prev is not None and rng.random() < g9_model["rare_echo_prob"] * 1.15:
+                        ws.append(rare_prev)
+                        rare_prev = None
+                        continue
 
-                # Select (cs, es) from cadence state conditioned on surface seam & sticky gallows
-                if is_first:
-                    if rng.random() < p_innov["start"]:
-                        w = _mutate_slot_novel_word(sample_auto(rng), rng, "start")
+                    # Select (cs, es) from cadence state conditioned on surface seam & sticky gallows
+                    if is_first:
+                        if rng.random() < p_innov["start"]:
+                            w = _mutate_slot_novel_word(sample_auto(rng), rng, "start")
+                        else:
+                            ekey = "para_start" if ln["is_para_start"] else "line_start"
+                            w = sample_one(*g9_model["edge_init_smp"][ekey], rng)
+                        sk = peel_skeleton(w, is_line_first=True, is_para_start=ln["is_para_start"])
+                        prev_cs = sk["core_skel"]
+                        g = extract_gallows(w)
+                        if g in ("k", "t"):
+                            sticky_g = g
+                        ws.append(w)
+                        continue
+
+                    if is_after_b:
+                        if rng.random() < p_innov["start"]:
+                            w = _mutate_slot_novel_word(sample_auto(rng), rng, "start")
+                        else:
+                            w = sample_one(*g9_model["edge_init_smp"]["post_break"], rng)
+                        sk = peel_skeleton(w, is_line_first=True)
+                        prev_cs = sk["core_skel"]
+                        g = extract_gallows(w)
+                        if g in ("k", "t"):
+                            sticky_g = g
+                        ws.append(w)
+                        continue
+
+                    if is_pre_b or (i == n_toks - 1):
+                        if rng.random() < p_innov["end"]:
+                            w = _mutate_slot_novel_word(sample_auto(rng), rng, "end")
+                        else:
+                            ekey = "pre_break" if is_pre_b else "para_end"
+                            w = sample_one(*g9_model["edge_final_smp"][ekey], rng)
+                        ws.append(w)
+                        continue
+
+                    # Mid-line: Draw from folio cache or 8-state cadence HMM + HPYP crystallized vs slot-automaton
+                    if rng.random() < p_innov["mid"]:
+                        w = sample_auto(rng)
+                        cs = peel_skeleton(w)["core_skel"]
+                    elif folio_cache and rng.random() < 0.14:
+                        prev_w = ws[-1]
+                        seam_tbl = w0_seam.get((prev_w[-1], macro_fn(prev_w)), {})
+                        cands_fc = rng.sample(folio_cache, min(4, len(folio_cache)))
+                        wts_fc = [math.exp(0.8 * seam_tbl.get(cw[0], 0.0)) for cw in cands_fc]
+                        w = rng.choices(cands_fc, weights=wts_fc)[0]
+                        cs = peel_skeleton(w)["core_skel"]
                     else:
-                        ekey = "para_start" if ln["is_para_start"] else "line_start"
-                        w = sample_one(*g9_model["edge_init_smp"][ekey], rng)
-                    sk = peel_skeleton(w, is_line_first=True, is_para_start=ln["is_para_start"])
-                    prev_cs = sk["core_skel"]
+                        prev_w = ws[-1]
+                        pe = prev_w[-1]
+                        pm = macro_fn(prev_w)
+                        seam_tbl = w0_seam.get((pe, pm), {})
+                        # Sample 10 candidate skeletons from current latent state E_cad[:, cur_state] and reweight by seam/sticky/edit
+                        cand_idx = rng.choices(range(len(ce_list)), weights=E_cad[:, cur_state].tolist(), k=10)
+                        cand_scores = []
+                        cand_ces = []
+                        for idx_ce in cand_idx:
+                            ce = ce_list[idx_ce]
+                            if ce[0] == "__RARE__":
+                                ce = rng.choices(g9_model["rare_ce_items"], weights=g9_model["rare_ce_wts"])[0]
+                            cand_ces.append(ce)
+                            lc = lead_char.get(ce[0], "a")
+                            sc = math.exp(1.15 * seam_tbl.get(lc, 0.0))
+                            if prev_cs is not None and fast_edit_le2(prev_cs, ce[0]) <= 1:
+                                sc *= 2.4
+                            if sticky_g is not None and sticky_g in ce[0]:
+                                sc *= 1.8
+                            cand_scores.append(max(1e-6, sc))
+                        cs, es = rng.choices(cand_ces, weights=cand_scores)[0]
+
+                        smp_w = whole_pos_smp.get(("mid", (cs, es))) or whole_all_smp.get((cs, es))
+                        if smp_w:
+                            w = sample_one(*smp_w, rng)
+                        else:
+                            jsmp = g9_model["joint_seam_full"].get((pe, pm)) or g9_model["joint_seam_base"].get(pe)
+                            pref = sample_one(*jsmp, rng)[0] if jsmp else "-"
+                            w = realize_g8_word(pref, cs, es, g9_model, e_bias, is_edge_clip, False, rng)
+                            w = _apply_glue(w, is_first, is_edge_clip, g9_model, rng)
+
+                    ws.append(w)
+                    if len(folio_cache) < 24 and rng.random() < 0.35:
+                        folio_cache.append(w)
+                    prev_cs = cs
                     g = extract_gallows(w)
                     if g in ("k", "t"):
                         sticky_g = g
-                    ws.append(w)
-                    continue
-
-                if is_after_b:
-                    if rng.random() < p_innov["start"]:
-                        w = _mutate_slot_novel_word(sample_auto(rng), rng, "start")
-                    else:
-                        w = sample_one(*g9_model["edge_init_smp"]["post_break"], rng)
-                    sk = peel_skeleton(w, is_line_first=True)
-                    prev_cs = sk["core_skel"]
-                    g = extract_gallows(w)
-                    if g in ("k", "t"):
-                        sticky_g = g
-                    ws.append(w)
-                    continue
-
-                if is_pre_b or (i == n_toks - 1):
-                    if rng.random() < p_innov["end"]:
-                        w = _mutate_slot_novel_word(sample_auto(rng), rng, "end")
-                    else:
-                        ekey = "pre_break" if is_pre_b else "para_end"
-                        w = sample_one(*g9_model["edge_final_smp"][ekey], rng)
-                    ws.append(w)
-                    continue
-
-                # Mid-line: Draw from folio cache or 8-state cadence HMM + HPYP crystallized vs slot-automaton
-                if rng.random() < p_innov["mid"]:
-                    w = sample_auto(rng)
-                    cs = peel_skeleton(w)["core_skel"]
-                elif folio_cache and rng.random() < 0.14:
-                    prev_w = ws[-1]
-                    seam_tbl = w0_seam.get((prev_w[-1], macro_fn(prev_w)), {})
-                    cands_fc = rng.sample(folio_cache, min(4, len(folio_cache)))
-                    wts_fc = [math.exp(0.8 * seam_tbl.get(cw[0], 0.0)) for cw in cands_fc]
-                    w = rng.choices(cands_fc, weights=wts_fc)[0]
-                    cs = peel_skeleton(w)["core_skel"]
-                else:
-                    prev_w = ws[-1]
-                    pe = prev_w[-1]
-                    pm = macro_fn(prev_w)
-                    seam_tbl = w0_seam.get((pe, pm), {})
-                    # Sample 10 candidate skeletons from current latent state E_cad[:, cur_state] and reweight by seam/sticky/edit
-                    cand_idx = rng.choices(range(len(ce_list)), weights=E_cad[:, cur_state].tolist(), k=10)
-                    cand_scores = []
-                    cand_ces = []
-                    for idx_ce in cand_idx:
-                        ce = ce_list[idx_ce]
-                        if ce[0] == "__RARE__":
-                            ce = rng.choices(g9_model["rare_ce_items"], weights=g9_model["rare_ce_wts"])[0]
-                        cand_ces.append(ce)
-                        lc = lead_char.get(ce[0], "a")
-                        sc = math.exp(1.15 * seam_tbl.get(lc, 0.0))
-                        if prev_cs is not None and fast_edit_le2(prev_cs, ce[0]) <= 1:
-                            sc *= 2.4
-                        if sticky_g is not None and sticky_g in ce[0]:
-                            sc *= 1.8
-                        cand_scores.append(max(1e-6, sc))
-                    cs, es = rng.choices(cand_ces, weights=cand_scores)[0]
-
-                    smp_w = whole_pos_smp.get(("mid", (cs, es))) or whole_all_smp.get((cs, es))
-                    if smp_w:
-                        w = sample_one(*smp_w, rng)
-                    else:
-                        jsmp = g9_model["joint_seam_full"].get((pe, pm)) or g9_model["joint_seam_base"].get(pe)
-                        pref = sample_one(*jsmp, rng)[0] if jsmp else "-"
-                        w = realize_g8_word(pref, cs, es, g9_model, e_bias, is_edge_clip, False, rng)
-                        w = _apply_glue(w, is_first, is_edge_clip, g9_model, rng)
-
-                ws.append(w)
-                if len(folio_cache) < 24 and rng.random() < 0.35:
-                    folio_cache.append(w)
-                prev_cs = cs
-                g = extract_gallows(w)
-                if g in ("k", "t"):
-                    sticky_g = g
-                rare_prev = w if (not is_boundary and g9_model["freq_even"].get(w, 0) <= 5) else None
+                    rare_prev = w if (not is_boundary and g9_model["freq_even"].get(w, 0) <= 5) else None
 
             sim_lines.append({**ln, "words": ws})
         out_pages.append({"page": pg["page"], "lines": sim_lines})
