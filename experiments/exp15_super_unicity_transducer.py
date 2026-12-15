@@ -29,7 +29,7 @@ from pathlib import Path
 import numpy as np
 import torch
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import IT_PATH, ZL_PATH, is_clean_eva, load_historical_words, load_ivtff, load_tokens_tsv, peel_skeleton
@@ -55,7 +55,7 @@ from experiments.exp04_bimodal_scribe_benchmark import extract_subcorpus_layout
 from experiments.exp08_homophonic_hmm_40corpora import strip_accents_base, universal_syllabify_word
 from experiments.exp14_g8_full_closure_vs_verba_ignota import simulate_g8_null, train_g8_even
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp15_results.json")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp15_results.json")
 
 CORPORA_14 = [
     "latin_herbal_egerton747",

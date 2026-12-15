@@ -24,7 +24,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import (
@@ -43,7 +43,7 @@ from experiments.exp03_layer_peeling_cryptanalysis import (
     mi_np,
 )
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp05_results.json")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp05_results.json")
 VOWELS = set("aeiouyáéíóúýäöüàèìòùěůâêîôûãõőűı")
 
 

@@ -24,7 +24,7 @@ import time
 from collections import Counter
 from pathlib import Path
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import IT_PATH, ZL_PATH, Corpus, is_clean_eva, load_ivtff, peel_skeleton
@@ -35,8 +35,8 @@ from experiments.exp09_rosetta_zodiac_and_cribs import (
     to_7class_skel,
 )
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp09b_results.json")
-NAMES_DIR = Path("D:/github/voynich/external/lets_crack_voynich/data/names")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp09b_results.json")
+NAMES_DIR = (Path(__file__).resolve().parents[1] / "external/lets_crack_voynich/data/names")
 
 
 def _pre_extract_cores(words: list[str]) -> list[str]:

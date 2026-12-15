@@ -32,7 +32,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import (
@@ -63,8 +63,8 @@ from experiments.exp08_homophonic_hmm_40corpora import (
     universal_syllabify_word,
 )
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp10_results.json")
-EXP08_PATH = Path("D:/github/voynich/experiments/exp08_results.json")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp10_results.json")
+EXP08_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp08_results.json")
 TARGET_FOLIOS = {"f1v", "f3v", "f75v", "f88v", "f103v"}
 
 

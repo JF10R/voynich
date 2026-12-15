@@ -15,8 +15,8 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-ZL_PATH = Path("D:/github/voynich/external/lets_crack_voynich/data/ZL3b-n.txt")
-OUT_PATH = Path("D:/github/voynich/probes/phase1_anomalies_out.json")
+ZL_PATH = (Path(__file__).resolve().parents[1] / "external/lets_crack_voynich/data/ZL3b-n.txt")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "probes/phase1_anomalies_out.json")
 
 HEADER_RE = re.compile(r"^<(f[^.>]+)>\s+<!\s*(.*?)>\s*$")
 LOCUS_RE = re.compile(r"^<(f[^.>]+)\.(\d+),([^>]+)>\s+(.*)$")

@@ -30,7 +30,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import (
@@ -59,7 +59,7 @@ from experiments.exp08_homophonic_hmm_40corpora import (
     universal_syllabify_word,
 )
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp08b_results.json")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp08b_results.json")
 G_WORKERS = min(6, max(1, (os.cpu_count() or 4) - 2))
 
 

@@ -25,7 +25,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import (
@@ -43,7 +43,7 @@ from src.voynich_lib import (
 )
 from experiments.exp03_layer_peeling_cryptanalysis import first_char_group, last_char_group, mi_np
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp04_results.json")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp04_results.json")
 
 
 def extract_subcorpus_layout(corpus: Corpus, lang_filter: str) -> tuple[list[dict], list[dict]]:

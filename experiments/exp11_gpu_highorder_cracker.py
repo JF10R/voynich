@@ -24,7 +24,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import (
@@ -64,7 +64,7 @@ from experiments.exp10_viterbi_readout_and_bounds import (
     segment_dp_lexicon,
 )
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp11_results.json")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp11_results.json")
 TARGET_FOLIOS = ("f1v", "f3v", "f75v", "f88v", "f103v")
 
 LANG_25: tuple[str, ...] = (

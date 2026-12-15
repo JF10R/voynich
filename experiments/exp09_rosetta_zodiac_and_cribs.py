@@ -20,7 +20,7 @@ import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import (
@@ -33,9 +33,9 @@ from src.voynich_lib import (
     peel_skeleton,
 )
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp09_results.json")
-PLANTS_DIR = Path("D:/github/voynich/external/lets_crack_voynich/data/plants")
-NAMES_DIR = Path("D:/github/voynich/external/lets_crack_voynich/data/names")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp09_results.json")
+PLANTS_DIR = (Path(__file__).resolve().parents[1] / "external/lets_crack_voynich/data/plants")
+NAMES_DIR = (Path(__file__).resolve().parents[1] / "external/lets_crack_voynich/data/names")
 
 # Broad 7-class medieval consonantal reduction (0..6, 7=vowel/ignore)
 CONS_CLASS_MAP: dict[str, int] = {}

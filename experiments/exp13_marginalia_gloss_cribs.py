@@ -28,7 +28,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import (
@@ -56,7 +56,7 @@ from experiments.exp08_homophonic_hmm_40corpora import strip_accents_base, unive
 from experiments.exp10_viterbi_readout_and_bounds import build_char_trigram_lm, char_trigram_xent
 from experiments.exp12_recipe_templates_and_stego import extract_starred_recipes
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp13_results.json")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp13_results.json")
 
 
 def f116v_paleo_translit(w: str) -> str:

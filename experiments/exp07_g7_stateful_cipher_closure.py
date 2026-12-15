@@ -28,7 +28,7 @@ import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import (
@@ -55,10 +55,8 @@ from experiments.exp06_unified_scribe_closure import (
     realize_unified_word,
 )
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp07_results.json")
-NAIBBE_CSV_PATH = Path(
-    "D:/github/voynich/external/lets_crack_voynich/data/naibbe/references/naibbe_tables.csv"
-)
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp07_results.json")
+NAIBBE_CSV_PATH = (Path(__file__).resolve().parents[1] / "external/lets_crack_voynich/data/naibbe/references/naibbe_tables.csv")
 
 
 def train_g7_even(even_pgs: list[dict], tsv_unglued_by_page: dict[str, list[str]]) -> dict:

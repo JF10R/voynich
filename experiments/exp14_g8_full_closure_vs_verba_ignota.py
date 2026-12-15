@@ -30,7 +30,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import (
@@ -61,7 +61,7 @@ from experiments.exp07_g7_stateful_cipher_closure import (
     train_g7_even,
 )
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp14_results.json")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp14_results.json")
 MAGIC_DIR = DATA_DIR / "controls" / "magic"
 
 

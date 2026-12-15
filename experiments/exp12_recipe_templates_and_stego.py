@@ -28,7 +28,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import (
@@ -58,7 +58,7 @@ from experiments.exp04_bimodal_scribe_benchmark import extract_subcorpus_layout
 from experiments.exp07_g7_stateful_cipher_closure import simulate_g7_null, train_g7_even
 from experiments.exp08_homophonic_hmm_40corpora import strip_accents_base, universal_syllabify_word
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp12_results.json")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp12_results.json")
 
 RECIPE_6_LANGS: tuple[str, ...] = (
     "northit_bologna_ricettario",

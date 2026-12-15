@@ -18,7 +18,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import (
@@ -33,7 +33,7 @@ from src.voynich_lib import (
     split_parts,
 )
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp02_results.json")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp02_results.json")
 CLOSURE_ENDINGS = {"am", "om", "ly", "ry", "al", "ar", "ol", "or"}
 
 

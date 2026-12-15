@@ -25,7 +25,7 @@ import time
 from collections import Counter, defaultdict
 from pathlib import Path
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import (
@@ -48,8 +48,8 @@ from experiments.exp04_bimodal_scribe_benchmark import (
 )
 from experiments.exp05_syllable_decipherment_gate import syllabify_corpus
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp06_results.json")
-EXP04_PATH = Path("D:/github/voynich/experiments/exp04_results.json")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp06_results.json")
+EXP04_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp04_results.json")
 
 
 def make_tuple_sampler(counter: Counter[tuple]):

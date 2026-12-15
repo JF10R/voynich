@@ -3,14 +3,17 @@
 from __future__ import annotations
 
 import csv
+import os
 import re
 from dataclasses import dataclass
 from pathlib import Path
 
-ZL_PATH = Path("D:/github/voynich/external/lets_crack_voynich/data/ZL3b-n.txt")
-IT_PATH = Path("D:/github/voynich/external/voynich-research/voynich_20261028/data/IT2a-n.txt")
-TOKENS_TSV_PATH = Path("D:/github/voynich/external/lets_crack_voynich/data/corpus/tokens.tsv")
-DATA_DIR = Path("D:/github/voynich/external/lets_crack_voynich/data")
+REPO_ROOT = Path(__file__).resolve().parents[1]
+EXTERNAL_DIR = Path(os.environ.get("VOYNICH_EXTERNAL_DIR", REPO_ROOT / "external"))
+ZL_PATH = EXTERNAL_DIR / "lets_crack_voynich/data/ZL3b-n.txt"
+IT_PATH = EXTERNAL_DIR / "voynich-research/voynich_20261028/data/IT2a-n.txt"
+TOKENS_TSV_PATH = EXTERNAL_DIR / "lets_crack_voynich/data/corpus/tokens.tsv"
+DATA_DIR = EXTERNAL_DIR / "lets_crack_voynich/data"
 PERIOD_DIR = DATA_DIR / "period"
 
 HISTORICAL_40_CORPORA: dict[str, Path] = {

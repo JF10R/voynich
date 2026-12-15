@@ -27,7 +27,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, "D:/github/voynich")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.stdout.reconfigure(encoding="utf-8")
 
 from src.voynich_lib import (
@@ -54,7 +54,7 @@ from experiments.exp14_g8_full_closure_vs_verba_ignota import (
     simulate_g8_null,
 )
 
-OUT_PATH = Path("D:/github/voynich/experiments/exp16_results.json")
+OUT_PATH = (Path(__file__).resolve().parents[1] / "experiments/exp16_results.json")
 MAGIC_DIR = DATA_DIR / "controls" / "magic"
 
 HIST_12 = [
