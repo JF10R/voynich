@@ -149,8 +149,11 @@ def build_skip_ppmi_geometry(
     n_types: int,
     vocab_tokens: list[str] | None = None,
     purge_seam: bool = True,
+    max_rank: int = 20,
 ) -> tuple[np.ndarray, np.ndarray]:
-    """Compute seam-purged multi-lag Skip-PPMI spectral geometry (D, Psi)."""
+    """Compute seam-purged multi-lag Skip-PPMI spectral geometry (D, Psi).
+
+    `max_rank` truncates the SVD (default 20 keeps exp15 GW geometry unchanged)."""
     lag_weights = {1: 0.35, 2: 0.30, 3: 0.20, 4: 0.15}
     C_lags = {d: np.zeros((n_types, n_types), dtype=np.float64) for d in lag_weights}
 
@@ -233,7 +236,7 @@ def build_skip_ppmi_geometry(
     S = np.maximum(0.0, 0.5 * (pmi + pmi.T))
 
     U, sig, _ = np.linalg.svd(S, full_matrices=False)
-    r = min(20, max(1, n_types - 1), len(sig))
+    r = min(max_rank, max(1, n_types - 1), len(sig))
     Psi = U[:, :r] * np.sqrt(np.maximum(sig[:r], 0.0))[None, :]
 
     # Contrast-stretched normalized cosine/Euclidean relational distance matrix D in [0, 1]

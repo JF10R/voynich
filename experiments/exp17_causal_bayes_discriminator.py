@@ -362,7 +362,8 @@ def compute_c4_spectral_rank_and_line_loss(ev_pages: list[dict], od_pages: list[
     od_id_segs = [s for s in od_id_segs if len(s) >= 2]
 
     def _skip_svals(id_segs: list[list[int]]) -> np.ndarray:
-        _, Psi = build_skip_ppmi_geometry(id_segs, V_c, vocab_tokens=top_v, purge_seam=True)
+        # max_rank=V_c-1: uncapped, so k_sig_99 is not censored at the default 20
+        _, Psi = build_skip_ppmi_geometry(id_segs, V_c, vocab_tokens=top_v, purge_seam=True, max_rank=V_c - 1)
         # Recompute S singular values directly via build_skip_ppmi norms (norms of Psi columns = sqrt(sigma))
         col_norms = np.linalg.norm(Psi, axis=0)
         return (col_norms ** 2)
@@ -416,6 +417,7 @@ def compute_c4_spectral_rank_and_line_loss(ev_pages: list[dict], od_pages: list[
 
     p99 = np.percentile(sig_nulls, 99, axis=0)
     k_sig_99 = int(np.sum(sig_obs > p99))
+    k_sig_99_top20 = int(np.sum(sig_obs[:20] > p99[:20]))  # the pre-2026-12-14 capped statistic
     excess_sv_mass = float(np.sum(np.maximum(0.0, sig_obs - p99)))
 
     # Within-Paragraph Line-Shuffle vs Word-Shuffle Witten-Bell Bigram/Trigram Cross-Entropy
@@ -492,6 +494,8 @@ def compute_c4_spectral_rank_and_line_loss(ev_pages: list[dict], od_pages: list[
 
     return {
         "k_sig_99": k_sig_99,
+        "k_sv_examined": int(k_sv),
+        "k_sig_99_top20": k_sig_99_top20,
         "excess_sv_mass": round(excess_sv_mass, 4),
         "xent_para_orig_bits": round(xent_orig, 4),
         "delta_line_shuffle_bits": round(delta_line, 5),

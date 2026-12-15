@@ -1,5 +1,5 @@
 {
-  "runtime_sec": 113.54,
+  "runtime_sec": 213.58,
   "axis_names": [
     "C1_cross_line_bits",
     "C2_deep_lex_share",
@@ -8,11 +8,11 @@
     "C4_line_shuf_loss"
   ],
   "axis_stds": [
-    0.03362,
-    0.05187,
-    0.09278,
-    8.46871,
-    0.00451
+    0.03488,
+    0.05172,
+    0.0992,
+    30.55276,
+    0.00309
   ],
   "profiles": {
     "VOYNICH_ZL_B": {
@@ -49,14 +49,16 @@
         "cond_core_mi_given_seam_bits": 0.02374
       },
       "C3": {
-        "odd_seen_bpc": 2.6326,
-        "odd_unseen_hapax_bpc": 2.957,
-        "oov_gap_bpc": 0.3244,
-        "mdl_total_bpc": 3.031
+        "odd_seen_bpc": 2.6327,
+        "odd_unseen_hapax_bpc": 2.9543,
+        "oov_gap_bpc": 0.3216,
+        "mdl_total_bpc": 3.0303
       },
       "C4": {
-        "k_sig_99": 20,
-        "excess_sv_mass": 7.8432,
+        "k_sig_99": 57,
+        "k_sv_examined": 159,
+        "k_sig_99_top20": 20,
+        "excess_sv_mass": 9.9837,
         "xent_para_orig_bits": 4.7503,
         "delta_line_shuffle_bits": -0.0016,
         "delta_word_shuffle_bits": 0.12286
@@ -102,8 +104,10 @@
         "mdl_total_bpc": 3.0202
       },
       "C4": {
-        "k_sig_99": 20,
-        "excess_sv_mass": 10.0166,
+        "k_sig_99": 101,
+        "k_sv_examined": 159,
+        "k_sig_99_top20": 20,
+        "excess_sv_mass": 17.6056,
         "xent_para_orig_bits": 4.756,
         "delta_line_shuffle_bits": -0.00087,
         "delta_word_shuffle_bits": 0.11012
@@ -143,14 +147,16 @@
         "cond_core_mi_given_seam_bits": 0.02804
       },
       "C3": {
-        "odd_seen_bpc": 2.7452,
-        "odd_unseen_hapax_bpc": 3.0742,
-        "oov_gap_bpc": 0.329,
-        "mdl_total_bpc": 3.2689
+        "odd_seen_bpc": 2.7419,
+        "odd_unseen_hapax_bpc": 3.0721,
+        "oov_gap_bpc": 0.3302,
+        "mdl_total_bpc": 3.2691
       },
       "C4": {
-        "k_sig_99": 12,
-        "excess_sv_mass": 2.0189,
+        "k_sig_99": 25,
+        "k_sv_examined": 159,
+        "k_sig_99_top20": 12,
+        "excess_sv_mass": 3.0853,
         "xent_para_orig_bits": 4.8618,
         "delta_line_shuffle_bits": -0.00783,
         "delta_word_shuffle_bits": 0.04462
@@ -196,8 +202,10 @@
         "mdl_total_bpc": 3.1424
       },
       "C4": {
-        "k_sig_99": 8,
-        "excess_sv_mass": 1.3529,
+        "k_sig_99": 10,
+        "k_sv_examined": 159,
+        "k_sig_99_top20": 8,
+        "excess_sv_mass": 1.4418,
         "xent_para_orig_bits": 4.8705,
         "delta_line_shuffle_bits": -0.00191,
         "delta_word_shuffle_bits": 0.0477
@@ -244,6 +252,8 @@
       },
       "C4": {
         "k_sig_99": 0,
+        "k_sv_examined": 159,
+        "k_sig_99_top20": 0,
         "excess_sv_mass": 0.0,
         "xent_para_orig_bits": 4.5687,
         "delta_line_shuffle_bits": -0.00018,
@@ -284,13 +294,15 @@
         "cond_core_mi_given_seam_bits": 0.00863
       },
       "C3": {
-        "odd_seen_bpc": 3.011,
-        "odd_unseen_hapax_bpc": 3.1559,
-        "oov_gap_bpc": 0.1449,
-        "mdl_total_bpc": 3.349
+        "odd_seen_bpc": 2.9819,
+        "odd_unseen_hapax_bpc": 3.1362,
+        "oov_gap_bpc": 0.1543,
+        "mdl_total_bpc": 3.3246
       },
       "C4": {
         "k_sig_99": 0,
+        "k_sv_examined": 159,
+        "k_sig_99_top20": 0,
         "excess_sv_mass": 0.0,
         "xent_para_orig_bits": 4.4654,
         "delta_line_shuffle_bits": 0.00393,
@@ -338,6 +350,8 @@
       },
       "C4": {
         "k_sig_99": 0,
+        "k_sv_examined": 159,
+        "k_sig_99_top20": 0,
         "excess_sv_mass": 0.0,
         "xent_para_orig_bits": 4.6912,
         "delta_line_shuffle_bits": -0.00614,
@@ -384,8 +398,10 @@
         "mdl_total_bpc": 2.6963
       },
       "C4": {
-        "k_sig_99": 1,
-        "excess_sv_mass": 8.1752,
+        "k_sig_99": 3,
+        "k_sv_examined": 159,
+        "k_sig_99_top20": 1,
+        "excess_sv_mass": 8.1804,
         "xent_para_orig_bits": 4.2135,
         "delta_line_shuffle_bits": 0.00145,
         "delta_word_shuffle_bits": 0.32741
@@ -393,201 +409,207 @@
     },
     "G9_PseudoLing_LineReset": {
       "C1": {
-        "cross_line_excess_bits": 0.04238,
-        "win2_excess_bits": -0.00731,
-        "z_perm": 1.8,
-        "p_perm": 0.0399,
-        "intra_line_core_excess_bits": 0.05351,
-        "ratio_cross_to_intra_line": 0.792
+        "cross_line_excess_bits": -0.00433,
+        "win2_excess_bits": -0.00129,
+        "z_perm": -0.19,
+        "p_perm": 0.5629,
+        "intra_line_core_excess_bits": 0.06405,
+        "ratio_cross_to_intra_line": -0.068
       },
       "C2": {
         "slot_mi_matrix_excess_bits": {
-          "prefix->prefix": 4e-05,
-          "prefix->gallows": 1e-05,
-          "prefix->core_stem": 0.00312,
-          "prefix->ending": 0.00169,
-          "gallows->prefix": 0.00229,
-          "gallows->gallows": 0.00692,
-          "gallows->core_stem": 0.01718,
-          "gallows->ending": 0.00375,
-          "core_stem->prefix": 0.01046,
-          "core_stem->gallows": 0.01727,
-          "core_stem->core_stem": 0.04179,
-          "core_stem->ending": 0.00749,
-          "ending->prefix": 0.03962,
-          "ending->gallows": 0.04591,
-          "ending->core_stem": 0.11724,
-          "ending->ending": 0.01362
+          "prefix->prefix": 0.00042,
+          "prefix->gallows": 0.00289,
+          "prefix->core_stem": 0.00514,
+          "prefix->ending": 0.00295,
+          "gallows->prefix": 0.00382,
+          "gallows->gallows": 0.00947,
+          "gallows->core_stem": 0.01993,
+          "gallows->ending": 0.00323,
+          "core_stem->prefix": 0.01051,
+          "core_stem->gallows": 0.01885,
+          "core_stem->core_stem": 0.04885,
+          "core_stem->ending": 0.01146,
+          "ending->prefix": 0.04032,
+          "ending->gallows": 0.04253,
+          "ending->core_stem": 0.11426,
+          "ending->ending": 0.02068
         },
-        "core_to_core_excess_bits": 0.04179,
-        "total_positive_slot_mi_bits": 0.3284,
-        "deep_lexical_share": 0.1273,
-        "cond_core_mi_given_seam_bits": 0.012
+        "core_to_core_excess_bits": 0.04885,
+        "total_positive_slot_mi_bits": 0.35533,
+        "deep_lexical_share": 0.1375,
+        "cond_core_mi_given_seam_bits": 0.02621
       },
       "C3": {
-        "odd_seen_bpc": 2.8903,
-        "odd_unseen_hapax_bpc": 3.0679,
-        "oov_gap_bpc": 0.1776,
-        "mdl_total_bpc": 3.1901
+        "odd_seen_bpc": 2.8805,
+        "odd_unseen_hapax_bpc": 3.0545,
+        "oov_gap_bpc": 0.174,
+        "mdl_total_bpc": 3.1757
       },
       "C4": {
-        "k_sig_99": 19,
-        "excess_sv_mass": 3.0974,
-        "xent_para_orig_bits": 4.5103,
-        "delta_line_shuffle_bits": -0.00181,
-        "delta_word_shuffle_bits": 0.0872
+        "k_sig_99": 50,
+        "k_sv_examined": 159,
+        "k_sig_99_top20": 12,
+        "excess_sv_mass": 2.7814,
+        "xent_para_orig_bits": 4.4738,
+        "delta_line_shuffle_bits": -0.00312,
+        "delta_word_shuffle_bits": 0.11453
       }
     },
     "G9_PseudoLing_ParaCont": {
       "C1": {
-        "cross_line_excess_bits": 0.00172,
-        "win2_excess_bits": 0.00419,
-        "z_perm": 0.07,
-        "p_perm": 0.4691,
-        "intra_line_core_excess_bits": 0.05744,
-        "ratio_cross_to_intra_line": 0.03
+        "cross_line_excess_bits": 0.00274,
+        "win2_excess_bits": -0.00574,
+        "z_perm": 0.12,
+        "p_perm": 0.4491,
+        "intra_line_core_excess_bits": 0.06,
+        "ratio_cross_to_intra_line": 0.046
       },
       "C2": {
         "slot_mi_matrix_excess_bits": {
-          "prefix->prefix": -0.00025,
-          "prefix->gallows": 0.00187,
-          "prefix->core_stem": 0.00505,
-          "prefix->ending": 0.00151,
-          "gallows->prefix": 0.00437,
-          "gallows->gallows": 0.01581,
-          "gallows->core_stem": 0.02329,
-          "gallows->ending": 0.00109,
-          "core_stem->prefix": 0.00746,
-          "core_stem->gallows": 0.01958,
-          "core_stem->core_stem": 0.04609,
-          "core_stem->ending": 0.00858,
-          "ending->prefix": 0.03581,
-          "ending->gallows": 0.0444,
-          "ending->core_stem": 0.11416,
-          "ending->ending": 0.01255
+          "prefix->prefix": 0.00067,
+          "prefix->gallows": 0.00185,
+          "prefix->core_stem": 0.00528,
+          "prefix->ending": 0.00017,
+          "gallows->prefix": 0.00206,
+          "gallows->gallows": 0.01423,
+          "gallows->core_stem": 0.02462,
+          "gallows->ending": 0.00163,
+          "core_stem->prefix": 0.00965,
+          "core_stem->gallows": 0.02109,
+          "core_stem->core_stem": 0.05217,
+          "core_stem->ending": 0.00778,
+          "ending->prefix": 0.039,
+          "ending->gallows": 0.04098,
+          "ending->core_stem": 0.11532,
+          "ending->ending": 0.01473
         },
-        "core_to_core_excess_bits": 0.04609,
-        "total_positive_slot_mi_bits": 0.34163,
-        "deep_lexical_share": 0.1349,
-        "cond_core_mi_given_seam_bits": 0.01247
+        "core_to_core_excess_bits": 0.05217,
+        "total_positive_slot_mi_bits": 0.35122,
+        "deep_lexical_share": 0.1485,
+        "cond_core_mi_given_seam_bits": 0.02182
       },
       "C3": {
-        "odd_seen_bpc": 2.8656,
-        "odd_unseen_hapax_bpc": 3.0694,
-        "oov_gap_bpc": 0.2038,
-        "mdl_total_bpc": 3.188
+        "odd_seen_bpc": 2.9311,
+        "odd_unseen_hapax_bpc": 3.0719,
+        "oov_gap_bpc": 0.1408,
+        "mdl_total_bpc": 3.2046
       },
       "C4": {
-        "k_sig_99": 18,
-        "excess_sv_mass": 4.0322,
-        "xent_para_orig_bits": 4.5136,
-        "delta_line_shuffle_bits": -0.01329,
-        "delta_word_shuffle_bits": 0.08217
+        "k_sig_99": 44,
+        "k_sv_examined": 159,
+        "k_sig_99_top20": 13,
+        "excess_sv_mass": 3.2441,
+        "xent_para_orig_bits": 4.4963,
+        "delta_line_shuffle_bits": -0.0012,
+        "delta_word_shuffle_bits": 0.09779
       }
     },
     "G8_MultiScaleTable_24x24": {
       "C1": {
-        "cross_line_excess_bits": -0.05322,
-        "win2_excess_bits": 0.0049,
-        "z_perm": -2.33,
-        "p_perm": 0.992,
-        "intra_line_core_excess_bits": 0.02758,
-        "ratio_cross_to_intra_line": -1.929
+        "cross_line_excess_bits": -0.07227,
+        "win2_excess_bits": -0.00666,
+        "z_perm": -3.13,
+        "p_perm": 1.0,
+        "intra_line_core_excess_bits": 0.03195,
+        "ratio_cross_to_intra_line": -2.262
       },
       "C2": {
         "slot_mi_matrix_excess_bits": {
-          "prefix->prefix": 0.00023,
-          "prefix->gallows": 0.00084,
-          "prefix->core_stem": 0.00145,
-          "prefix->ending": 0.00112,
-          "gallows->prefix": 0.00451,
-          "gallows->gallows": 0.02131,
-          "gallows->core_stem": 0.02146,
-          "gallows->ending": 0.00027,
-          "core_stem->prefix": 0.01657,
-          "core_stem->gallows": 0.01689,
-          "core_stem->core_stem": 0.02143,
-          "core_stem->ending": 0.00297,
-          "ending->prefix": 0.08329,
-          "ending->gallows": 0.01961,
-          "ending->core_stem": 0.05121,
-          "ending->ending": 0.00754
+          "prefix->prefix": 0.00065,
+          "prefix->gallows": 0.00071,
+          "prefix->core_stem": 0.00026,
+          "prefix->ending": 0.00103,
+          "gallows->prefix": 0.00375,
+          "gallows->gallows": 0.01977,
+          "gallows->core_stem": 0.01887,
+          "gallows->ending": 0.00024,
+          "core_stem->prefix": 0.01667,
+          "core_stem->gallows": 0.01732,
+          "core_stem->core_stem": 0.0233,
+          "core_stem->ending": 0.00472,
+          "ending->prefix": 0.08095,
+          "ending->gallows": 0.02513,
+          "ending->core_stem": 0.05766,
+          "ending->ending": 0.01132
         },
-        "core_to_core_excess_bits": 0.02143,
-        "total_positive_slot_mi_bits": 0.27071,
-        "deep_lexical_share": 0.0792,
-        "cond_core_mi_given_seam_bits": 0.00584
+        "core_to_core_excess_bits": 0.0233,
+        "total_positive_slot_mi_bits": 0.28233,
+        "deep_lexical_share": 0.0825,
+        "cond_core_mi_given_seam_bits": 0.0033
       },
       "C3": {
-        "odd_seen_bpc": 2.9062,
-        "odd_unseen_hapax_bpc": 3.0925,
-        "oov_gap_bpc": 0.1864,
-        "mdl_total_bpc": 3.1716
+        "odd_seen_bpc": 2.9913,
+        "odd_unseen_hapax_bpc": 3.1042,
+        "oov_gap_bpc": 0.1129,
+        "mdl_total_bpc": 3.22
       },
       "C4": {
-        "k_sig_99": 2,
-        "excess_sv_mass": 0.0207,
-        "xent_para_orig_bits": 4.951,
-        "delta_line_shuffle_bits": -0.00348,
-        "delta_word_shuffle_bits": 0.06364
+        "k_sig_99": 21,
+        "k_sv_examined": 159,
+        "k_sig_99_top20": 4,
+        "excess_sv_mass": 0.4757,
+        "xent_para_orig_bits": 4.8844,
+        "delta_line_shuffle_bits": -0.00066,
+        "delta_word_shuffle_bits": 0.05801
       }
     }
   },
   "adjudication_table": {
     "VOYNICH_ZL_B": {
       "dist_to_ZL_B_z": 0.0,
-      "dist_to_ZL_A_z": 2.682,
-      "log_BF_G9_over_SuperCipher": 4.52
+      "dist_to_ZL_A_z": 3.04,
+      "log_BF_G9_over_SuperCipher": 4.194
     },
     "VOYNICH_IT_B": {
-      "dist_to_ZL_B_z": 0.715,
-      "dist_to_ZL_A_z": 2.367,
-      "log_BF_G9_over_SuperCipher": 4.021
+      "dist_to_ZL_B_z": 1.611,
+      "dist_to_ZL_A_z": 3.663,
+      "log_BF_G9_over_SuperCipher": 5.608
     },
     "VOYNICH_ZL_A": {
-      "dist_to_ZL_B_z": 2.682,
+      "dist_to_ZL_B_z": 3.04,
       "dist_to_ZL_A_z": 0.0,
-      "log_BF_G9_over_SuperCipher": 4.48
+      "log_BF_G9_over_SuperCipher": 2.077
     },
     "VOYNICH_IT_A": {
-      "dist_to_ZL_B_z": 2.029,
-      "dist_to_ZL_A_z": 1.538,
-      "log_BF_G9_over_SuperCipher": 1.444
+      "dist_to_ZL_B_z": 2.082,
+      "dist_to_ZL_A_z": 2.073,
+      "log_BF_G9_over_SuperCipher": 0.852
     },
     "G8b_Super_H8_N30": {
-      "dist_to_ZL_B_z": 4.93,
-      "dist_to_ZL_A_z": 4.405,
-      "log_BF_G9_over_SuperCipher": -6.574
+      "dist_to_ZL_B_z": 4.631,
+      "dist_to_ZL_A_z": 4.574,
+      "log_BF_G9_over_SuperCipher": -4.296
     },
     "G8b_Super_H12_N30_C20": {
-      "dist_to_ZL_B_z": 3.769,
-      "dist_to_ZL_A_z": 4.116,
-      "log_BF_G9_over_SuperCipher": -5.563
+      "dist_to_ZL_B_z": 3.585,
+      "dist_to_ZL_A_z": 4.732,
+      "log_BF_G9_over_SuperCipher": -2.036
     },
     "G8b_Super_H16_N30_C20": {
-      "dist_to_ZL_B_z": 3.557,
-      "dist_to_ZL_A_z": 2.681,
-      "log_BF_G9_over_SuperCipher": -1.697
+      "dist_to_ZL_B_z": 3.342,
+      "dist_to_ZL_A_z": 2.386,
+      "log_BF_G9_over_SuperCipher": -0.57
     },
     "G8b_Alberti_4Reg": {
-      "dist_to_ZL_B_z": 3.772,
-      "dist_to_ZL_A_z": 4.645,
-      "log_BF_G9_over_SuperCipher": -2.138
+      "dist_to_ZL_B_z": 3.407,
+      "dist_to_ZL_A_z": 4.865,
+      "log_BF_G9_over_SuperCipher": 1.724
     },
     "G9_PseudoLing_LineReset": {
-      "dist_to_ZL_B_z": 2.62,
-      "dist_to_ZL_A_z": 2.344,
-      "log_BF_G9_over_SuperCipher": 2.824
+      "dist_to_ZL_B_z": 1.832,
+      "dist_to_ZL_A_z": 2.842,
+      "log_BF_G9_over_SuperCipher": 2.791
     },
     "G9_PseudoLing_ParaCont": {
-      "dist_to_ZL_B_z": 3.086,
-      "dist_to_ZL_A_z": 2.445,
-      "log_BF_G9_over_SuperCipher": 6.398
+      "dist_to_ZL_B_z": 2.235,
+      "dist_to_ZL_A_z": 3.331,
+      "log_BF_G9_over_SuperCipher": 1.811
     },
     "G8_MultiScaleTable_24x24": {
-      "dist_to_ZL_B_z": 2.786,
-      "dist_to_ZL_A_z": 3.641,
-      "log_BF_G9_over_SuperCipher": 0.667
+      "dist_to_ZL_B_z": 2.798,
+      "dist_to_ZL_A_z": 4.635,
+      "log_BF_G9_over_SuperCipher": 3.759
     }
   }
 }
