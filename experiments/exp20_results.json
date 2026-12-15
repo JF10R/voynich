@@ -1,0 +1,914 @@
+{
+  "stage": "real",
+  "prereg": {
+    "hypothesis": "Voynich words are numbers: (prefix,gallows,core,ending) slots = digits of a mixed-radix notation under an unknown slot->digit order. Consequence tested as PRIMARY: an order learned on Even folios makes adjacent distinct words numerically closer on held-out Odd folios than random relabelled orders, by more than the zero-plaintext G9 slot grammar does.",
+    "primary_metric": "Z1 = Stouffer over slots P,G,C,E (K>3) of z_s = (gain_learned - mean gain_rand)/sd gain_rand on Odd folios, Currier B paragraphs. gain = E_indep[cyclic rank dist] - mean observed cyclic rank dist over adjacent within-line word pairs whose slot differs; order learned on Even by circular spectral seriation; null = 200 random per-slot symbol orders.",
+    "metric_revision": "v1 metric (full mixed-radix |dF|, linear seriation) was replaced during the synth-only calibration stage, BEFORE any real-Voynich T1 number was computed: oracle orders gave only Z1=4.2 on PC_INDEX and a slot-shuffled negative gave Z1=3.39 (frequency-arrangement bias). Thresholds unchanged. Same edit: PC_INDEX source text 25k -> 60k words, because the 21,016-token index wrapped in pour() and Odd reused Even tokens.",
+    "pass_rule": "PASS iff on BOTH ZL and IT: Z1 >= Z_CRIT and z_vs_G9 = (Z1 - mean Z1_G9)/sd Z1_G9 >= 3.0 over 20 G9 draws. Requires PC_INDEX detected (Z1 >= 5 and > max G9 Z1); PC undetected -> INCONCLUSIVE; else FAIL.",
+    "N_COMPARISONS": 12,
+    "comparisons": [
+      "T1 primary Z1 vs G9: ZL, IT (2)",
+      "T1b label Z1 vs label-shuffle null: ZL, IT (2)",
+      "T2 type-level slot excess-NMI vs numeral-PC panel: ZL, IT (2)",
+      "T2 Benford best-slot z: ZL, IT (2)",
+      "T3 imm-repeat ratio and edit<=2 ratio vs codebook-encoded period panel: ZL, IT (4)"
+    ],
+    "family_alpha": 0.05,
+    "Z_G9_GATE": 3.0,
+    "Z_PC_DETECT": 5.0,
+    "N_NULL_ORDERS": 200,
+    "N_G9_DRAWS": 20,
+    "N_LABEL_NEG": 50,
+    "MIN_SYM_COUNT": 3,
+    "scope": "Currier B paragraph text for T1/T2/T3; all labels for T1b; Even->Odd folio parity as exp04.",
+    "power_note": "T1 has no expected power against a prose codebook (adjacent prose words are not numerically close).",
+    "verdict_map": "PC_INDEX undetected -> INCONCLUSIVE; detected and primary fails on either transcription -> FAIL."
+  },
+  "Z_CRIT_bonferroni": 2.638,
+  "cuda_available": false,
+  "PYTHONHASHSEED": "0",
+  "command": "python -X utf8 experiments/exp20_numeral_codebook_index_hypothesis.py --stage real",
+  "notation": {
+    "inventories": [
+      [
+        "-",
+        "o",
+        "qo",
+        "d",
+        "y",
+        "s"
+      ],
+      [
+        "-",
+        "k",
+        "t",
+        "p",
+        "ckh",
+        "cth",
+        "f"
+      ],
+      [
+        "-",
+        "ch",
+        "sh",
+        "l",
+        "lch",
+        "r",
+        "ai",
+        "al",
+        "lsh",
+        "ar",
+        "ech",
+        "aii",
+        "alch",
+        "ii",
+        "ches",
+        "chol"
+      ],
+      [
+        "edy",
+        "y",
+        "aiin",
+        "ar",
+        "al",
+        "ey",
+        "eey",
+        "ain",
+        "eedy",
+        "l",
+        "r",
+        "am"
+      ]
+    ],
+    "capacity": 8064,
+    "hidden_sig_order": [
+      "C",
+      "E",
+      "P",
+      "G"
+    ]
+  },
+  "T1_primary": {
+    "controls": {
+      "PC_INDEX_latin": {
+        "Z1": 6.663,
+        "per_slot": {
+          "P": {
+            "K": 7,
+            "gain": 0.226,
+            "null_sd": 0.0839,
+            "z": 2.67
+          },
+          "G": {
+            "K": 8,
+            "gain": 0.0476,
+            "null_sd": 0.0591,
+            "z": 0.91
+          },
+          "C": {
+            "K": 15,
+            "gain": 1.0326,
+            "null_sd": 0.2297,
+            "z": 4.46
+          },
+          "E": {
+            "K": 13,
+            "gain": 0.8611,
+            "null_sd": 0.1616,
+            "z": 5.28
+          }
+        },
+        "n_pairs": 10465
+      },
+      "PC_INDEX_latin__SLOTSHUF_NEG": {
+        "Z1": -1.768,
+        "per_slot": {
+          "P": {
+            "K": 7,
+            "gain": -0.0113,
+            "null_sd": 0.0072,
+            "z": -1.65
+          },
+          "G": {
+            "K": 8,
+            "gain": -0.0078,
+            "null_sd": 0.0107,
+            "z": -0.76
+          },
+          "C": {
+            "K": 15,
+            "gain": -0.0313,
+            "null_sd": 0.0185,
+            "z": -1.72
+          },
+          "E": {
+            "K": 13,
+            "gain": 0.0089,
+            "null_sd": 0.0154,
+            "z": 0.59
+          }
+        },
+        "n_pairs": 10464
+      },
+      "PC_CODEBOOK_latin": {
+        "Z1": 3.475,
+        "per_slot": {
+          "P": {
+            "K": 7,
+            "gain": 0.033,
+            "null_sd": 0.021,
+            "z": 1.61
+          },
+          "G": {
+            "K": 8,
+            "gain": 0.0146,
+            "null_sd": 0.0184,
+            "z": 0.83
+          },
+          "C": {
+            "K": 12,
+            "gain": 0.0888,
+            "null_sd": 0.0455,
+            "z": 1.96
+          },
+          "E": {
+            "K": 13,
+            "gain": 0.0765,
+            "null_sd": 0.0292,
+            "z": 2.56
+          }
+        },
+        "n_pairs": 10442
+      },
+      "PC_CODEBOOK_latin__SLOTSHUF_NEG": {
+        "Z1": 1.505,
+        "per_slot": {
+          "P": {
+            "K": 7,
+            "gain": -0.0037,
+            "null_sd": 0.0085,
+            "z": -0.49
+          },
+          "G": {
+            "K": 8,
+            "gain": 0.0151,
+            "null_sd": 0.0086,
+            "z": 1.76
+          },
+          "C": {
+            "K": 12,
+            "gain": 0.0132,
+            "null_sd": 0.0157,
+            "z": 0.96
+          },
+          "E": {
+            "K": 13,
+            "gain": 0.0128,
+            "null_sd": 0.0166,
+            "z": 0.77
+          }
+        },
+        "n_pairs": 10462
+      },
+      "PC_ROMAN_ACCOUNTS": {
+        "Z1": -0.677,
+        "per_slot": {
+          "P": {
+            "K": 7,
+            "gain": -0.0008,
+            "null_sd": 0.008,
+            "z": -0.09
+          },
+          "G": {
+            "K": 5,
+            "gain": -0.004,
+            "null_sd": 0.0036,
+            "z": -1.22
+          },
+          "C": {
+            "K": 11,
+            "gain": -0.0,
+            "null_sd": 0.0142,
+            "z": 0.13
+          },
+          "E": {
+            "K": 13,
+            "gain": -0.002,
+            "null_sd": 0.0176,
+            "z": -0.17
+          }
+        },
+        "n_pairs": 10411
+      },
+      "PC_ROMAN_ACCOUNTS__SLOTSHUF_NEG": {
+        "Z1": 0.256,
+        "per_slot": {
+          "P": {
+            "K": 7,
+            "gain": 0.0015,
+            "null_sd": 0.0051,
+            "z": 0.2
+          },
+          "G": {
+            "K": 5,
+            "gain": -0.0026,
+            "null_sd": 0.0042,
+            "z": -0.66
+          },
+          "C": {
+            "K": 11,
+            "gain": 0.0045,
+            "null_sd": 0.0106,
+            "z": 0.45
+          },
+          "E": {
+            "K": 13,
+            "gain": 0.0092,
+            "null_sd": 0.0176,
+            "z": 0.53
+          }
+        },
+        "n_pairs": 10443
+      }
+    },
+    "G9": {
+      "ZL": {
+        "Z1_draws": [
+          3.902,
+          1.145,
+          2.198,
+          3.273,
+          2.621,
+          1.886,
+          3.26,
+          2.584,
+          4.045,
+          2.955,
+          4.255,
+          2.282,
+          2.387,
+          2.212,
+          1.154,
+          3.184,
+          4.479,
+          2.872,
+          1.867,
+          3.104
+        ],
+        "mean": 2.783,
+        "sd": 0.94,
+        "max": 4.479,
+        "per_slot_z_mean": {
+          "P": 0.52,
+          "G": 1.16,
+          "C": 0.38,
+          "E": 3.51
+        },
+        "per_slot_z_sd": {
+          "P": 0.67,
+          "G": 0.98,
+          "C": 0.88,
+          "E": 1.01
+        }
+      },
+      "IT": {
+        "Z1_draws": [
+          0.681,
+          3.64,
+          3.106,
+          1.165,
+          2.672,
+          3.798,
+          2.701,
+          3.315,
+          1.33,
+          3.845,
+          1.404,
+          0.937,
+          2.241,
+          2.098,
+          2.602,
+          2.226,
+          1.796,
+          2.864,
+          1.052,
+          3.063
+        ],
+        "mean": 2.327,
+        "sd": 0.994,
+        "max": 3.845,
+        "per_slot_z_mean": {
+          "P": 0.31,
+          "G": 0.84,
+          "C": 0.5,
+          "E": 3.01
+        },
+        "per_slot_z_sd": {
+          "P": 0.84,
+          "G": 0.89,
+          "C": 1.11,
+          "E": 0.56
+        }
+      }
+    },
+    "voynich": {
+      "ZL": {
+        "Z1": 3.181,
+        "per_slot": {
+          "P": {
+            "K": 8,
+            "gain": 0.0332,
+            "null_sd": 0.0303,
+            "z": 1.02
+          },
+          "G": {
+            "K": 10,
+            "gain": 0.1713,
+            "null_sd": 0.0677,
+            "z": 2.54
+          },
+          "C": {
+            "K": 181,
+            "gain": -1.3063,
+            "null_sd": 0.9113,
+            "z": -1.54
+          },
+          "E": {
+            "K": 19,
+            "gain": 0.2611,
+            "null_sd": 0.0605,
+            "z": 4.34
+          }
+        },
+        "n_pairs": 10371,
+        "Z1_SLOTSHUF_NEG": -0.78,
+        "z_vs_G9": 0.423
+      },
+      "IT": {
+        "Z1": 3.156,
+        "per_slot": {
+          "P": {
+            "K": 8,
+            "gain": 0.0582,
+            "null_sd": 0.0427,
+            "z": 1.26
+          },
+          "G": {
+            "K": 10,
+            "gain": 0.0501,
+            "null_sd": 0.0592,
+            "z": 0.86
+          },
+          "C": {
+            "K": 175,
+            "gain": 0.117,
+            "null_sd": 0.9191,
+            "z": 0.17
+          },
+          "E": {
+            "K": 19,
+            "gain": 0.2517,
+            "null_sd": 0.0626,
+            "z": 4.02
+          }
+        },
+        "n_pairs": 10506,
+        "Z1_SLOTSHUF_NEG": -0.557,
+        "z_vs_G9": 0.834
+      }
+    },
+    "PC_INDEX_detected": true,
+    "primary_pass_by_transcription": {
+      "ZL": false,
+      "IT": false
+    }
+  },
+  "T1b_labels": {
+    "ZL": {
+      "Z1": -0.333,
+      "per_slot": {
+        "P": {
+          "K": 7,
+          "gain": -0.0743,
+          "null_sd": 0.0692,
+          "z": -1.12
+        },
+        "G": {
+          "K": 9,
+          "gain": 0.0306,
+          "null_sd": 0.037,
+          "z": 0.84
+        },
+        "C": {
+          "K": 37,
+          "gain": -0.3975,
+          "null_sd": 0.2791,
+          "z": -1.49
+        },
+        "E": {
+          "K": 18,
+          "gain": 0.1104,
+          "null_sd": 0.1033,
+          "z": 1.11
+        }
+      },
+      "n_pairs": 488,
+      "neg_label_shuffle_mean": -0.1,
+      "neg_label_shuffle_sd": 1.098,
+      "z_vs_neg": -0.212,
+      "n_label_tokens_even_odd": [
+        644,
+        518
+      ],
+      "PC_numbered_labels_Z1": 0.136,
+      "pass": false
+    },
+    "IT": {
+      "Z1": -0.729,
+      "per_slot": {
+        "P": {
+          "K": 7,
+          "gain": 0.0403,
+          "null_sd": 0.0625,
+          "z": 0.56
+        },
+        "G": {
+          "K": 8,
+          "gain": -0.0508,
+          "null_sd": 0.048,
+          "z": -1.0
+        },
+        "C": {
+          "K": 28,
+          "gain": -0.1966,
+          "null_sd": 0.1822,
+          "z": -1.11
+        },
+        "E": {
+          "K": 18,
+          "gain": 0.0133,
+          "null_sd": 0.1281,
+          "z": 0.09
+        }
+      },
+      "n_pairs": 483,
+      "neg_label_shuffle_mean": -0.123,
+      "neg_label_shuffle_sd": 1.009,
+      "z_vs_neg": -0.601,
+      "n_label_tokens_even_odd": [
+        512,
+        510
+      ],
+      "PC_numbered_labels_Z1": 1.244,
+      "pass": false
+    }
+  },
+  "T2_digit_laws": {
+    "PC_INDEX_latin": {
+      "n_types": 6667,
+      "nmi_types": 0.0016,
+      "nmi_shuf": 0.0027,
+      "excess_nmi": -0.0011,
+      "token_eta_per_slot": {
+        "P": 1.0,
+        "G": 1.0,
+        "C": 0.9881,
+        "E": 0.9998
+      },
+      "benford": {
+        "per_slot": {
+          "P": {
+            "K": 5,
+            "L1": 0.4232,
+            "z": 153.8
+          },
+          "G": {
+            "K": 6,
+            "L1": 0.4593,
+            "z": 155.53
+          },
+          "C": {
+            "K": 9,
+            "L1": 0.5303,
+            "z": 162.3
+          },
+          "E": {
+            "K": 9,
+            "L1": 0.5087,
+            "z": 168.78
+          }
+        },
+        "best_slot": "P",
+        "best_z": 153.8
+      }
+    },
+    "PC_CODEBOOK_latin": {
+      "n_types": 5145,
+      "nmi_types": 0.0021,
+      "nmi_shuf": 0.0031,
+      "excess_nmi": -0.001,
+      "token_eta_per_slot": {
+        "P": 0.9778,
+        "G": 0.9953,
+        "C": 0.9622,
+        "E": 0.9727
+      },
+      "benford": {
+        "per_slot": {
+          "P": {
+            "K": 5,
+            "L1": 0.2024,
+            "z": 45.58
+          },
+          "G": {
+            "K": 6,
+            "L1": 0.361,
+            "z": 92.21
+          },
+          "C": {
+            "K": 9,
+            "L1": 0.2748,
+            "z": 67.2
+          },
+          "E": {
+            "K": 9,
+            "L1": 0.3148,
+            "z": 76.92
+          }
+        },
+        "best_slot": "P",
+        "best_z": 45.58
+      }
+    },
+    "PC_ROMAN_ACCOUNTS": {
+      "n_types": 2268,
+      "nmi_types": 0.0056,
+      "nmi_shuf": 0.0058,
+      "excess_nmi": -0.0003,
+      "token_eta_per_slot": {
+        "P": 1.0,
+        "G": 0.5597,
+        "C": 0.8039,
+        "E": 0.9227
+      },
+      "benford": {
+        "per_slot": {
+          "P": {
+            "K": 5,
+            "L1": 0.4177,
+            "z": 115.75
+          },
+          "G": {
+            "K": 3,
+            "L1": 0.0149,
+            "z": 0.23
+          },
+          "C": {
+            "K": 9,
+            "L1": 0.1261,
+            "z": 22.95
+          },
+          "E": {
+            "K": 9,
+            "L1": 0.2921,
+            "z": 77.8
+          }
+        },
+        "best_slot": "G",
+        "best_z": 0.23
+      }
+    },
+    "VOYNICH_ZL_B": {
+      "n_types": 4721,
+      "nmi_types": 0.2047,
+      "nmi_shuf": 0.1696,
+      "excess_nmi": 0.0351,
+      "token_eta_per_slot": {
+        "P": 0.7222,
+        "G": 0.6108,
+        "C": 0.4512,
+        "E": 0.9376
+      },
+      "benford": {
+        "per_slot": {
+          "P": {
+            "K": 6,
+            "L1": 0.3772,
+            "z": 70.52
+          },
+          "G": {
+            "K": 8,
+            "L1": 0.6528,
+            "z": 123.05
+          },
+          "C": {
+            "K": 9,
+            "L1": 0.2264,
+            "z": 32.79
+          },
+          "E": {
+            "K": 9,
+            "L1": 0.3063,
+            "z": 58.35
+          }
+        },
+        "best_slot": "C",
+        "best_z": 32.79
+      },
+      "z_excess_nmi_vs_PC_panel": 82.36,
+      "nmi_compatible_with_numerals": false,
+      "benford_compatible": false
+    },
+    "VOYNICH_IT_B": {
+      "n_types": 4741,
+      "nmi_types": 0.2033,
+      "nmi_shuf": 0.1684,
+      "excess_nmi": 0.0348,
+      "token_eta_per_slot": {
+        "P": 0.7335,
+        "G": 0.6152,
+        "C": 0.4559,
+        "E": 0.9385
+      },
+      "benford": {
+        "per_slot": {
+          "P": {
+            "K": 6,
+            "L1": 0.3656,
+            "z": 66.03
+          },
+          "G": {
+            "K": 8,
+            "L1": 0.6508,
+            "z": 118.58
+          },
+          "C": {
+            "K": 9,
+            "L1": 0.219,
+            "z": 28.13
+          },
+          "E": {
+            "K": 9,
+            "L1": 0.3103,
+            "z": 59.72
+          }
+        },
+        "best_slot": "C",
+        "best_z": 28.13
+      },
+      "z_excess_nmi_vs_PC_panel": 81.67,
+      "nmi_compatible_with_numerals": false,
+      "benford_compatible": false
+    },
+    "NEG_G9_ZL": {
+      "n_types": 6329,
+      "nmi_types": 0.2438,
+      "nmi_shuf": 0.2242,
+      "excess_nmi": 0.0196,
+      "token_eta_per_slot": {
+        "P": 0.7322,
+        "G": 0.6354,
+        "C": 0.527,
+        "E": 0.9359
+      },
+      "benford": {
+        "per_slot": {
+          "P": {
+            "K": 6,
+            "L1": 0.3651,
+            "z": 67.64
+          },
+          "G": {
+            "K": 8,
+            "L1": 0.6144,
+            "z": 107.66
+          },
+          "C": {
+            "K": 9,
+            "L1": 0.1889,
+            "z": 22.79
+          },
+          "E": {
+            "K": 9,
+            "L1": 0.2703,
+            "z": 54.45
+          }
+        },
+        "best_slot": "C",
+        "best_z": 22.79
+      }
+    },
+    "NEG_G9_IT": {
+      "n_types": 6096,
+      "nmi_types": 0.2336,
+      "nmi_shuf": 0.2145,
+      "excess_nmi": 0.0191,
+      "token_eta_per_slot": {
+        "P": 0.7406,
+        "G": 0.6396,
+        "C": 0.5225,
+        "E": 0.9368
+      },
+      "benford": {
+        "per_slot": {
+          "P": {
+            "K": 6,
+            "L1": 0.3971,
+            "z": 73.26
+          },
+          "G": {
+            "K": 8,
+            "L1": 0.6306,
+            "z": 121.41
+          },
+          "C": {
+            "K": 9,
+            "L1": 0.1937,
+            "z": 23.81
+          },
+          "E": {
+            "K": 9,
+            "L1": 0.299,
+            "z": 58.68
+          }
+        },
+        "best_slot": "C",
+        "best_z": 23.81
+      }
+    },
+    "PC_ROMAN_benford_detected": true
+  },
+  "T3_echo_edit": {
+    "codebook_panel": {
+      "latin_herbal_egerton747": {
+        "tokens": 15993,
+        "imm_ratio": 0.177,
+        "R1_obs": 20,
+        "R1_exp": 5.07,
+        "R1_ratio": 3.95,
+        "edit12_ratio": 1.135,
+        "edit12_excess_pp": 0.25
+      },
+      "northit_bologna_ricettario": {
+        "tokens": 15993,
+        "imm_ratio": 0.015,
+        "R1_obs": 1,
+        "R1_exp": 2.08,
+        "R1_ratio": 0.48,
+        "edit12_ratio": 0.876,
+        "edit12_excess_pp": -0.27
+      },
+      "enhg_hortus_sanitatis": {
+        "tokens": 15993,
+        "imm_ratio": 0.0,
+        "R1_obs": 0,
+        "R1_exp": 2.67,
+        "R1_ratio": 0.0,
+        "edit12_ratio": 0.885,
+        "edit12_excess_pp": -0.31
+      },
+      "oldczech_herbar": {
+        "tokens": 15993,
+        "imm_ratio": 0.039,
+        "R1_obs": 6,
+        "R1_exp": 2.2,
+        "R1_ratio": 2.73,
+        "edit12_ratio": 0.781,
+        "edit12_excess_pp": -0.45
+      }
+    },
+    "plaintext_panel": {
+      "latin_herbal_egerton747": {
+        "tokens": 15993,
+        "imm_ratio": 0.176,
+        "R1_obs": 20,
+        "R1_exp": 5.47,
+        "R1_ratio": 3.66,
+        "edit12_ratio": 0.674,
+        "edit12_excess_pp": -1.18
+      },
+      "northit_bologna_ricettario": {
+        "tokens": 15993,
+        "imm_ratio": 0.016,
+        "R1_obs": 1,
+        "R1_exp": 2.28,
+        "R1_ratio": 0.44,
+        "edit12_ratio": 0.593,
+        "edit12_excess_pp": -4.27
+      },
+      "enhg_hortus_sanitatis": {
+        "tokens": 15993,
+        "imm_ratio": 0.0,
+        "R1_obs": 0,
+        "R1_exp": 2.55,
+        "R1_ratio": 0.0,
+        "edit12_ratio": 0.868,
+        "edit12_excess_pp": -1.12
+      },
+      "oldczech_herbar": {
+        "tokens": 15993,
+        "imm_ratio": 0.039,
+        "R1_obs": 6,
+        "R1_exp": 2.52,
+        "R1_ratio": 2.38,
+        "edit12_ratio": 0.748,
+        "edit12_excess_pp": -1.44
+      }
+    },
+    "PC_INDEX_latin": {
+      "tokens": 23076,
+      "imm_ratio": 3.626,
+      "R1_obs": 6,
+      "R1_exp": 2.22,
+      "R1_ratio": 2.71,
+      "edit12_ratio": 8.177,
+      "edit12_excess_pp": 21.99
+    },
+    "VOYNICH_ZL_B": {
+      "tokens": 23076,
+      "imm_ratio": 1.347,
+      "R1_obs": 3,
+      "R1_exp": 0.8,
+      "R1_ratio": 3.75,
+      "edit12_ratio": 1.172,
+      "edit12_excess_pp": 1.56,
+      "z_imm_ratio_vs_codebook": 15.9,
+      "imm_ratio_codebook_falsified": true,
+      "z_edit12_ratio_vs_codebook": 1.67,
+      "edit12_ratio_codebook_falsified": false
+    },
+    "NEG_G9_ZL": {
+      "tokens": 23076,
+      "imm_ratio": 2.524,
+      "R1_obs": 24,
+      "R1_exp": 2.77,
+      "R1_ratio": 8.67,
+      "edit12_ratio": 1.227,
+      "edit12_excess_pp": 1.38
+    },
+    "VOYNICH_IT_B": {
+      "tokens": 22795,
+      "imm_ratio": 1.36,
+      "R1_obs": 3,
+      "R1_exp": 0.72,
+      "R1_ratio": 4.19,
+      "edit12_ratio": 1.176,
+      "edit12_excess_pp": 1.58,
+      "z_imm_ratio_vs_codebook": 16.06,
+      "imm_ratio_codebook_falsified": true,
+      "z_edit12_ratio_vs_codebook": 1.7,
+      "edit12_ratio_codebook_falsified": false
+    },
+    "NEG_G9_IT": {
+      "tokens": 22795,
+      "imm_ratio": 2.07,
+      "R1_obs": 24,
+      "R1_exp": 3.08,
+      "R1_ratio": 7.78,
+      "edit12_ratio": 1.232,
+      "edit12_excess_pp": 1.45
+    }
+  },
+  "verdict": "FAIL",
+  "runtime_sec": 203.4
+}
